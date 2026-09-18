@@ -5,11 +5,21 @@ type Strings = {
     title: string;
     description: string;
     ogDescription: string;
+    siteName: string;
+    ogImageAlt: string;
+  };
+  intro: {
+    eyebrow: string;
+    title: string;
+    paragraphs: string[];
   };
   nav: {
     plan: string;
     gettingThere: string;
     nearby: string;
+    services: string;
+    seasons: string;
+    routes: string;
     tripList: string;
     faq: string;
     openMap: string;
@@ -19,11 +29,15 @@ type Strings = {
     titleLine1: string;
     titleLine2: string;
     sub: string;
+    imageAlt: string;
     ctaPlan: string;
     ctaReef: string;
   };
   quickFacts: {
     rating: string;
+    ratingCount: string;
+    ratingNote: string;
+    ratingNoteLink: string;
     hours: string;
     season: string;
     baseline: string;
@@ -82,12 +96,15 @@ type Strings = {
     attJacking: string;
     attJackingDesc: string;
     attJackingLabel: string;
+    attJackingAlt: string;
     attGuyam: string;
     attGuyamDesc: string;
     attGuyamLabel: string;
+    attGuyamAlt: string;
     attMagpupungko: string;
     attMagpupungkoDesc: string;
     attMagpupungkoLabel: string;
+    attMagpupungkoAlt: string;
   };
   tripList: {
     eyebrow: string;
@@ -119,6 +136,10 @@ type Strings = {
     disclaimer: string;
     sourcesLabel: string;
     sourcesBody: string;
+    sourcesRatingLine: string;
+    reviewSourceNote: string;
+    viewAllReviews: string;
+    govtTourismLine: string;
     creditsLabel: string;
     creditsBody: string;
   };
@@ -126,20 +147,154 @@ type Strings = {
     attractionName: string;
     attractionDesc: string;
   };
+  weather: {
+    eyebrow: string;
+    title: string;
+    sub: string;
+    loading: string;
+    error: string;
+    feelsLike: string;
+    humidity: string;
+    wind: string;
+    uv: string;
+    chanceOfRain: string;
+    today: string;
+    updated: string;
+    forecast: string;
+    travelAdvice: string;
+    activityTips: string;
+    essentials: string;
+    riskAlert: string;
+    noWarning: string;
+    beachRef: string;
+    waveHeight: string;
+    seaTemp: string;
+    tides: string;
+    highTide: string;
+    lowTide: string;
+    tideNote: string;
+    adv: {
+      rainHigh: string;
+      rainLight: string;
+      hotTemp: string;
+      uvHigh: string;
+      tempDiff: string;
+      cold: string;
+      wind56: string;
+      sunny: string;
+      cloudy: string;
+      actRainIndoor: string;
+      actRainOutdoor: string;
+      actHotShort: string;
+      actSunView: string;
+      actSunOutdoor: string;
+      actCloudyPhoto: string;
+      actBeachWind: string;
+      actRainHeavyOutdoor: string;
+      actThunderWater: string;
+      actFog: string;
+      essUmbrella: string;
+      essFoldUmbrella: string;
+      essRaincoat: string;
+      essWater: string;
+      essSun: string;
+      essSunlight: string;
+      essThick: string;
+      essHat: string;
+      essMask: string;
+      riskRainHeavy: string;
+      riskThunder: string;
+      riskWind7: string;
+      riskFog: string;
+      surfSmall: string;
+      surfOk: string;
+      surfBig: string;
+      surfCaution: string;
+      surfCold: string;
+    };
+  };
+  heritage: {
+    eyebrow: string;
+    title: string;
+    paragraphs: string[];
+    card1Title: string;
+    card1Desc: string;
+    card2Title: string;
+    card2Desc: string;
+    card3Title: string;
+    card3Desc: string;
+  };
+  services: {
+    eyebrow: string;
+    title: string;
+    sub: string;
+    items: { title: string; desc: string }[];
+  };
+  transport: {
+    eyebrow: string;
+    title: string;
+    sub: string;
+    groups: { title: string; desc: string; note: string }[];
+  };
+  seasons: {
+    eyebrow: string;
+    title: string;
+    sub: string;
+    method: string;
+    cols: string[];
+    rows: { factor: string; cells: string[] }[];
+  };
+  routesByType: {
+    eyebrow: string;
+    title: string;
+    sub: string;
+    items: { title: string; tag: string; desc: string; steps: string[] }[];
+  };
+  routes: {
+    eyebrow: string;
+    title: string;
+    sub: string;
+    halfTitle: string;
+    halfDesc: string;
+    halfSteps: string[];
+    fullTitle: string;
+    fullDesc: string;
+    fullSteps: string[];
+  };
+  stewardship: {
+    eyebrow: string;
+    title: string;
+    sub: string;
+    points: { title: string; desc: string }[];
+    cta: string;
+  };
 };
 
 export const strings: Record<LangCode, Strings> = {
   en: {
     meta: {
-      title: 'Cloud 9 Siargao — Surf, Boardwalk & Visitor Guide',
+      title: 'Cloud 9 Siargao: Surfing Area & Boardwalk Travel Guide',
       description:
-        'A practical one-page guide to Cloud 9 Surfing Area in General Luna, Siargao — surf safety, fees, parking, transport, nearby food, attractions and a private on-device trip list.',
-      ogDescription: 'Plan a Cloud 9 visit around the reef, the boardwalk and the rhythm of Siargao.',
+        'Plan Cloud 9 Siargao: best surf season Sep–Nov, sunrise boardwalk, ~₱100 entrance fee, how to get there from General Luna, Jacking Horse, eats and tides.',
+      ogDescription: 'The reef break, the boardwalk and the sunrise — plan your Cloud 9 stop around the tide.',
+      siteName: 'Cloud 9 Siargao Visitor Guide',
+      ogImageAlt: 'The right-hand reef break at Cloud 9 Surfing Area in General Luna, Siargao',
+    },
+    intro: {
+      eyebrow: 'Cloud 9 Surfing Area · Siargao Island, Philippines',
+      title: 'Cloud 9 Siargao:\nthe wave, the boardwalk, the basics.',
+      paragraphs: [
+        'Cloud 9 Siargao — listed on maps as the Cloud 9 Surfing Area — is a shallow right-hand reef break and the wooden walkway above it in Barangay Catangnan, General Luna, on Siargao Island in the Philippines. Surfers come for the wave; everybody else comes for sunrise along the planks, the tiered viewing decks and the clearest view of the lineup.',
+        'The Cloud 9 boardwalk is a short e-trike ride north-east of General Luna town proper, at the end of Cloud 9 Drive and a brief walk from the parking area. That is why two hours is a useful baseline for sightseeing: time enough to walk out over the reef, watch a few sets and eat nearby — even if you never paddle out.',
+      ],
     },
     nav: {
       plan: 'Plan',
       gettingThere: 'Getting there',
       nearby: 'Nearby',
+      services: 'Facilities',
+      seasons: 'When to visit',
+      routes: 'Itineraries',
       tripList: 'Trip list',
       faq: 'FAQ',
       openMap: 'OPEN MAP ↗',
@@ -149,11 +304,15 @@ export const strings: Record<LangCode, Strings> = {
       titleLine1: 'MEET',
       titleLine2: 'CLOUD 9',
       sub: 'A wooden boardwalk, a shallow reef and one of the Pacific’s most recognisable right-hand waves — this is Siargao at full volume.',
+      imageAlt: 'The right-hand reef break at Cloud 9 Surfing Area in General Luna, Siargao',
       ctaPlan: 'PLAN YOUR STOP',
       ctaReef: 'KNOW THE REEF',
     },
     quickFacts: {
       rating: 'Google Maps rating',
+      ratingCount: '3,373 Google reviews',
+      ratingNote: 'Rating & review count synced from Google Maps user reviews · Sep 2026 ·',
+      ratingNoteLink: 'View all Google Maps reviews',
       hours: 'Map listing · facilities may vary',
       season: 'Peak surf season',
       baseline: 'Easy sightseeing baseline',
@@ -212,12 +371,15 @@ export const strings: Record<LangCode, Strings> = {
       attJackingLabel: 'Nearby attraction',
       attJacking: 'Jacking Horse',
       attJackingDesc: 'A nearby, more approachable reef break. For a first surf session, pair it with a local instructor rather than starting at the Cloud 9 main peak.',
+      attJackingAlt: 'The wooden Cloud 9 boardwalk along the General Luna coast in Siargao',
       attGuyamLabel: 'Island-hopping',
       attGuyam: 'Guyam Island',
       attGuyamDesc: 'A compact palm-ringed island often combined with the classic island-hopping circuit from General Luna.',
+      attGuyamAlt: 'Palm trees and the sandbar beach of Guyam Island, Siargao',
       attMagpupungkoLabel: 'Day-trip extension',
       attMagpupungko: 'Magpupungko',
       attMagpupungkoDesc: 'A northbound Siargao detour known for rock formations and tidal pools. Check local tide and access conditions before making the trip.',
+      attMagpupungkoAlt: 'Rock formations and tidal pools at Magpupungko, Siargao',
     },
     tripList: {
       eyebrow: 'Your Siargao list',
@@ -270,6 +432,14 @@ export const strings: Record<LangCode, Strings> = {
           q: 'Should I bring cash?',
           a: 'Yes. Small cash is useful for local fees, transport, snacks, board rentals, and smaller businesses even though digital payments are increasingly common on Siargao.',
         },
+        {
+          q: 'Can I visit the Cloud 9 boardwalk without surfing?',
+          a: 'Yes. The boardwalk is the main reason non-surfers come: it gives a safe, dry view of the reef, the lineup and sunrise, with cafés and surf shops along Cloud 9 Drive just behind it. Bring small cash for the managed-entry or boardwalk fee, and expect more company around sunrise, sunset and big swell.',
+        },
+        {
+          q: 'How much does a surf lesson or board rental cost at Cloud 9?',
+          a: 'Board rental and one-to-one lessons are run by independent shops and instructors around General Luna and the Cloud 9 access road. Prices move with season, board type and how long you keep the board, so treat any figure you find as a starting point, compare two or three shops along Cloud 9 Drive, and agree on the rate and what is included before paying.',
+        },
       ],
     },
     reefRule: {
@@ -283,6 +453,11 @@ export const strings: Record<LangCode, Strings> = {
       sourcesLabel: 'Information sources',
       sourcesBody:
         'Visitor guidance is based on the Cloud 9 listing and Philippine tourism guidance. Always re-check tide, surf, fee and access conditions locally.',
+      sourcesRatingLine: 'Rating · synced Sep 2026',
+      reviewSourceNote:
+        'Synced from Google Maps user reviews; sync time Sep 2026. Copyright belongs to the original authors and Google Maps.',
+      viewAllReviews: 'View all reviews on Google Maps',
+      govtTourismLine: 'Visit the Philippines Department of Tourism for official regional tourism information ↗',
       creditsLabel: 'Photo credits',
       creditsBody:
         'Cloud 9: Spraken eboy2887 · Boardwalk: JupitReyes · Guyam: Michael Angelo Luna · Magpupungko: Wolfgang Hägele. All CC BY-SA 4.0 via Wikimedia Commons. Local copies are unmodified; display crops are applied with CSS.',
@@ -292,18 +467,188 @@ export const strings: Record<LangCode, Strings> = {
       attractionDesc:
         'Visitor guide to Cloud 9 Surfing Area in General Luna, Siargao: an iconic Pacific reef break and boardwalk known for world-class surfing, sunrise views and surf culture.',
     },
+    weather: {
+      eyebrow: 'Local conditions',
+      title: 'Cloud 9 weather & forecast',
+      sub: 'Live conditions and a multi-day outlook for the Cloud 9 break, drawn from a meteorological model. Use it to plan your session, shade and rain gear.',
+      loading: 'Loading current conditions…',
+      error: 'Live weather is temporarily unavailable. Please check again shortly.',
+      feelsLike: 'Feels like',
+      humidity: 'Humidity',
+      wind: 'Wind',
+      uv: 'UV',
+      chanceOfRain: 'Chance of rain',
+      today: 'Today',
+      updated: 'Updated',
+      forecast: '7-day outlook',
+      travelAdvice: 'Out & about',
+      activityTips: 'What to do',
+      essentials: 'Bring with you',
+      riskAlert: 'Safety alert',
+      noWarning: 'No active weather warnings',
+      beachRef: 'Beach conditions',
+      waveHeight: 'Wave height',
+      seaTemp: 'Sea temperature',
+      tides: 'Tides',
+      highTide: 'High tide',
+      lowTide: 'Low tide',
+      tideNote: 'Cloud 9 breaks best around mid to high tide.',
+      adv: {
+        rainHigh: 'High chance of rain — bring rain gear.',
+        rainLight: 'Light rain: pavements can be slippery, watch your step.',
+        hotTemp: 'It’s hot — try to avoid the midday sun.',
+        uvHigh: 'Strong UV — protect your skin.',
+        tempDiff: 'Big day–night temperature swing — bring a light layer.',
+        cold: 'Cold temperatures — dress warmly.',
+        wind56: 'Breezy — the wind is picking up.',
+        sunny: 'Clear skies — great for being outdoors.',
+        cloudy: 'Soft, even light — comfortable for a long walk.',
+        actRainIndoor: 'Prefer indoor spots; delay outdoor hikes and beach time.',
+        actRainOutdoor: 'Open-air activities will be less enjoyable.',
+        actHotShort: 'Keep outdoor time short; rest in the shade.',
+        actSunView: 'Good for sunrise and sunset views.',
+        actSunOutdoor: 'Ideal for outdoor sightseeing.',
+        actCloudyPhoto: 'Great light for photos; no harsh sun.',
+        actBeachWind: 'Harbour boat trips and some open-air rides may pause in the wind.',
+        actRainHeavyOutdoor: 'Not a good day for the outdoors; boat and cable-car rides may stop.',
+        actThunderWater: 'Water activities are very likely closed — stay safe on land.',
+        actFog: 'Poor visibility — not ideal for sea or hill views.',
+        essUmbrella: 'Umbrella / raincoat',
+        essFoldUmbrella: 'Foldable umbrella',
+        essRaincoat: 'Raincoat (skip the long umbrella — it’s windy)',
+        essWater: 'Plenty of drinking water',
+        essSun: 'Sunscreen, sunglasses, sun hat',
+        essSunlight: 'Don’t forget sun protection',
+        essThick: 'Warm jacket and scarf',
+        essHat: 'A hat may blow away — avoid loose long skirts',
+        essMask: 'Face mask (haze / low visibility)',
+        riskRainHeavy: 'Heavy rain — avoid valleys and low-lying areas.',
+        riskThunder: 'Thunderstorm risk — no climbing, no swimming, no sheltering under trees.',
+        riskWind7: 'Strong wind — stay clear of billboards and coastal rocks.',
+        riskFog: 'Dense fog — ferries and flights may be delayed.',
+        surfSmall: 'Small, calm waves — good for a swim and beginners.',
+        surfOk: 'Moderate waves — good conditions for surfing.',
+        surfBig: 'Larger waves — for experienced swimmers/surfers only.',
+        surfCaution: 'Very large waves — be cautious entering the water.',
+        surfCold: 'The sea is cool — a wetsuit helps.',
+      },
+    },
+    heritage: {
+      eyebrow: 'Place & story',
+      title: 'The story behind Cloud 9',
+      paragraphs: [
+        'Cloud 9 is the name given to the famous right-hand reef break off Catangnan, in the municipality of General Luna on Siargao Island. The wave breaks over a living coral reef and is regarded as one of the most consistent and photogenic surf spots in the Philippines.',
+        'The name is said to come from the foreign surfers who began paddling out here in the late 1980s and 1990s. The break was so good it reminded them of a "Cloud Nine" chocolate bar — a casual nickname that stuck and eventually became the way the spot is known worldwide.',
+        'Siargao is a tectonically raised coral island in Surigao del Norte, part of the Mindanao biogeographic region. The Cloud 9 reef is a fringing reef shaped by swell, wind and tidal currents, with a deep channel running beside the takeoff zone.',
+        'Today the coastline is a hub for surf tourism, yet it remains a working fishing and farming community. Understanding that balance — between a world-class wave and a small island community — is part of visiting responsibly.',
+      ],
+      card1Title: 'How the name stuck',
+      card1Desc: 'From a chocolate-bar nickname to a globally recognised surf name — the short, memorable story of how Cloud 9 got its label.',
+      card2Title: 'Reef & wave',
+      card2Desc: 'A right-hand reef break over living coral, shaped by swell, wind and tide, with a deep channel running beside it.',
+      card3Title: 'Island community',
+      card3Desc: 'A working fishing and farming community that now shares its coastline with visitors from around the world.',
+    },
+    services: {
+      eyebrow: 'Visitor services',
+      title: 'Facilities & amenities nearby',
+      sub: 'A practical, category-based overview of what you will find around Cloud 9 and General Luna. We list types, not specific businesses, so you can plan without commercial bias.',
+      items: [
+        { title: 'Restrooms & showers', desc: 'Public and facility-based toilets and freshwater shower points sit near the boardwalk and main beach access. Keep small change handy where an attendant is present.' },
+        { title: 'Parking', desc: 'Roadside and lot parking for motorbikes and cars is available near the break; it fills early on peak swell mornings, so arrive ahead of midday.' },
+        { title: 'Food & drink', desc: 'Options range from small local eateries and barbecue spots to cafés and beachfront restaurants — rice meals, fresh seafood and international café fare.' },
+        { title: 'Lodging', desc: 'Stays span budget hostels, surf lodges, guesthouses and resorts within a short ride of the break. Book ahead in peak season (Sep–Nov).' },
+        { title: 'Convenience & supermarket', desc: 'Sari-sari stores, mini-marts and a larger grocery in General Luna cover snacks, water, sunscreen and basic supplies.' },
+        { title: 'Fuel & EV charging', desc: 'Petrol stations serve motorbikes and vehicles; formal EV charging is limited on the island, so plan electric mobility in advance.' },
+        { title: 'Board & gear rental', desc: 'Surfboards, rash guards and related gear are rented by the session or day from outlets near the beach.' },
+        { title: 'Medical & safety', desc: 'Basic first aid is available locally; the nearest hospital and pharmacy are in the General Luna / Dapa area. Carry personal medication.' },
+      ],
+    },
+    transport: {
+      eyebrow: 'Getting here',
+      title: 'How to reach Cloud 9',
+      sub: 'Cloud 9 sits in Catangnan, General Luna, on Siargao Island. Most visitors fly in, then cover the last leg by road. Below are the common ways in.',
+      groups: [
+        { title: 'By air → airport → Cloud 9', desc: 'Fly to Siargao (Sayak) Airport. From the terminal, vans and shared transfers run to General Luna and the Cloud 9 area; the drive is roughly 30–45 minutes depending on stops and road conditions.', note: 'Book transfers ahead in peak season; fares are usually per seat or per vehicle.' },
+        { title: 'Public transport', desc: 'Multicabs and jeepney-type shared vehicles link the airport, Dapa, General Luna and nearby barangays. They are the low-cost option and run on flexible, demand-based schedules rather than fixed timetables.', note: 'You may need to change vehicles for some routes; allow extra time versus a private ride.' },
+        { title: 'Motorcycle taxi & pedicab', desc: 'For short hops, motorcycle taxis (habal-habal) and pedicabs are widely used and easy to find near junctions and the beach road. Agree on the fare before boarding.', note: 'Cheapest for 1–2 people over short distances; wear a helmet where one is offered.' },
+        { title: 'Car & scooter rental', desc: 'Scooters and motorcycles are the most flexible way to explore the island; cars with drivers can also be arranged. A valid licence and caution on mixed road surfaces are advised.', note: 'Fuel is available at stations; carry a phone map as signage is limited.' },
+        { title: 'Boat trips to nearby islands', desc: 'Island-hopping boats to Guyam, Daku and Naked Islands, and to Sohoton, usually leave from General Luna or neighbouring jump-off points. Operators cluster near the tourism areas.', note: 'Trips are weather-dependent; mornings typically bring calmer seas.' },
+      ],
+    },
+    seasons: {
+      eyebrow: 'When to visit',
+      title: 'Quarterly visiting strategy',
+      sub: 'A climate-based planning view using the 30-year normal methodology (following NOAA / FWC practice) applied to Siargao’s tropical maritime record. Values are typical ranges, not guarantees — always check live conditions before you travel.',
+      method: 'Methodology: 30-year climate normals (NOAA / FWC approach) generalised to local records.',
+      cols: ['Factor', 'Q1 (Dec–Feb)', 'Q2 (Mar–May)', 'Q3 (Jun–Aug)', 'Q4 (Sep–Nov)'],
+      rows: [
+        { factor: 'Weather & climate', cells: ['Cooler, breezy trade winds; drier spells', 'Hot, humid, building swell', 'Wettest quarter; afternoon storms', 'Peak surf season; mixed weather'] },
+        { factor: 'Swell & surf', cells: ['Consistent, good for intermediate', 'Swell builds; quality improves', 'Variable; storms can close the break', 'Best, most reliable surf of the year'] },
+        { factor: 'Water quality', cells: ['Generally good; watch after heavy rain', 'Good; rivers run clearer', 'Watch after storms / heavy rain', 'Good; monitor post-rain runoff'] },
+        { factor: 'Wildlife', cells: ['Migratory birds; calm seas', 'Turtle nesting season begins', 'Rich intertidal life; hatching', 'Hatching continues; active reefs'] },
+        { factor: 'Our recommendation', cells: ['Great for surfing & escaping cold', 'Warm, good all-round visiting', 'Lush scenery; plan around rain', 'Best for surf; book early'] },
+      ],
+    },
+    routesByType: {
+      eyebrow: 'Routes by traveller',
+      title: 'Plans for different travel styles',
+      sub: 'Three starting points based on who you are travelling with and the pace you want.',
+      items: [
+        { title: 'Families with kids', tag: 'Relaxed · shallow & safe', desc: 'Boardwalk stroll, beach time at the gently sloping section, an easy meal at a family café, and a short scooter or multicab hop to a nearby viewpoint. Keep sessions short and shaded.', steps: ['Morning boardwalk walk', 'Beach & shallow swim', 'Family café lunch', 'Easy viewpoint stop'] },
+        { title: 'Photographers & nature', tag: 'Golden hour · slow', desc: 'Arrive for sunrise over the reef, shoot the break from the boardwalk and viewpoint, take a calm morning boat trip to nearby islands, then return for sunset.', steps: ['Sunrise at the break', 'Boardwalk & viewpoint', 'Morning island boat trip', 'Sunset return'] },
+        { title: 'Low-effort & accessible', tag: 'Flat · minimal walking', desc: 'Stay close to the boardwalk and beachfront, use a motorbike taxi or pedicab for short moves, and choose seated viewpoints over long treks. Rest often in shade.', steps: ['Boardwalk viewpoint', 'Shaded beachfront rest', 'Short pedicab hops', 'Easy café breaks'] },
+      ],
+    },
+    routes: {
+      eyebrow: 'Suggested itineraries',
+      title: 'Half-day & full-day plans',
+      sub: 'Two balanced templates you can adapt. Times are suggestions, not fixed schedules.',
+      halfTitle: 'Half-day (≈4h)',
+      halfDesc: 'Best if you have limited time or want a single focused visit.',
+      halfSteps: ['Arrive mid-morning', 'Walk the boardwalk & viewpoint', 'Beach time / surf watch', 'Lunch at a beachfront spot', 'Quick island or sunset stop'],
+      fullTitle: 'Full-day (≈8h)',
+      fullDesc: 'A fuller experience combining the break, food, a nearby island and a sunset.',
+      fullSteps: ['Early start & sunrise', 'Boardwalk, reef & viewpoint', 'Late-morning surf session or swim', 'Local lunch', 'Afternoon island-hopping trip', 'Sunset & dinner by the beach'],
+    },
+    stewardship: {
+      eyebrow: 'Science & responsibility',
+      title: 'Understanding & protecting the reef',
+      sub: 'Cloud 9 is a living fringing reef, not just a surf spot. A little knowledge helps you enjoy it while keeping it healthy.',
+      points: [
+        { title: 'A living reef', desc: 'The break sits on coral built over centuries by swell and tide. Live coral is fragile — never stand on or kick it, and keep fins away from the bottom.' },
+        { title: 'Sun & sea sense', desc: 'Use reef-safe sunscreen and shade. The tropical sun is strong year-round; hydration and a hat go a long way.' },
+        { title: 'Waste & waterways', desc: 'Take all rubbish with you and avoid single-use plastics. What enters a storm drain reaches the reef.' },
+        { title: 'Respect the community', desc: 'You are a guest in a working fishing village. Support local, ask before photographing people, and keep noise down near homes.' },
+        { title: 'Safe in the surf', desc: 'Know your ability, watch for the channel and other surfers, and follow local guidance on conditions and closures.' },
+      ],
+      cta: 'Small choices — reef-safe sunscreen, not standing on coral, taking your trash — keep Cloud 9 world-class for the next visitor.',
+    },
   },
   fil: {
     meta: {
-      title: 'Cloud 9 Siargao — Gabay sa Surf, Boardwalk at Pagbisita',
+      title: 'Cloud 9 Siargao: Gabay sa Surfing Area at Boardwalk',
       description:
-        'Isang praktikal na gabay sa Cloud 9 Surfing Area sa General Luna, Siargao — kaligtasan sa pag-surf, bayarin, paradahan, transportasyon, pagkain sa malapit, mga atraksyon at pribadong listahan ng biyahe sa iyong device.',
-      ogDescription: 'Maghanda para sa pagbisita sa Cloud 9 kasabay ng bahura, boardwalk at tibok ng Siargao.',
+        'Plano sa Cloud 9 Siargao: rurok ng surf Sep–Nob, boardwalk sa pagsikat ng araw, ~₱100 na bayad, papuntang General Luna, Jacking Horse at pagkain.',
+      ogDescription: 'Ang bahura, ang boardwalk at ang pagsikat ng araw — ihanda ang pagbisita sa Cloud 9 ayon sa tubig.',
+      siteName: 'Cloud 9 Siargao Visitor Guide',
+      ogImageAlt: 'Ang right-hand reef break sa Cloud 9 Surfing Area sa General Luna, Siargao',
+    },
+    intro: {
+      eyebrow: 'Cloud 9 Surfing Area · Isla ng Siargao, Pilipinas',
+      title: 'Cloud 9 Siargao:\nang alon, ang boardwalk, ang mga batayan.',
+      paragraphs: [
+        'Ang Cloud 9 Siargao — nakapangalan sa mapa bilang Cloud 9 Surfing Area — ay isang mababaw na right-hand reef break at ang kahoy na walkway sa ibabaw nito sa Barangay Catangnan, General Luna, sa Isla ng Siargao sa Pilipinas. Pumupunta ang mga surfer para sa alon; ang iba ay para sa pagsikat ng araw sa boardwalk, mga viewing deck at pinakamalinis na tanaw sa lineup.',
+        'Ang Cloud 9 boardwalk ay maikling e-trike ride hilagang-silangan mula sa sentro ng General Luna, sa dulo ng Cloud 9 Drive at ilang sandaling lakad mula sa paradahan. Kaya kapaki-pakinabang ang dalawang oras bilang batayan sa paglilibot: sapat para maglakad sa ibabaw ng bahura, manood ng ilang set at kumain sa malapit — kahit hindi ka lumangoy.',
+      ],
     },
     nav: {
       plan: 'Plano',
       gettingThere: 'Pagpunta roon',
       nearby: 'Malapit sa paligid',
+      services: 'Mga pasilidad',
+      seasons: 'Kailan bumisita',
+      routes: 'Mga itinerary',
       tripList: 'Listahan ng biyahe',
       faq: 'FAQ',
       openMap: 'BUKAS NA MAPA ↗',
@@ -313,11 +658,15 @@ export const strings: Record<LangCode, Strings> = {
       titleLine1: 'KILALANIN',
       titleLine2: 'ANG CLOUD 9',
       sub: 'Isang kahoy na boardwalk, mababaw na bahura, at isa sa pinakakilalang right-hand wave ng Pasipiko — ganito ang Siargao sa pinakamasigla nitong anyo.',
+      imageAlt: 'Ang right-hand reef break sa Cloud 9 Surfing Area sa General Luna, Siargao',
       ctaPlan: 'IHANDA ANG IYONG PAGBISITA',
       ctaReef: 'ALAMIN ANG BAHURA',
     },
     quickFacts: {
       rating: 'Rating ng Google Maps',
+      ratingCount: '3,373 na review sa Google',
+      ratingNote: 'Ang rating at bilang ng review ay sinync mula sa mga user review ng Google Maps · Setyembre 2026 ·',
+      ratingNoteLink: 'Tingnan ang lahat ng review sa Google Maps',
       hours: 'Nakatalang oras sa mapa · maaaring magbago ang mga pasilidad',
       season: 'Rurok ng panahon ng surf',
       baseline: 'Batayang oras para sa simpleng paglilibot',
@@ -376,12 +725,15 @@ export const strings: Record<LangCode, Strings> = {
       attJackingLabel: 'Atraksyon sa malapit',
       attJacking: 'Jacking Horse',
       attJackingDesc: 'Isang mas malapit at mas madaling harapin na bahura. Para sa unang beses na pag-surf, samahan ito ng lokal na tagapagturo sa halip na magsimula sa pangunahing peak ng Cloud 9.',
+      attJackingAlt: 'Ang kahoy na boardwalk ng Cloud 9 sa baybayin ng General Luna sa Siargao',
       attGuyamLabel: 'Paglilibot sa mga isla',
       attGuyam: 'Isla ng Guyam',
       attGuyamDesc: 'Isang maliit na islang napapalibutan ng mga niyog na madalas isama sa klasikong circuit ng paglilibot sa mga isla mula sa General Luna.',
+      attGuyamAlt: 'Mga puno ng niyog at buhangin sa Isla ng Guyam, Siargao',
       attMagpupungkoLabel: 'Karagdagan sa araw-araw na biyahe',
       attMagpupungko: 'Magpupungko',
       attMagpupungkoDesc: 'Isang biyahe pahilaga ng Siargao na kilala sa mga rock formation at tidal pool. Suriin muna ang lokal na tides at mga kondisyon ng pagpasok bago pumunta.',
+      attMagpupungkoAlt: 'Mga rock formation at tidal pool sa Magpupungko, Siargao',
     },
     tripList: {
       eyebrow: 'Iyong listahan ng Siargao',
@@ -434,6 +786,14 @@ export const strings: Record<LangCode, Strings> = {
           q: 'Dapat ba akong magdala ng cash?',
           a: 'Oo. Ang maliit na halaga ay kapaki-pakinabang para sa mga lokal na bayarin, transportasyon, meryenda, board rental, at maliliit na negosyo kahit na lalong karaniwan ang digital na pagbabayad sa Siargao.',
         },
+        {
+          q: 'Maaari bang bisitahin ang Cloud 9 boardwalk kahit hindi mag-surf?',
+          a: 'Oo. Ang boardwalk mismo ang pangunahing dahilan ng pagpunta ng mga hindi surfer: nagbibigay ito ng ligtas at tuyong tanaw sa bahura, sa lineup at sa pagsikat ng araw, na may mga café at surf shop sa kahabaan ng Cloud 9 Drive sa likod nito. Magdala ng maliit na halaga para sa bayad sa pinamamahalaang pasukan o boardwalk, at asahan na mas maraming tao tuwing pagsikat at paglubog ng araw at kapag malakas ang alon.',
+        },
+        {
+          q: 'Magkano ang aralin sa surf o upa ng board sa Cloud 9?',
+          a: 'Ang upa ng board at mga one-to-one na aralin ay pinapatakbo ng mga independiyenteng tindahan at tagapagturo sa paligid ng General Luna at sa access road ng Cloud 9. Nag-iiba ang presyo ayon sa panahon, uri ng board at haba ng paggamit, kaya ituring lamang na panimulang batayan ang anumang presyong mabasa ka, ihambing ang dalawa o tatlong tindahan sa Cloud 9 Drive, at pagkasunduan muna ang halaga at kasama nito bago magbayad.',
+        },
       ],
     },
     reefRule: {
@@ -447,6 +807,11 @@ export const strings: Record<LangCode, Strings> = {
       sourcesLabel: 'Pinagmumulan ng impormasyon',
       sourcesBody:
         'Ang gabay sa pagbisita ay batay sa tala ng Cloud 9 at sa gabay ng turismo ng Pilipinas. Laging muling suriin ang tides, surf, bayarin at mga kondisyon ng pagpasok sa lokal na lugar.',
+      sourcesRatingLine: 'Rating · sinync Setyembre 2026',
+      reviewSourceNote:
+        'Sinync mula sa mga user review ng Google Maps; oras ng sync ay Setyembre 2026. Ang copyright ay sa mga orihinal na may-akda at Google Maps.',
+      viewAllReviews: 'Tingnan ang lahat ng review sa Google Maps',
+      govtTourismLine: 'Bisitahin ang Department of Tourism ng Pilipinas para sa opisyal na impormasyong pangturismo ↗',
       creditsLabel: 'Pagkilala sa larawan',
       creditsBody:
         'Cloud 9: Spraken eboy2887 · Boardwalk: JupitReyes · Guyam: Michael Angelo Luna · Magpupungko: Wolfgang Hägele. Lahat ay CC BY-SA 4.0 sa pamamagitan ng Wikimedia Commons. Ang mga lokal na kopya ay hindi binago; ang mga crop ng display ay ginagawa sa pamamagitan ng CSS.',
@@ -455,6 +820,163 @@ export const strings: Record<LangCode, Strings> = {
       attractionName: 'Cloud 9 Surfing Area',
       attractionDesc:
         'Gabay sa pagbisita sa Cloud 9 Surfing Area sa General Luna, Siargao: isang tanyag na bahura sa Pasipiko at boardwalk na kilala sa world-class na pag-surf, tanawin ng pagsikat ng araw at kultura ng surf.',
+    },
+    weather: {
+      eyebrow: 'Mga lokal na kondisyon',
+      title: 'Panahon at forecast sa Cloud 9',
+      sub: 'Live na kondisyon at multi-day na taya para sa Cloud 9 break, mula sa isang meteorological model. Gamitin ito para planuhin ang session, anino at rain gear.',
+      loading: 'Kinukuha ang kasalukuyang kondisyon…',
+      error: 'Hindi sandaling available ang live na panahon. Subukang muli mamaya.',
+      feelsLike: 'Ramaing parang',
+      humidity: 'Halumigmig',
+      wind: 'Hangin',
+      uv: 'UV',
+      chanceOfRain: 'Tsansa ng ulan',
+      today: 'Ngayon',
+      updated: 'Na-update',
+      forecast: '7-araw na taya',
+      travelAdvice: 'Paglabas',
+      activityTips: 'Anong gawin',
+      essentials: 'Dalhin mo',
+      riskAlert: 'Babala sa kaligtasan',
+      noWarning: 'Walang kasalukuyang weather warning',
+      beachRef: 'Kondisyon sa beach',
+      waveHeight: 'Taas ng alon',
+      seaTemp: 'Temperatura ng dagat',
+      tides: 'Tides',
+      highTide: 'High tide',
+      lowTide: 'Low tide',
+      tideNote: 'Ang Cloud 9 ay pinakamaganda sa gitnang hanggang mataas na tide.',
+      adv: {
+        rainHigh: 'Mataas ang tsansa ng ulan — magdala ng pang-ulan.',
+        rainLight: 'Mahinang ulan: madulas ang daan, mag-ingat sa paglakad.',
+        hotTemp: 'Mainit — iwasan ang tirik na araw nang tanghali.',
+        uvHigh: 'Matindi ang UV — protektahan ang balat.',
+        tempDiff: 'Malaki ang pagkakaiba ng init sa gabi — magdala ng pananggal lamig.',
+        cold: 'Malamig — magdamit nang maigid.',
+        wind56: 'Ma hangin — lumalakas ang hangin.',
+        sunny: 'Malinaw ang langit — mainam sa labas.',
+        cloudy: 'Halong liwanag — komportable para sa mahabang lakad.',
+        actRainIndoor: 'Piliin ang mga indoor na lugar; ipagpaliban ang hike at beach.',
+        actRainOutdoor: 'Hindi gaanong masaya ang mga open-air na activities.',
+        actHotShort: 'Iksi ang oras sa labas; magpahinga sa lilim.',
+        actSunView: 'Mainam para sa pagsikat at paglubog ng araw.',
+        actSunOutdoor: 'Perpekto para sa outdoor sightseeing.',
+        actCloudyPhoto: 'Magandang liwanag para sa litrato; walang masakit na araw.',
+        actBeachWind: 'Ang mga boat trip at open-air ride ay maaaring huminto dahil sa hangin.',
+        actRainHeavyOutdoor: 'Hindi magandang araw para sa labas; maaaring tumigil ang boat at cable car.',
+        actThunderWater: 'Malaki ang tsansang sarado ang water activities — manatili sa lupa.',
+        actFog: 'Mababa ang visibility — hindi mainam para sa tanawin ng dagat o bundok.',
+        essUmbrella: 'Payong / raincoat',
+        essFoldUmbrella: 'Nalalaming payong',
+        essRaincoat: 'Raincoat (iwasan ang mahabang payong — maambon)',
+        essWater: 'Sapat na tubig inumin',
+        essSun: 'Sunscreen, salamin, sumbrero',
+        essSunlight: 'Huwag kalimutan ang sun protection',
+        essThick: 'Pamigkis at scarf',
+        essHat: 'Ang sumbrero ay pwedeng lumipad — iwasan ang maluluwang skirt',
+        essMask: 'Face mask (haze / mababang visibility)',
+        riskRainHeavy: 'Malakas na ulan — iwasan ang lambak at mababang lugar.',
+        riskThunder: 'Panganib ng kulog — huwag umakyat, lumangoy, o humilong sa ilalim ng puno.',
+        riskWind7: 'Malakas na hangin — lumayo sa billboard at coastal rocks.',
+        riskFog: 'Makapal na hamog — maaaring maantala ang ferry at flight.',
+        surfSmall: 'Maliit at kalmadong alon — mainam para sa langoy at baguhan.',
+        surfOk: 'Katamtamang alon — magandang kondisyon para sa surfing.',
+        surfBig: 'Mas malalaking alon — para lang sa may karanasan.',
+        surfCaution: 'Sobrang laking alon — mag-ingat sa pagpasok sa tubig.',
+        surfCold: 'Medyo malamig ang dagat — nakakatulong ang wetsuit.',
+      },
+    },
+    heritage: {
+      eyebrow: 'Lugar at kuwento',
+      title: 'Ang kuwento sa likod ng Cloud 9',
+      paragraphs: [
+        'Ang Cloud 9 ay ang pangalan ng tanyag na right-hand reef break sa labas ng Catangnan, sa bayan ng General Luna sa Isla ng Siargao. Humahampas ang alon sa isang buhay na bahura at itinuturing na isa sa pinakapantay at pinakamasining na surf spot sa Pilipinas.',
+        'Sinabi na ang pangalan ay galing sa mga dayuhang surfer na nagsimulang lumangoy dito noong huling bahagi ng dekada 1980 at 1990. Napakaganda ng break kaya naalala nila ang isang "Cloud Nine" na chocolate bar — isang pabirong palayaw na nanatili at naging kilalang tawag sa spot sa buong mundo.',
+        'Ang Siargao ay isang tectonically raised coral island sa Surigao del Norte, bahagi ng Mindanao biogeographic region. Ang bahura ng Cloud 9 ay isang fringing reef na hinubog ng alon, hangin at tidal currents, na may malalim na channel sa tabi ng takeoff zone.',
+        'Ngayon, ang baybayin ay isang hub para sa surf tourism, ngunit nananatili itong isang nagtatrabahong komunidad ng mga mangingisda at magsasaka. Ang pag-unawa sa balanseng iyon — sa pagitan ng world-class na alon at maliit na komunidad ng isla — ay bahagi ng pagbisita nang responsable.',
+      ],
+      card1Title: 'Paano napanatili ang pangalan',
+      card1Desc: 'Mula sa pabirong palayaw na chocolate bar hanggang sa globally recognised na pangalang surf — ang maikling, madaling tandaan na kuwento kung paano nakuha ang Cloud 9.',
+      card2Title: 'Bahura at alon',
+      card2Desc: 'Isang right-hand reef break sa ibabaw ng buhay na coral, hinubog ng alon, hangin at tide, na may malalim na channel sa tabi nito.',
+      card3Title: 'Komunidad ng isla',
+      card3Desc: 'Isang nagtatrabahong komunidad ng mga mangingisda at magsasaka na ngayo’y nagbabahagi ng baybayin sa mga bisita mula sa buong mundo.',
+    },
+    services: {
+      eyebrow: 'Mga serbisyo para sa bisita',
+      title: 'Mga pasilidad at amenity sa malapit',
+      sub: 'Isang praktikal, batay sa kategorya na pangkalahatang tanaw sa makikita mo sa paligid ng Cloud 9 at General Luna. Inililista namin ang mga uri, hindi ang mga tiyak na negosyo, upang makapagplano ka nang walang commercial bias.',
+      items: [
+        { title: 'Mga banyo at shower', desc: 'May mga pampubliko at nasa pasilidad na banyo at freshwater shower point malapit sa boardwalk at pangunahing beach access. Magdala ng maliit na halaga para sa attendant kung mayroon.' },
+        { title: 'Paradahan', desc: 'May paradahan sa gilid ng kalsada at lot para sa motor at kotse malapit sa break; napupuno nang maaga tuwing malakas na alon, kaya pumunta nang maaga bago tanghali.' },
+        { title: 'Pagkain at inumin', desc: 'Ang mga pagpipilian ay mula sa maliliit na lokal na kainan at barbecue hanggang sa café at beachfront restaurant — rice meals, sariwang seafood at international café fare.' },
+        { title: 'Tuluyan', desc: 'Ang mga stay ay mula sa budget hostel, surf lodge, guesthouse at resort na maikling biyahe mula sa break. Mag-book nang maaga sa rurok ng panahon (Sep–Nov).' },
+        { title: 'Convenience at supermarket', desc: 'Ang mga sari-sari store, mini-mart at mas malaking grocery sa General Luna ay may snacks, tubig, sunscreen at mga pangunahing supply.' },
+        { title: 'Fuel at EV charging', desc: 'Ang mga petrol station ay para sa motor at sasakyan; limitado ang formal na EV charging sa isla, kaya planuhin nang maaga ang electric mobility.' },
+        { title: 'Upa ng board at gear', desc: 'Ang surfboard, rash guard at kaugnay na gear ay inuupahan bawat session o araw mula sa mga outlet malapit sa beach.' },
+        { title: 'Medikal at kaligtasan', desc: 'May basic first aid sa lokal; ang pinakamalapit na ospital at pharmacy ay nasa General Luna / Dapa area. Magdala ng personal na gamot.' },
+      ],
+    },
+    transport: {
+      eyebrow: 'Pagpunta rito',
+      title: 'Paano makarating sa Cloud 9',
+      sub: 'Ang Cloud 9 ay nasa Catangnan, General Luna, sa Isla ng Siargao. Karamihan ng bisita ay sumasakay ng eroplano, pagkatapos ay naglalakbay sa huling bahagi sa pamamagitan ng kalsada. Narito ang mga karaniwang paraan.',
+      groups: [
+        { title: 'Sa pamamagitan ng eroplano → airport → Cloud 9', desc: 'Sumakay ng eroplano patungong Siargao (Sayak) Airport. Mula sa terminal, ang mga van at shared transfer ay papunta sa General Luna at Cloud 9 area; ang biyahe ay tumatagal ng mga 30–45 minuto depende sa mga humpahin at kondisyon ng kalsada.', note: 'Mag-book ng transfer nang maaga sa rurok ng panahon; ang pamasahe ay karaniwang bawat upuan o bawat sasakyan.' },
+        { title: 'Pampublikong transportasyon', desc: 'Ang mga multicab at jeepney-type na shared vehicle ay nag-uugnay sa airport, Dapa, General Luna at mga kalapit na barangay. Ito ang murang opsyon at tumatakbo ayon sa demand, hindi sa nakatakdeng oras.', note: 'Maaaring kailanganing magpalit ng sasakyan para sa ilang ruta; maglaan ng dagdag na oras kumpara sa pribadong sakay.' },
+        { title: 'Motorcycle taxi at pedicab', desc: 'Para sa maikling biyahe, ang motorcycle taxi (habal-habal) at pedicab ay laganap at madaling mahanap malapit sa mga junction at beach road. Magkasundo sa pamasahe bago sumakay.', note: 'Pinakamurang para sa 1–2 tao sa maikling distansya; magsuot ng helmet kung inoffer.' },
+        { title: 'Upa ng kotse at scooter', desc: 'Ang scooter at motorcycle ang pinakamalaking kakayahang umangkop sa paglibot sa isla; maaari ding ayusin ang kotse na may driver. Kailangan ng wastong lisensya at ingat sa halo-halong kalsada.', note: 'May fuel sa mga station; magdala ng phone map dahil limitado ang mga signage.' },
+        { title: 'Mga biyahe sa bangka patungo sa mga kalapit na isla', desc: 'Ang mga island-hopping boat patungo sa Guyam, Daku at Naked Islands, at patungo sa Sohoton, ay karaniwang umaalis mula sa General Luna o mga kalapit na jump-off point. Ang mga operator ay nasa paligid ng mga tourism area.', note: 'Ang mga biyahe ay depende sa panahon; karaniwang mahinahon ang dagat sa umaga.' },
+      ],
+    },
+    seasons: {
+      eyebrow: 'Kailan bumisita',
+      title: 'Estratehiya ng pagbisita bawat quarter',
+      sub: 'Isang climate-based na pangplano na tanaw gamit ang 30-year normal methodology (sumusunod sa praktis ng NOAA / FWC) na inilapat sa tropical maritime record ng Siargao. Ang mga halaga ay karaniwang saklaw, hindi garantiya — laging suriin ang live na kondisyon bago umalis.',
+      method: 'Methodology: 30-year climate normals (NOAA / FWC approach) na gineneralisa sa lokal na record.',
+      cols: ['Factor', 'Q1 (Dis–Peb)', 'Q2 (Mar–May)', 'Q3 (Hun–Ago)', 'Q4 (Set–Nob)'],
+      rows: [
+        { factor: 'Panahon at klima', cells: ['Mas malamig, ma hangin na trade winds; mas tuyo', 'Mainit, maalinsangan, tumataas ang swell', 'Pinakabasang quarter; hapon na bagyo', 'Rurok ng surf season; halo-halong panahon'] },
+        { factor: 'Swell at surf', cells: ['Pantay, mabuti para sa intermediate', 'Tumataas ang swell; bumubuti ang kalidad', 'Magkakaiba; pwedeng isara ng bagyo ang break', 'Pinakamaganda, pinakamapagkakatiwalaang surf ng taon'] },
+        { factor: 'Kalidad ng tubig', cells: ['Kadalasang mabuti; bantayan pagkatapos ng ulan', 'Mabuti; mas malinaw ang ilog', 'Bantayan pagkatapos ng bagyo / malakas na ulan', 'Mabuti; subaybayan ang runoff pagkatapos ng ulan'] },
+        { factor: 'Wildlife', cells: ['Migratory birds; mahinahong dagat', 'Nagsisimula ang turtle nesting season', 'Mayamang intertidal life; pagkapisa', 'Nagpapatuloy ang pagkapisa; aktibong reef'] },
+        { factor: 'Aming rekomendasyon', cells: ['Mainam para sa surf at pagtakas sa ginaw', 'Mainit, mabuting all-round na pagbisita', 'Sagana ang tanawin; magplano ayon sa ulan', 'Pinakamainam para sa surf; mag-book nang maaga'] },
+      ],
+    },
+    routesByType: {
+      eyebrow: 'Ruta ayon sa biyahero',
+      title: 'Mga plano para sa iba’t ibang estilo ng paglalakbay',
+      sub: 'Tatlong panimulang punto batay sa kasama mo at ang ritmong nais mo.',
+      items: [
+        { title: 'Pamilya na may mga bata', tag: 'Relaxed · mababaw at ligtas', desc: 'Paglakad sa boardwalk, oras sa beach sa mababaw na bahagi, madaling kain sa family café, at maikling scooter o multicab hop patungo sa kalapit na viewpoint. Panatilihing maikli at may anino ang mga sesyon.', steps: ['Umaga na lakad sa boardwalk', 'Beach at mababaw na paglangoy', 'Tanghalian sa family café', 'Madaling hinto sa viewpoint'] },
+        { title: 'Mga photographer at kalikasan', tag: 'Golden hour · mabagal', desc: 'Dumating para sa pagsikat ng araw sa ibabaw ng bahura, kuhaan ang break mula sa boardwalk at viewpoint, sumakay ng kalmadong bangka sa umaga patungo sa mga kalapit na isla, pagkatapos bumalik para sa sunset.', steps: ['Pagsikat ng araw sa break', 'Boardwalk at viewpoint', 'Umaga na bangka patungo sa isla', 'Bumalik para sa sunset'] },
+        { title: 'Mababa ang effort at accessible', tag: 'Flat · kaunting lakad', desc: 'Manatili malapit sa boardwalk at beachfront, gumamit ng motor taxi o pedicab para sa maikling biyahe, at piliin ang nakaupo na viewpoint kaysa mahabang lakaran. Magpahinga nang madalas sa anino.', steps: ['Viewpoint sa boardwalk', 'Pahinga sa beachfront na may anino', 'Maikling pedicab hops', 'Madaling pahinga sa café'] },
+      ],
+    },
+    routes: {
+      eyebrow: 'Mga iminungkahing itinerary',
+      title: 'Kalahating araw at buong araw na plano',
+      sub: 'Dalawang balanseng template na maaari mong iangkop. Ang mga oras ay mungkahi, hindi nakatakdeng iskedyul.',
+      halfTitle: 'Kalahating araw (≈4h)',
+      halfDesc: 'Pinakamainam kung limitado ang oras o gusto mo ng iisang focused na pagbisita.',
+      halfSteps: ['Dumating sa gitna ng umaga', 'Lakarin ang boardwalk at viewpoint', 'Oras sa beach / pagmasid sa surf', 'Tanghalian sa beachfront na lugar', 'Mabilis na island o sunset stop'],
+      fullTitle: 'Buong araw (≈8h)',
+      fullDesc: 'Isang mas buong karanasan na pinagsasama ang break, pagkain, kalapit na isla at sunset.',
+      fullSteps: ['Maagang simula at pagsikat ng araw', 'Boardwalk, reef at viewpoint', 'Late-morning surf session o paglangoy', 'Lokal na tanghalian', 'Hapon na island-hopping trip', 'Sunset at hapunan sa tabi ng beach'],
+    },
+    stewardship: {
+      eyebrow: 'Agham at responsibilidad',
+      title: 'Pag-unawa at pagprotekta sa bahura',
+      sub: 'Ang Cloud 9 ay isang buhay na fringing reef, hindi lang isang surf spot. Ang kaunting kaalaman ay tumutulong sa iyong maenjoy ito habang pinapanatiling malusog.',
+      points: [
+        { title: 'Isang buhay na reef', desc: 'Ang break ay nasa coral na hinubog sa loob ng mga siglo ng alon at tide. Ang buhay na coral ay marupok — huwag tumapak o sipain ito, at layuan ang ilalim ng mga palayok.' },
+        { title: 'Araw at dagat', desc: 'Gamitin ang reef-safe sunscreen at anino. Matindi ang tropical sun buong taon; ang hydration at sumbrero ay malaking tulong.' },
+        { title: 'Basura at tubig', desc: 'Isama ang lahat ng basura at iwasan ang single-use plastics. Ang napunta sa drain ay umaabot sa reef.' },
+        { title: 'Igalang ang komunidad', desc: 'Bisita ka sa isang nagtatrabahong fishing village. Suportahan ang lokal, magtanong bago kuhanan ng larawan ang mga tao, at huwag maingay malapit sa mga tahanan.' },
+        { title: 'Ligtas sa surf', desc: 'Alamin ang iyong kakayahan, bantayan ang channel at ibang surfer, at sundin ang lokal na gabay sa kondisyon at pagsasara.' },
+      ],
+      cta: 'Ang maliliit na pagpili — reef-safe sunscreen, huwag tapakan ang coral, pagdala ng sariling basura — ay nagpapanatiling world-class ang Cloud 9 para sa susunod na bisita.',
     },
   },
 };

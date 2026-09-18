@@ -32,15 +32,31 @@ pnpm build
 
 The production origin has exactly one project-level configuration point: the `site` constant in `astro.config.ts`.
 
-It intentionally starts as an empty string. In that state:
+It is set to `https://siargaocloud9.org`. That single value drives every absolute URL the site emits:
 
-- the project still builds;
-- canonical and `og:url` are omitted;
-- `og:image` gracefully uses a root-relative path;
-- absolute URL fields are omitted from JSON-LD;
-- `@astrojs/sitemap` is not enabled, so no sitemap with a fake host is emitted.
+- `<link rel="canonical">` on `/` and `/fil/`;
+- `og:url`, `og:image`, `twitter:*` tags;
+- absolute `hreflang` alternate URLs (required by Google — relative hreflang values are ignored);
+- absolute `url` / `image` fields in JSON-LD;
+- `@astrojs/sitemap`, which emits `sitemap-index.xml` into `dist/`.
 
-When a real domain is ready, put its full origin in that `site` constant and rebuild. Astro will then provide the single source used by canonical, Open Graph, JSON-LD and the sitemap integration.
+If the domain ever changes, update that one constant and rebuild; nothing else references the host.
+
+## HTTPS-only delivery (HTTP → HTTPS 301)
+
+Search Console must only ever see the HTTPS origin. Two layers provide that:
+
+1. **Cloudflare dashboard (authoritative, do this once)** — SSL/TLS → Edge Certificates → **Always Use HTTPS: On**. This issues the 301 from `http://siargaocloud9.org/*` to `https://siargaocloud9.org/*`. Also keep **Automatic HTTPS Rewrites** on.
+2. **`public/_headers`** — ships `Strict-Transport-Security` plus hardening headers and a seven-day cache policy for `/images/*`, applied by Workers Static Assets to static asset responses.
+
+`_redirects` cannot do this: Cloudflare's `_redirects` support applies to file paths only and explicitly does not support domain-level redirects.
+
+## Search Console / SEO checklist
+
+- `public/robots.txt` allows everything and points to the generated `https://siargaocloud9.org/sitemap-index.xml`.
+- Each page emits `TouristAttraction` (with `LocalBusiness`) and `FAQPage` JSON-LD, both generated from `src/i18n/ui.ts`, so English and Filipino stay in sync.
+- Titles, meta descriptions and Open Graph copy live in the `meta` block of each language in `src/i18n/ui.ts`. Keep them intentional: `title` under ~60 characters, `description` under ~160.
+- After a deploy, submit the HTTPS sitemap once in Search Console and request indexing for `/` and `/fil/`.
 
 ## Cloudflare Workers
 

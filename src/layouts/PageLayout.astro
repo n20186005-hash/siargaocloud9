@@ -18,9 +18,17 @@ const otherPrefix = otherLang === defaultLang ? '/' : `/${otherLang}/`;
 const pathname = Astro.url.pathname.replace(/^\/(en|fil)\/?/, '').replace(/^\/$/, '') || '';
 const alternatePath = `${otherPrefix}${pathname}${pathname.endsWith('/') ? '' : ''}`.replace(/\/+$/, '/') || (otherPrefix === '/' ? '/' : otherPrefix);
 
+const siteOrigin = Astro.site ? Astro.site.toString().replace(/\/$/, '') : '';
+const absolute = (path: string) => (siteOrigin ? `${siteOrigin}${path.startsWith('/') ? path : `/${path}`}` : path);
+
 const canonicalUrl = Astro.site ? new URL(prefix ? `${prefix}/` : '/', Astro.site).toString() : undefined;
-const ogImage = Astro.site ? new URL('/images/cloud9-hero.jpg', Astro.site).toString() : '/images/cloud9-hero.jpg';
+const selfHref = absolute(prefix ? `${prefix}/` : '/');
+const alternateHref = absolute(alternatePath);
+const xDefaultHref = absolute('/');
+const ogImage = absolute('/images/cloud9-hero.jpg');
 const schemaImage = Astro.site ? new URL('/images/cloud9-hero.jpg', Astro.site).toString() : undefined;
+const mapUrl = 'https://maps.app.goo.gl/9QxXhm87kWjkYFy27';
+const govtTourismUrl = 'https://www.tourism.gov.ph';
 
 const itineraryItems = t.tripList.items.map((item, idx) => ({
   id: `item-${idx}`,
@@ -31,11 +39,13 @@ const itineraryItems = t.tripList.items.map((item, idx) => ({
 const attractionLd = {
   '@context': 'https://schema.org',
   '@type': ['TouristAttraction', 'LocalBusiness'],
+  ...(canonicalUrl ? { '@id': `${canonicalUrl}#attraction` } : {}),
   name: t.schema.attractionName,
+  alternateName: ['Cloud 9', 'Cloud 9 Siargao'],
   description: t.schema.attractionDesc,
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'R578+F36 Siargao Island',
+    streetAddress: 'Cloud 9 Drive, Catangnan (R578+F36)',
     addressLocality: 'General Luna',
     addressRegion: 'Surigao del Norte',
     addressCountry: 'PH',
@@ -45,6 +55,11 @@ const attractionLd = {
     latitude: 9.8136625,
     longitude: 126.1651406,
   },
+  hasMap: mapUrl,
+  sameAs: [mapUrl, govtTourismUrl],
+  publicAccess: true,
+  touristType: ['Surfers', 'Sightseers', 'Backpackers'],
+  availableLanguage: ['English', 'Filipino'],
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
@@ -53,13 +68,6 @@ const attractionLd = {
       closes: '23:59',
     },
   ],
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.5',
-    reviewCount: '3347',
-    bestRating: '5',
-    worstRating: '1',
-  },
   ...(canonicalUrl ? { url: canonicalUrl } : {}),
   ...(schemaImage ? { image: schemaImage } : {}),
 };
@@ -81,26 +89,41 @@ const faqLd = {
 <html lang={langConfig.code}>
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#083B48" />
-    <meta name="description" content={t.meta.description} />
     <title>{t.meta.title}</title>
+    <meta name="description" content={t.meta.description} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
-    <link rel="alternate" hreflang={langConfig.code} href={canonicalUrl ?? alternatePath} />
-    <link rel="alternate" hreflang={languages[otherLang].code} href={alternatePath.startsWith('http') ? alternatePath : (Astro.site ? new URL(alternatePath, Astro.site).toString() : alternatePath)} />
-    <link rel="alternate" hreflang="x-default" href={Astro.site ? new URL('/', Astro.site).toString() : '/'} />
+    <link rel="alternate" hreflang={langConfig.code} href={selfHref} />
+    <link rel="alternate" hreflang={languages[otherLang].code} href={alternateHref} />
+    <link rel="alternate" hreflang="x-default" href={xDefaultHref} />
+    <link rel="preload" as="image" href="/images/cloud9-hero.jpg" fetchpriority="high" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t.meta.siteName} />
     <meta property="og:title" content={t.meta.title} />
     <meta property="og:description" content={t.meta.ogDescription} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={t.meta.ogImageAlt} />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="854" />
     {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
     <meta property="og:locale" content={langConfig.locale} />
+    <meta property="og:locale:alternate" content={languages[otherLang].locale} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={t.meta.title} />
+    <meta name="twitter:description" content={t.meta.ogDescription} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={t.meta.ogImageAlt} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Cloud 9 Siargao" />
     <script type="application/ld+json" set:html={JSON.stringify(attractionLd)}></script>
     <script type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>
 
@@ -112,12 +135,15 @@ const faqLd = {
     <header class="absolute inset-x-0 top-0 z-30 border-b border-white/15 bg-[#083b48]/35 text-white backdrop-blur-md">
       <div class="shell flex min-h-20 items-center justify-between gap-6">
         <a href={`${prefix}/#top`} class="shrink-0" aria-label={t.meta.title}>
-          <img src="/logo.svg" alt={t.meta.title.split('—')[0].trim()} width="210" height="52" class="h-12 w-auto rounded-md bg-white/90 px-2 py-1" />
+          <img src="/logo.svg" alt={t.meta.siteName} width="210" height="52" class="h-12 w-auto rounded-md bg-white/90 px-2 py-1" />
         </a>
         <nav aria-label="Main navigation" class="hidden items-center gap-6 text-sm font-bold md:flex">
           <a href={`${prefix}/#visit`} class="transition hover:text-[#ffd18b]">{t.nav.plan}</a>
           <a href={`${prefix}/#getting-there`} class="transition hover:text-[#ffd18b]">{t.nav.gettingThere}</a>
           <a href={`${prefix}/#nearby`} class="transition hover:text-[#ffd18b]">{t.nav.nearby}</a>
+          <a href={`${prefix}/#services`} class="transition hover:text-[#ffd18b]">{t.nav.services}</a>
+          <a href={`${prefix}/#seasons`} class="transition hover:text-[#ffd18b]">{t.nav.seasons}</a>
+          <a href={`${prefix}/#routes`} class="transition hover:text-[#ffd18b]">{t.nav.routes}</a>
           <a href={`${prefix}/#trip-list`} class="transition hover:text-[#ffd18b]">{t.nav.tripList}</a>
           <a href={`${prefix}/#faq`} class="transition hover:text-[#ffd18b]">{t.nav.faq}</a>
           <a href={alternatePath} class="transition hover:text-[#7ee5d7]" hreflang={languages[otherLang].code}>{languages[otherLang].label}</a>
@@ -131,7 +157,7 @@ const faqLd = {
             {languages[otherLang].label}
           </a>
           <a
-            href="https://maps.app.goo.gl/9QxXhm87kWjkYFy27"
+            href={mapUrl}
             target="_blank"
             rel="noopener noreferrer"
             class="rounded-full border border-white/35 bg-white/10 px-4 py-2 text-xs font-extrabold tracking-wide text-white transition hover:bg-white hover:text-[#083b48]"
@@ -147,7 +173,7 @@ const faqLd = {
       <section class="relative isolate min-h-[800px] overflow-hidden bg-[#083b48] text-white">
         <img
           src="/images/cloud9-hero.jpg"
-          alt={t.hero.sub}
+          alt={t.hero.imageAlt}
           width="1280"
           height="854"
           fetchpriority="high"
@@ -176,8 +202,22 @@ const faqLd = {
       <section aria-label="Quick facts" class="relative z-10 -mt-1 bg-[#083b48] text-white">
         <div class="shell grid grid-cols-2 border-x border-white/10 md:grid-cols-4">
           <div class="border-b border-r border-white/10 p-5 md:border-b-0 md:p-7">
-            <p class="text-3xl font-black text-[#7ee5d7]">4.5 / 5</p>
+            <p class="text-3xl font-black text-[#7ee5d7]">4.5 <span class="text-lg font-bold text-white/70">/ 5</span></p>
             <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.rating}</p>
+            <p class="mt-1 text-xs text-white/55">{t.quickFacts.ratingCount}</p>
+            <p class="mt-3 text-[11px] leading-4 text-white/45">
+              {t.quickFacts.ratingNote}{' '}
+              <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="underline decoration-white/30 underline-offset-2 transition hover:text-white">{t.quickFacts.ratingNoteLink} ↗</a>
+            </p>
+            <p class="mt-3 text-[11px] leading-4 text-white/45">{t.footer.reviewSourceNote}</p>
+            <a
+              href={mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 inline-flex items-center rounded-full border border-white/30 px-3 py-1.5 text-[11px] font-bold text-white transition hover:bg-white hover:text-[#083b48]"
+            >
+              {t.footer.viewAllReviews} ↗
+            </a>
           </div>
           <div class="border-b border-white/10 p-5 md:border-b-0 md:border-r md:p-7">
             <p class="text-3xl font-black text-[#ffd18b]">24 hours</p>
@@ -190,6 +230,330 @@ const faqLd = {
           <div class="p-5 md:p-7">
             <p class="text-3xl font-black text-[#ffd18b]">≈ 2 hours</p>
             <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.baseline}</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="weather" class="shell scroll-mt-24 py-16 md:py-20">
+        <div class="grid gap-8 lg:grid-cols-[.72fr_1.28fr] lg:gap-14">
+          <div>
+            <p class="eyebrow text-[#0a6e86]">{t.weather.eyebrow}</p>
+            <h2 class="section-title mt-5 text-[#083b48]">{t.weather.title}</h2>
+            <p class="mt-6 max-w-lg leading-7 text-[#56625f]">{t.weather.sub}</p>
+            <p id="weather-updated" class="mt-4 text-xs font-semibold text-[#7a8a87]"></p>
+          </div>
+          <div class="space-y-4">
+            <div id="weather-error" class="hidden rounded-[1.2rem] bg-[#fff3e6] p-5 text-sm font-semibold text-[#6d3e28]"></div>
+            <div class="rounded-[2rem] border border-[#083b48]/10 bg-white p-6 shadow-[0_28px_70px_rgba(8,59,72,.10)] md:p-8">
+              <div id="weather-current" class="text-[#587078]">{t.weather.loading}</div>
+              <div id="weather-beach" class="mt-5 hidden rounded-[1.2rem] bg-[#edf9f5] p-4"></div>
+              <div id="weather-tide" class="mt-5 hidden rounded-[1.2rem] bg-[#eaf4fb] p-4"></div>
+              <div id="weather-risk" class="mt-5"></div>
+              <div id="weather-advice" class="mt-5 grid gap-3 sm:grid-cols-3"></div>
+            </div>
+            <div class="rounded-[2rem] border border-[#083b48]/10 bg-white p-6 shadow-[0_28px_70px_rgba(8,59,72,.10)] md:p-8">
+              <p class="mb-3 text-xs font-black uppercase tracking-[.18em] text-[#0a6e86]">{t.weather.forecast}</p>
+              <div id="weather-forecast" class="grid grid-cols-4 gap-2 sm:grid-cols-7"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <script is:inline define:vars={{ weatherCopy: t.weather, weatherLang: lang }}>
+        (function () {
+          const currentEl = document.getElementById('weather-current');
+          const beachEl = document.getElementById('weather-beach');
+          const tideEl = document.getElementById('weather-tide');
+          const riskEl = document.getElementById('weather-risk');
+          const adviceEl = document.getElementById('weather-advice');
+          const forecastEl = document.getElementById('weather-forecast');
+          const updatedEl = document.getElementById('weather-updated');
+          const errorEl = document.getElementById('weather-error');
+
+          const WMO = {
+            0: { e: '☀️', en: 'Clear sky', fil: 'Malinaw na langit' },
+            1: { e: '🌤️', en: 'Mainly clear', fil: 'Halos malinaw' },
+            2: { e: '⛅', en: 'Partly cloudy', fil: 'Bahagyang maulap' },
+            3: { e: '☁️', en: 'Overcast', fil: 'Maulap' },
+            45: { e: '🌫️', en: 'Fog', fil: 'Hamog' },
+            48: { e: '🌫️', en: 'Rime fog', fil: 'Hamog' },
+            51: { e: '🌦️', en: 'Light drizzle', fil: 'Mahinang ambon' },
+            53: { e: '🌦️', en: 'Drizzle', fil: 'Ambon' },
+            55: { e: '🌧️', en: 'Dense drizzle', fil: 'Makapal na ambon' },
+            61: { e: '🌧️', en: 'Light rain', fil: 'Mahinang ulan' },
+            63: { e: '🌧️', en: 'Rain', fil: 'Ulan' },
+            65: { e: '🌧️', en: 'Heavy rain', fil: 'Malakas na ulan' },
+            66: { e: '🌧️', en: 'Freezing rain', fil: 'Ulan' },
+            67: { e: '🌧️', en: 'Freezing rain', fil: 'Ulan' },
+            71: { e: '🌨️', en: 'Light snow', fil: 'Niyebe' },
+            73: { e: '🌨️', en: 'Snow', fil: 'Niyebe' },
+            75: { e: '🌨️', en: 'Heavy snow', fil: 'Niyebe' },
+            80: { e: '🌦️', en: 'Rain showers', fil: 'Buhos ng ulan' },
+            81: { e: '🌦️', en: 'Rain showers', fil: 'Buhos ng ulan' },
+            82: { e: '⛈️', en: 'Violent showers', fil: 'Matinding buhos' },
+            85: { e: '🌨️', en: 'Snow showers', fil: 'Buhos ng niyebe' },
+            86: { e: '🌨️', en: 'Snow showers', fil: 'Buhos ng niyebe' },
+            95: { e: '⛈️', en: 'Thunderstorm', fil: 'Kulog at kidlat' },
+            96: { e: '⛈️', en: 'Thunderstorm w/ hail', fil: 'Kulog at granizo' },
+            99: { e: '⛈️', en: 'Thunderstorm w/ hail', fil: 'Kulog at granizo' },
+          };
+          const label = (code) => {
+            const m = WMO[code] || { e: '🌡️', en: 'Conditions', fil: 'Kondisyon' };
+            return { e: m.e, t: weatherLang === 'fil' ? m.fil : m.en };
+          };
+          const compass = (deg) => {
+            const dirs = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+            return dirs[Math.round((deg % 360) / 22.5) % 16];
+          };
+          const beaufort = (kmh) => {
+            const t = [1, 5, 11, 19, 28, 38, 49, 61, 74, 88, 102, 117];
+            let b = 0;
+            for (let i = 0; i < t.length; i++) if (kmh > t[i]) b = i + 1;
+            return b;
+          };
+          const fmtTime = (iso) =>
+            new Intl.DateTimeFormat(weatherLang === 'fil' ? 'fil' : 'en-US', { hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
+          const fmtDay = (iso) =>
+            new Intl.DateTimeFormat(weatherLang === 'fil' ? 'fil' : 'en-US', { weekday: 'short', day: 'numeric' }).format(new Date(iso));
+
+          const renderTides = (marine) => {
+            if (!marine || !marine.tide_time || !marine.tide_height) return;
+            const times = marine.tide_time, hs = marine.tide_height;
+            const now = Date.now();
+            const events = [];
+            for (let i = 1; i < times.length - 1; i++) {
+              const prev = hs[i - 1], cur = hs[i], next = hs[i + 1];
+              if (cur > prev && cur >= next) events.push({ t: new Date(times[i]), h: cur, type: 'high' });
+              else if (cur < prev && cur <= next) events.push({ t: new Date(times[i]), h: cur, type: 'low' });
+            }
+            const upcoming = events.filter((e) => e.t.getTime() >= now);
+            if (!upcoming.length) return;
+            const show = upcoming.slice(0, 4);
+            tideEl.innerHTML =
+              '<p class="text-xs font-bold uppercase tracking-[.12em] text-[#0a6e86]">' + weatherCopy.tides + '</p>' +
+              '<div class="mt-2 grid gap-2 sm:grid-cols-2">' +
+              show
+                .map((e) => {
+                  const isHigh = e.type === 'high';
+                  return (
+                    '<div class="flex items-center justify-between rounded-xl bg-white/70 px-3 py-2">' +
+                    '<span class="text-sm font-bold ' + (isHigh ? 'text-[#0a6e86]' : 'text-[#4f7a8a]') + '">' +
+                    (isHigh ? '↑ ' + weatherCopy.highTide : '↓ ' + weatherCopy.lowTide) +
+                    '</span>' +
+                    '<span class="text-sm font-black text-[#083b48]">' + fmtTime(e.t) + ' · ' + e.h.toFixed(2) + ' m</span>' +
+                    '</div>'
+                  );
+                })
+                .join('') +
+              '</div>' +
+              '<p class="mt-2 text-xs leading-5 text-[#4f7a8a]">' + weatherCopy.tideNote + '</p>';
+            tideEl.classList.remove('hidden');
+          };
+
+          const render = (data) => {
+            const cur = data.current;
+            const daily = data.daily;
+            const adv = weatherCopy.adv;
+            const c = label(cur.weather_code);
+            const uv = cur.uv_index;
+            const rainProb = daily.precipitation_probability_max[0] ?? 0;
+            const tempMax = Math.round(daily.temperature_2m_max[0]);
+            const tempMin = Math.round(daily.temperature_2m_min[0]);
+            const diff = tempMax - tempMin;
+            const code = cur.weather_code;
+            const wlevel = beaufort(cur.wind_speed_10m);
+            const isSunny = code === 0 || code === 1 || code === 2;
+            const uvStrong = uv != null && uv >= 5;
+
+            // --- base card ---
+            currentEl.innerHTML =
+              '<div class="flex items-center gap-5">' +
+                '<span class="text-6xl leading-none">' + c.e + '</span>' +
+                '<div>' +
+                  '<p class="text-5xl font-black text-[#083b48]">' + Math.round(cur.temperature_2m) + '<span class="text-2xl align-top text-[#587078]">°C</span></p>' +
+                  '<p class="mt-1 text-lg font-bold text-[#38565e]">' + c.t + '</p>' +
+                '</div>' +
+              '</div>' +
+              '<div class="mt-6 grid grid-cols-2 gap-x-6 gap-y-2 text-sm text-[#49666b]">' +
+                '<p><span class="font-semibold">' + weatherCopy.feelsLike + ':</span> ' + Math.round(cur.apparent_temperature) + '°C</p>' +
+                '<p><span class="font-semibold">' + weatherCopy.humidity + ':</span> ' + cur.relative_humidity_2m + '%</p>' +
+                '<p><span class="font-semibold">' + weatherCopy.wind + ':</span> ' + Math.round(cur.wind_speed_10m) + ' km/h ' + compass(cur.wind_direction_10m) + '</p>' +
+                '<p><span class="font-semibold">' + weatherCopy.chanceOfRain + ':</span> ' + rainProb + '%</p>' +
+                (uv != null ? '<p><span class="font-semibold">' + weatherCopy.uv + ':</span> ' + Math.round(uv) + '</p>' : '') +
+              '</div>';
+
+            // --- advice engine ---
+            const travel = [], activity = [], essentials = [], risk = [];
+            const thunder = code >= 95;
+            const heavy = code === 65 || code === 66 || code === 67 || code === 82;
+            const light = code === 51 || code === 53 || code === 55 || code === 61 || code === 63 || code === 80 || code === 81;
+
+            if (thunder) {
+              risk.push(adv.riskThunder);
+              activity.push(adv.actThunderWater);
+            } else if (heavy) {
+              risk.push(adv.riskRainHeavy);
+              activity.push(adv.actRainHeavyOutdoor);
+              essentials.push(adv.essRaincoat);
+            } else if (light) {
+              travel.push(adv.rainLight);
+              activity.push(adv.actRainOutdoor);
+              essentials.push(adv.essFoldUmbrella);
+            } else if (rainProb >= 60) {
+              travel.push(adv.rainHigh);
+              activity.push(adv.actRainIndoor);
+              essentials.push(adv.essUmbrella);
+            }
+
+            if (tempMax >= 32) {
+              travel.push(adv.hotTemp);
+              activity.push(adv.actHotShort);
+              essentials.push(adv.essWater);
+            }
+            if (uvStrong) {
+              travel.push(adv.uvHigh);
+              essentials.push(adv.essSun);
+            }
+            if (diff > 8) travel.push(adv.tempDiff);
+            if (tempMax <= 10) {
+              travel.push(adv.cold);
+              essentials.push(adv.essThick);
+            }
+
+            if (wlevel >= 7) {
+              risk.push(adv.riskWind7);
+            } else if (wlevel >= 5) {
+              travel.push(adv.wind56);
+              activity.push(adv.actBeachWind);
+              essentials.push(adv.essHat);
+            }
+
+            if (code === 45 || code === 48) {
+              risk.push(adv.riskFog);
+              activity.push(adv.actFog);
+              essentials.push(adv.essMask);
+            } else if (isSunny) {
+              travel.push(adv.sunny);
+              activity.push(adv.actSunView);
+              if (!uvStrong) essentials.push(adv.essSunlight);
+            } else if (code === 3) {
+              travel.push(adv.cloudy);
+              activity.push(adv.actCloudyPhoto);
+            }
+
+            // --- risk banner ---
+            riskEl.innerHTML = risk.length
+              ? '<div class="rounded-[1.2rem] bg-[#fdecec] p-4"><p class="text-xs font-black uppercase tracking-[.14em] text-[#c0392b]">⚠ ' + weatherCopy.riskAlert + '</p><ul class="mt-2 space-y-1 text-sm font-semibold leading-6 text-[#a83227]">' + risk.map((r) => '<li>' + r + '</li>').join('') + '</ul></div>'
+              : '<div class="rounded-[1.2rem] bg-[#edf9f5] p-3 text-sm font-semibold text-[#3f6a70]">✓ ' + weatherCopy.noWarning + '</div>';
+
+            // --- three advice cards ---
+            const card = (title, items) =>
+              '<div class="rounded-[1.2rem] bg-[#f6faf9] p-4"><p class="text-xs font-black uppercase tracking-[.12em] text-[#0a6e86]">' + title + '</p>' +
+              (items.length
+                ? '<ul class="mt-2 space-y-1.5 text-sm leading-6 text-[#49666b]">' + items.map((i) => '<li class="flex gap-2"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0a6e86]"></span><span>' + i + '</span></li>').join('') + '</ul>'
+                : '<p class="mt-2 text-sm text-[#9aa9a6]">—</p>') +
+              '</div>';
+            adviceEl.innerHTML =
+              card(weatherCopy.travelAdvice, travel) +
+              card(weatherCopy.activityTips, activity) +
+              card(weatherCopy.essentials, essentials);
+
+            // --- beach / marine context ---
+            if (data.marine && data.marine.wave_height != null) {
+              const wh = data.marine.wave_height;
+              let note;
+              if (wh < 0.5) note = adv.surfSmall;
+              else if (wh < 1.5) note = adv.surfOk;
+              else if (wh < 2.5) note = adv.surfBig;
+              else note = adv.surfCaution;
+              const sea = data.marine.sea_surface_temperature;
+              const seaNote = sea != null && sea < 24 ? ' ' + adv.surfCold : '';
+              beachEl.innerHTML =
+                '<div class="flex items-center justify-between gap-3">' +
+                  '<div>' +
+                    '<p class="text-xs font-bold uppercase tracking-[.12em] text-[#0a6e86]">' + weatherCopy.beachRef + '</p>' +
+                    '<p class="mt-1 text-sm font-black text-[#083b48]">' + weatherCopy.waveHeight + ': ' + wh.toFixed(1) + ' m</p>' +
+                    (sea != null ? '<p class="text-sm text-[#49666b]">' + weatherCopy.seaTemp + ': ' + Math.round(sea) + '°C</p>' : '') +
+                  '</div>' +
+                  '<p class="max-w-[55%] text-sm leading-6 text-[#365c5a]">' + note + seaNote + '</p>' +
+                '</div>';
+              beachEl.classList.remove('hidden');
+            }
+
+            renderTides(data.marine);
+
+            // --- 7-day forecast ---
+            forecastEl.innerHTML = daily.time
+              .map((iso, i) => {
+                const d = label(daily.weather_code[i]);
+                return (
+                  '<div class="rounded-xl bg-[#edf9f5] p-3 text-center">' +
+                    '<p class="text-xs font-bold text-[#587078]">' + (i === 0 ? weatherCopy.today : fmtDay(iso)) + '</p>' +
+                    '<p class="my-2 text-2xl leading-none">' + d.e + '</p>' +
+                    '<p class="text-sm font-black text-[#083b48]">' + Math.round(daily.temperature_2m_max[i]) + '°</p>' +
+                    '<p class="text-xs text-[#658086]">' + Math.round(daily.temperature_2m_min[i]) + '°</p>' +
+                  '</div>'
+                );
+              })
+              .join('');
+
+            if (updatedEl && data.updated) updatedEl.textContent = weatherCopy.updated + ': ' + fmtTime(data.updated);
+          };
+
+          fetch('/api/weather')
+            .then((r) => {
+              if (!r.ok) throw new Error('bad');
+              return r.json();
+            })
+            .then(render)
+            .catch(() => {
+              if (errorEl) errorEl.textContent = weatherCopy.error;
+              if (currentEl) currentEl.innerHTML = '';
+            });
+        })();
+      </script>
+
+      <section id="about" class="shell scroll-mt-24 py-14 md:py-20">
+        <div class="grid gap-8 lg:grid-cols-[.82fr_1.18fr] lg:gap-14">
+          <div>
+            <p class="eyebrow text-[#0a6e86]">{t.intro.eyebrow}</p>
+            <h2 class="mt-5 text-[clamp(1.9rem,3.4vw,3rem)] font-black leading-[.98] tracking-[-.045em] text-[#083b48]" set:html={t.intro.title.replace('\n', '<br />')}></h2>
+          </div>
+          <div class="space-y-5">
+            {t.intro.paragraphs.map((paragraph) => (
+              <p class="text-lg leading-8 text-[#49666b]">{paragraph}</p>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="heritage" class="shell scroll-mt-24 py-14 md:py-20">
+        <div class="grid gap-8 lg:grid-cols-[.82fr_1.18fr] lg:gap-14">
+          <div>
+            <p class="eyebrow text-[#0a6e86]">{t.heritage.eyebrow}</p>
+            <h2 class="mt-5 text-[clamp(1.9rem,3.4vw,3rem)] font-black leading-[.98] tracking-[-.045em] text-[#083b48]">{t.heritage.title}</h2>
+          </div>
+          <div class="space-y-5">
+            {t.heritage.paragraphs.map((paragraph) => (
+              <p class="text-lg leading-8 text-[#49666b]">{paragraph}</p>
+            ))}
+          </div>
+        </div>
+        <div class="mt-12 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-[1.6rem] bg-[#083b48] p-5 text-white">
+            <span class="text-2xl">✶</span>
+            <h3 class="mt-8 font-black">{t.heritage.card1Title}</h3>
+            <p class="mt-2 text-sm leading-6 text-white/70">{t.heritage.card1Desc}</p>
+          </div>
+          <div class="rounded-[1.6rem] bg-[#f3e7cf] p-5">
+            <span class="text-2xl">◌</span>
+            <h3 class="mt-8 font-black">{t.heritage.card2Title}</h3>
+            <p class="mt-2 text-sm leading-6 text-[#4f5d5b]">{t.heritage.card2Desc}</p>
+          </div>
+          <div class="rounded-[1.6rem] bg-[#d8f5ec] p-5">
+            <span class="text-2xl">〰</span>
+            <h3 class="mt-8 font-black">{t.heritage.card3Title}</h3>
+            <p class="mt-2 text-sm leading-6 text-[#365c5a]">{t.heritage.card3Desc}</p>
           </div>
         </div>
       </section>
@@ -281,6 +645,24 @@ const faqLd = {
         </div>
       </section>
 
+      <section id="services" class="shell scroll-mt-24 py-16 md:py-24">
+        <div class="grid gap-8 lg:grid-cols-[.72fr_1.28fr] lg:gap-14">
+          <div>
+            <p class="eyebrow text-[#9f513e]">{t.services.eyebrow}</p>
+            <h2 class="section-title mt-5 text-[#083b48]">{t.services.title}</h2>
+            <p class="mt-6 max-w-lg leading-7 text-[#56625f]">{t.services.sub}</p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            {t.services.items.map((item) => (
+              <article class="rounded-[1.6rem] border border-[#0a6e86]/15 bg-white p-6">
+                <h3 class="text-lg font-black text-[#083b48]">{item.title}</h3>
+                <p class="mt-2 text-sm leading-6 text-[#56625f]">{item.desc}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="getting-there" class="shell scroll-mt-24 py-20 md:py-28">
         <div class="grid gap-12 lg:grid-cols-2">
           <div>
@@ -323,6 +705,25 @@ const faqLd = {
         </div>
       </section>
 
+      <section id="transport" class="shell scroll-mt-24 py-16 md:py-24">
+        <div class="grid gap-8 lg:grid-cols-[.72fr_1.28fr] lg:gap-14">
+          <div>
+            <p class="eyebrow text-[#0a6e86]">{t.transport.eyebrow}</p>
+            <h2 class="section-title mt-5 text-[#083b48]">{t.transport.title}</h2>
+            <p class="mt-6 max-w-lg leading-7 text-[#557078]">{t.transport.sub}</p>
+          </div>
+          <div class="space-y-4">
+            {t.transport.groups.map((group) => (
+              <article class="rounded-[1.6rem] border border-[#0a6e86]/15 bg-white p-6">
+                <h3 class="text-lg font-black text-[#083b48]">{group.title}</h3>
+                <p class="mt-2 text-sm leading-6 text-[#56625f]">{group.desc}</p>
+                <p class="mt-3 rounded-xl bg-[#edf9f5] p-3 text-xs font-semibold leading-5 text-[#3f6a70]">{group.note}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="nearby" class="scroll-mt-24 bg-[#083b48] py-20 text-white md:py-28">
         <div class="shell">
           <div class="grid gap-8 lg:grid-cols-[.82fr_1.18fr] lg:items-end">
@@ -354,7 +755,7 @@ const faqLd = {
           <div class="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             <article class="overflow-hidden rounded-[1.9rem] bg-[#edf9f5] text-[#083b48]">
               <div class="h-56 overflow-hidden">
-                <img src="/images/cloud9-boardwalk.jpg" alt={t.nearby.attJackingDesc} width="1280" height="853" loading="lazy" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                <img src="/images/cloud9-boardwalk.jpg" alt={t.nearby.attJackingAlt} width="1280" height="853" loading="lazy" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
               </div>
               <div class="p-7">
                 <p class="text-xs font-black uppercase tracking-[.18em] text-[#0a6e86]">{t.nearby.attJackingLabel}</p>
@@ -364,7 +765,7 @@ const faqLd = {
             </article>
             <article class="overflow-hidden rounded-[1.9rem] bg-[#edf9f5] text-[#083b48]">
               <div class="h-56 overflow-hidden">
-                <img src="/images/guyam-island.jpg" alt={t.nearby.attGuyamDesc} width="1280" height="853" loading="lazy" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                <img src="/images/guyam-island.jpg" alt={t.nearby.attGuyamAlt} width="1280" height="853" loading="lazy" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
               </div>
               <div class="p-7">
                 <p class="text-xs font-black uppercase tracking-[.18em] text-[#0a6e86]">{t.nearby.attGuyamLabel}</p>
@@ -374,7 +775,7 @@ const faqLd = {
             </article>
             <article class="overflow-hidden rounded-[1.9rem] bg-[#edf9f5] text-[#083b48] md:col-span-2 lg:col-span-1">
               <div class="h-56 overflow-hidden">
-                <img src="/images/magpupungko.jpg" alt={t.nearby.attMagpupungkoDesc} width="1280" height="853" loading="lazy" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                <img src="/images/magpupungko.jpg" alt={t.nearby.attMagpupungkoAlt} width="1280" height="853" loading="lazy" class="h-full w-full object-cover transition duration-500 hover:scale-105" />
               </div>
               <div class="p-7">
                 <p class="text-xs font-black uppercase tracking-[.18em] text-[#0a6e86]">{t.nearby.attMagpupungkoLabel}</p>
@@ -382,6 +783,101 @@ const faqLd = {
                 <p class="mt-3 leading-7 text-[#506b72]">{t.nearby.attMagpupungkoDesc}</p>
               </div>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="seasons" class="shell scroll-mt-24 py-16 md:py-24">
+        <div class="grid gap-8 lg:grid-cols-[.72fr_1.28fr] lg:gap-14">
+          <div>
+            <p class="eyebrow text-[#0a6e86]">{t.seasons.eyebrow}</p>
+            <h2 class="section-title mt-5 text-[#083b48]">{t.seasons.title}</h2>
+            <p class="mt-6 max-w-lg leading-7 text-[#56625f]">{t.seasons.sub}</p>
+            <p class="mt-4 rounded-[1.2rem] bg-[#edf9f5] p-4 text-xs font-semibold leading-5 text-[#3f6a70]">{t.seasons.method}</p>
+          </div>
+          <div class="overflow-x-auto rounded-[1.8rem] border border-[#083b48]/10 bg-white">
+            <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+              <thead>
+                <tr class="bg-[#083b48] text-white">
+                  {t.seasons.cols.map((col) => (
+                    <th class="px-4 py-3 font-black">{col}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {t.seasons.rows.map((row) => (
+                  <tr class="border-t border-[#083b48]/10 align-top">
+                    <th class="px-4 py-3 font-black text-[#083b48]">{row.factor}</th>
+                    {row.cells.map((cell) => (
+                      <td class="px-4 py-3 leading-6 text-[#56625f]">{cell}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="routes-by-type" class="shell scroll-mt-24 py-16 md:py-24">
+        <div>
+          <p class="eyebrow text-[#0a6e86]">{t.routesByType.eyebrow}</p>
+          <h2 class="section-title mt-5 text-[#083b48]">{t.routesByType.title}</h2>
+          <p class="mt-6 max-w-2xl leading-7 text-[#56625f]">{t.routesByType.sub}</p>
+        </div>
+        <div class="mt-10 grid gap-5 lg:grid-cols-3">
+          {t.routesByType.items.map((item) => (
+            <article class="flex flex-col rounded-[1.8rem] border border-[#0a6e86]/15 bg-white p-7">
+              <span class="self-start rounded-full bg-[#083b48] px-3 py-1 text-xs font-bold text-[#7ee5d7]">{item.tag}</span>
+              <h3 class="mt-4 text-2xl font-black text-[#083b48]">{item.title}</h3>
+              <p class="mt-3 text-sm leading-6 text-[#56625f]">{item.desc}</p>
+              <ol class="mt-5 space-y-2 border-t border-[#083b48]/10 pt-5">
+                {item.steps.map((step, i) => (
+                  <li class="flex items-start gap-3 text-sm text-[#49666b]">
+                    <span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[#d8f5ec] text-xs font-black text-[#0a6e86]">{i + 1}</span>
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ol>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="routes" class="bg-[#f3e7cf] py-16 md:py-24">
+        <div class="shell">
+          <div class="grid gap-8 lg:grid-cols-[.72fr_1.28fr] lg:gap-14">
+            <div>
+              <p class="eyebrow text-[#9f513e]">{t.routes.eyebrow}</p>
+              <h2 class="section-title mt-5 text-[#083b48]">{t.routes.title}</h2>
+              <p class="mt-6 max-w-lg leading-7 text-[#56625f]">{t.routes.sub}</p>
+            </div>
+            <div class="grid gap-5 md:grid-cols-2">
+              <article class="rounded-[1.8rem] bg-[#083b48] p-7 text-white">
+                <h3 class="text-2xl font-black">{t.routes.halfTitle}</h3>
+                <p class="mt-2 text-sm leading-6 text-white/70">{t.routes.halfDesc}</p>
+                <ul class="mt-5 space-y-2 border-t border-white/15 pt-5">
+                  {t.routes.halfSteps.map((step) => (
+                    <li class="flex items-start gap-3 text-sm text-white/85">
+                      <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#7ee5d7]"></span>
+                      <span>{step}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+              <article class="rounded-[1.8rem] bg-white p-7">
+                <h3 class="text-2xl font-black text-[#083b48]">{t.routes.fullTitle}</h3>
+                <p class="mt-2 text-sm leading-6 text-[#56625f]">{t.routes.fullDesc}</p>
+                <ul class="mt-5 space-y-2 border-t border-[#083b48]/10 pt-5">
+                  {t.routes.fullSteps.map((step) => (
+                    <li class="flex items-start gap-3 text-sm text-[#56625f]">
+                      <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#f5a24b]"></span>
+                      <span>{step}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            </div>
           </div>
         </div>
       </section>
@@ -450,6 +946,25 @@ const faqLd = {
         </div>
       </section>
 
+      <section id="stewardship" class="shell scroll-mt-24 py-16 md:py-24">
+        <div class="grid gap-8 lg:grid-cols-[.72fr_1.28fr] lg:gap-14">
+          <div>
+            <p class="eyebrow text-[#0a6e86]">{t.stewardship.eyebrow}</p>
+            <h2 class="section-title mt-5 text-[#083b48]">{t.stewardship.title}</h2>
+            <p class="mt-6 max-w-lg leading-7 text-[#56625f]">{t.stewardship.sub}</p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            {t.stewardship.points.map((point) => (
+              <article class="rounded-[1.6rem] border border-[#0a6e86]/15 bg-white p-6">
+                <h3 class="text-lg font-black text-[#083b48]">{point.title}</h3>
+                <p class="mt-2 text-sm leading-6 text-[#56625f]">{point.desc}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+        <p class="mx-auto mt-10 max-w-3xl rounded-[1.6rem] bg-[#083b48] p-6 text-center text-base leading-7 text-white/90 md:text-lg">{t.stewardship.cta}</p>
+      </section>
+
       <section class="bg-[#f5a24b] py-10">
         <div class="shell flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div>
@@ -464,13 +979,31 @@ const faqLd = {
     <footer class="bg-[#052c35] py-12 text-white">
       <div class="shell grid gap-8 lg:grid-cols-[.75fr_1.25fr]">
         <div>
-          <img src="/logo.svg" alt={t.meta.title.split('—')[0].trim()} width="210" height="52" class="h-12 w-auto rounded-md bg-white/90 px-2 py-1" />
+          <img src="/logo.svg" alt={t.meta.siteName} width="210" height="52" class="h-12 w-auto rounded-md bg-white/90 px-2 py-1" />
           <p class="mt-5 max-w-md text-sm leading-6 text-white/58">{t.footer.disclaimer}</p>
         </div>
         <div class="grid gap-7 sm:grid-cols-2">
           <div>
             <h2 class="text-xs font-black uppercase tracking-[.18em] text-[#7ee5d7]">{t.footer.sourcesLabel}</h2>
+            <p class="mt-3 text-sm font-semibold leading-6 text-white/70">{t.footer.sourcesRatingLine}</p>
+            <p class="mt-2 text-xs leading-5 text-white/50">{t.footer.reviewSourceNote}</p>
+            <a
+              href={mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 inline-flex items-center text-xs font-bold text-[#7ee5d7] underline decoration-white/25 underline-offset-2 transition hover:text-white"
+            >
+              {t.footer.viewAllReviews} ↗
+            </a>
             <p class="mt-3 text-sm leading-6 text-white/58">{t.footer.sourcesBody}</p>
+            <a
+              href={govtTourismUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 inline-flex items-center text-xs font-bold text-[#7ee5d7] underline decoration-white/25 underline-offset-2 transition hover:text-white"
+            >
+              {t.footer.govtTourismLine}
+            </a>
           </div>
           <div>
             <h2 class="text-xs font-black uppercase tracking-[.18em] text-[#7ee5d7]">{t.footer.creditsLabel}</h2>
@@ -573,6 +1106,14 @@ const faqLd = {
 
         render();
       })();
+    </script>
+
+    <script is:inline>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
     </script>
   </body>
 </html>

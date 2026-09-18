@@ -1,11 +1,15 @@
 {
   "name": "Cloud 9 Siargao Visitor Guide",
   "short_name": "Cloud 9",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EDF9F5",
+  "theme_color": "#083B48",
+  "description": "Visitor guide to Cloud 9 Surfing Area in General Luna, Siargao: reef break, boardwalk, surf tips and trip planning.",
   "icons": [
     { "src": "/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
-    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
-  ],
-  "theme_color": "#083B48",
-  "background_color": "#EDF9F5",
-  "display": "standalone"
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
 }
