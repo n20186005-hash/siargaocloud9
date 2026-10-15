@@ -10,6 +10,11 @@ const LON = 126.1651406;
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Force every request onto HTTPS (P0: avoid HTTP/HTTPS URL splitting).
+    if (url.protocol === 'http:') {
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.pathname === '/api/weather') {
       return handleWeather();
     }

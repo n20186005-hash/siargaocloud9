@@ -44,10 +44,11 @@ If the domain ever changes, update that one constant and rebuild; nothing else r
 
 ## HTTPS-only delivery (HTTP → HTTPS 301)
 
-Search Console must only ever see the HTTPS origin. Two layers provide that:
+Search Console must only ever see the HTTPS origin. Three layers provide that:
 
-1. **Cloudflare dashboard (authoritative, do this once)** — SSL/TLS → Edge Certificates → **Always Use HTTPS: On**. This issues the 301 from `http://siargaocloud9.org/*` to `https://siargaocloud9.org/*`. Also keep **Automatic HTTPS Rewrites** on.
-2. **`public/_headers`** — ships `Strict-Transport-Security` plus hardening headers and a seven-day cache policy for `/images/*`, applied by Workers Static Assets to static asset responses.
+1. **`worker/index.js` (code-level, always on)** — the Worker 301-redirects any `http://` request to the equivalent `https://` URL before serving assets. This guarantees HTTPS even if a request bypasses the edge rewrite.
+2. **Cloudflare dashboard (authoritative, do this once)** — SSL/TLS → Edge Certificates → **Always Use HTTPS: On**. This issues the 301 from `http://siargaocloud9.org/*` to `https://siargaocloud9.org/*`. Also keep **Automatic HTTPS Rewrites** on.
+3. **`public/_headers`** — ships `Strict-Transport-Security` plus hardening headers and a seven-day cache policy for `/images/*`, applied by Workers Static Assets to static asset responses.
 
 `_redirects` cannot do this: Cloudflare's `_redirects` support applies to file paths only and explicitly does not support domain-level redirects.
 

@@ -26,6 +26,7 @@ type Strings = {
   };
   hero: {
     eyebrow: string;
+    deco: string;
     titleLine1: string;
     titleLine2: string;
     sub: string;
@@ -38,6 +39,12 @@ type Strings = {
     ratingCount: string;
     ratingNote: string;
     ratingNoteLink: string;
+    fee: string;
+    feeValue: string;
+    feeNote: string;
+    location: string;
+    locationValue: string;
+    locationNote: string;
     hours: string;
     season: string;
     baseline: string;
@@ -273,10 +280,11 @@ type Strings = {
 export const strings: Record<LangCode, Strings> = {
   en: {
     meta: {
-      title: 'Cloud 9 Siargao: Surfing Area & Boardwalk Travel Guide',
+      title: 'Cloud 9 Siargao Guide: Boardwalk, Entrance Fee & Surfing',
       description:
-        'Plan Cloud 9 Siargao: best surf season Sep–Nov, sunrise boardwalk, ~₱100 entrance fee, how to get there from General Luna, Jacking Horse, eats and tides.',
-      ogDescription: 'The reef break, the boardwalk and the sunrise — plan your Cloud 9 stop around the tide.',
+        'Explore Cloud 9 Surfing Area in Siargao, Philippines. Plan your boardwalk visit with entrance fee guidance, surf tips, directions, and the best time to go.',
+      ogDescription:
+        'Cloud 9 Surfing Area in Siargao — the iconic boardwalk, entrance-fee guidance, surf tips and the best time to go.',
       siteName: 'Cloud 9 Siargao Visitor Guide',
       ogImageAlt: 'The right-hand reef break at Cloud 9 Surfing Area in General Luna, Siargao',
     },
@@ -301,8 +309,9 @@ export const strings: Record<LangCode, Strings> = {
     },
     hero: {
       eyebrow: 'General Luna · Siargao Island',
-      titleLine1: 'MEET',
-      titleLine2: 'CLOUD 9',
+      deco: 'MEET',
+      titleLine1: 'Cloud 9 Siargao',
+      titleLine2: 'Surfing Area & Boardwalk',
       sub: 'A wooden boardwalk, a shallow reef and one of the Pacific’s most recognisable right-hand waves — this is Siargao at full volume.',
       imageAlt: 'The right-hand reef break at Cloud 9 Surfing Area in General Luna, Siargao',
       ctaPlan: 'PLAN YOUR STOP',
@@ -310,9 +319,15 @@ export const strings: Record<LangCode, Strings> = {
     },
     quickFacts: {
       rating: 'Google Maps rating',
-      ratingCount: '3,373 Google reviews',
-      ratingNote: 'Rating & review count synced from Google Maps user reviews · Sep 2026 ·',
+      ratingCount: '3,391 Google reviews',
+      ratingNote: 'Rating & review count synced from Google Maps user reviews · Oct 2026 ·',
       ratingNoteLink: 'View all Google Maps reviews',
+      fee: 'Entrance fee',
+      feeValue: '~₱100',
+      feeNote: 'Reference only — confirm at the gate',
+      location: 'Location',
+      locationValue: 'General Luna',
+      locationNote: 'Siargao Island, PH',
       hours: 'Map listing · facilities may vary',
       season: 'Peak surf season',
       baseline: 'Easy sightseeing baseline',
@@ -453,9 +468,9 @@ export const strings: Record<LangCode, Strings> = {
       sourcesLabel: 'Information sources',
       sourcesBody:
         'Visitor guidance is based on the Cloud 9 listing and Philippine tourism guidance. Always re-check tide, surf, fee and access conditions locally.',
-      sourcesRatingLine: 'Rating · synced Sep 2026',
+      sourcesRatingLine: 'Rating · synced Oct 2026',
       reviewSourceNote:
-        'Synced from Google Maps user reviews; sync time Sep 2026. Copyright belongs to the original authors and Google Maps.',
+        'Synced from Google Maps user reviews; sync time Oct 2026. Copyright belongs to the original authors and Google Maps.',
       viewAllReviews: 'View all reviews on Google Maps',
       govtTourismLine: 'Visit the Philippines Department of Tourism for official regional tourism information ↗',
       creditsLabel: 'Photo credits',
@@ -579,8 +594,8 @@ export const strings: Record<LangCode, Strings> = {
     seasons: {
       eyebrow: 'When to visit',
       title: 'Quarterly visiting strategy',
-      sub: 'A climate-based planning view using the 30-year normal methodology (following NOAA / FWC practice) applied to Siargao’s tropical maritime record. Values are typical ranges, not guarantees — always check live conditions before you travel.',
-      method: 'Methodology: 30-year climate normals (NOAA / FWC approach) generalised to local records.',
+      sub: 'A seasonal planning view for Cloud 9’s tropical maritime climate. These are typical ranges, not guarantees — always check live conditions, swells and tides before you travel.',
+      method: 'Typical seasonal patterns for Siargao; a general travel-climate guide, not an official statistical record.',
       cols: ['Factor', 'Q1 (Dec–Feb)', 'Q2 (Mar–May)', 'Q3 (Jun–Aug)', 'Q4 (Sep–Nov)'],
       rows: [
         { factor: 'Weather & climate', cells: ['Cooler, breezy trade winds; drier spells', 'Hot, humid, building swell', 'Wettest quarter; afternoon storms', 'Peak surf season; mixed weather'] },
@@ -627,10 +642,11 @@ export const strings: Record<LangCode, Strings> = {
   },
   fil: {
     meta: {
-      title: 'Cloud 9 Siargao: Gabay sa Surfing Area at Boardwalk',
+      title: 'Cloud 9 Siargao: Gabay sa Boardwalk, Bayad at Surfing',
       description:
-        'Plano sa Cloud 9 Siargao: rurok ng surf Sep–Nob, boardwalk sa pagsikat ng araw, ~₱100 na bayad, papuntang General Luna, Jacking Horse at pagkain.',
-      ogDescription: 'Ang bahura, ang boardwalk at ang pagsikat ng araw — ihanda ang pagbisita sa Cloud 9 ayon sa tubig.',
+        'Tuklasin ang Cloud 9 Surfing Area sa Siargao, Pilipinas. Iplano ang iyong boardwalk visit kasama ang gabay sa bayad, surf tips, direksyon, at pinakamagandang oras para pumunta.',
+      ogDescription:
+        'Ang Cloud 9 Surfing Area sa Siargao — ang tanyag na boardwalk, gabay sa bayad, surf tips at pinakamagandang oras para bumisita.',
       siteName: 'Cloud 9 Siargao Visitor Guide',
       ogImageAlt: 'Ang right-hand reef break sa Cloud 9 Surfing Area sa General Luna, Siargao',
     },
@@ -655,8 +671,9 @@ export const strings: Record<LangCode, Strings> = {
     },
     hero: {
       eyebrow: 'General Luna · Isla ng Siargao',
-      titleLine1: 'KILALANIN',
-      titleLine2: 'ANG CLOUD 9',
+      deco: 'KILALANIN',
+      titleLine1: 'Cloud 9 Siargao',
+      titleLine2: 'Surfing at Boardwalk',
       sub: 'Isang kahoy na boardwalk, mababaw na bahura, at isa sa pinakakilalang right-hand wave ng Pasipiko — ganito ang Siargao sa pinakamasigla nitong anyo.',
       imageAlt: 'Ang right-hand reef break sa Cloud 9 Surfing Area sa General Luna, Siargao',
       ctaPlan: 'IHANDA ANG IYONG PAGBISITA',
@@ -664,9 +681,15 @@ export const strings: Record<LangCode, Strings> = {
     },
     quickFacts: {
       rating: 'Rating ng Google Maps',
-      ratingCount: '3,373 na review sa Google',
-      ratingNote: 'Ang rating at bilang ng review ay sinync mula sa mga user review ng Google Maps · Setyembre 2026 ·',
+      ratingCount: '3,391 na review sa Google',
+      ratingNote: 'Ang rating at bilang ng review ay sinync mula sa mga user review ng Google Maps · Oktubre 2026 ·',
       ratingNoteLink: 'Tingnan ang lahat ng review sa Google Maps',
+      fee: 'Bayad sa pasok',
+      feeValue: '~₱100',
+      feeNote: 'Batayan lamang — kumpirmahin sa tarangkahan',
+      location: 'Lokasyon',
+      locationValue: 'General Luna',
+      locationNote: 'Isla ng Siargao, PH',
       hours: 'Nakatalang oras sa mapa · maaaring magbago ang mga pasilidad',
       season: 'Rurok ng panahon ng surf',
       baseline: 'Batayang oras para sa simpleng paglilibot',
@@ -807,9 +830,9 @@ export const strings: Record<LangCode, Strings> = {
       sourcesLabel: 'Pinagmumulan ng impormasyon',
       sourcesBody:
         'Ang gabay sa pagbisita ay batay sa tala ng Cloud 9 at sa gabay ng turismo ng Pilipinas. Laging muling suriin ang tides, surf, bayarin at mga kondisyon ng pagpasok sa lokal na lugar.',
-      sourcesRatingLine: 'Rating · sinync Setyembre 2026',
+      sourcesRatingLine: 'Rating · sinync Oktubre 2026',
       reviewSourceNote:
-        'Sinync mula sa mga user review ng Google Maps; oras ng sync ay Setyembre 2026. Ang copyright ay sa mga orihinal na may-akda at Google Maps.',
+        'Sinync mula sa mga user review ng Google Maps; oras ng sync ay Oktubre 2026. Ang copyright ay sa mga orihinal na may-akda at Google Maps.',
       viewAllReviews: 'Tingnan ang lahat ng review sa Google Maps',
       govtTourismLine: 'Bisitahin ang Department of Tourism ng Pilipinas para sa opisyal na impormasyong pangturismo ↗',
       creditsLabel: 'Pagkilala sa larawan',
@@ -933,8 +956,8 @@ export const strings: Record<LangCode, Strings> = {
     seasons: {
       eyebrow: 'Kailan bumisita',
       title: 'Estratehiya ng pagbisita bawat quarter',
-      sub: 'Isang climate-based na pangplano na tanaw gamit ang 30-year normal methodology (sumusunod sa praktis ng NOAA / FWC) na inilapat sa tropical maritime record ng Siargao. Ang mga halaga ay karaniwang saklaw, hindi garantiya — laging suriin ang live na kondisyon bago umalis.',
-      method: 'Methodology: 30-year climate normals (NOAA / FWC approach) na gineneralisa sa lokal na record.',
+      sub: 'Isang seasonal na pangplano na tanaw para sa tropical maritime climate ng Cloud 9. Ito ay karaniwang saklaw, hindi garantiya — laging suriin ang live na kondisyon, alon at tides bago umalis.',
+      method: 'Karaniwang seasonal na pattern para sa Siargao; isang pangkalahatang gabay sa travel-climate, hindi opisyal na estadistika.',
       cols: ['Factor', 'Q1 (Dis–Peb)', 'Q2 (Mar–May)', 'Q3 (Hun–Ago)', 'Q4 (Set–Nob)'],
       rows: [
         { factor: 'Panahon at klima', cells: ['Mas malamig, ma hangin na trade winds; mas tuyo', 'Mainit, maalinsangan, tumataas ang swell', 'Pinakabasang quarter; hapon na bagyo', 'Rurok ng surf season; halo-halong panahon'] },

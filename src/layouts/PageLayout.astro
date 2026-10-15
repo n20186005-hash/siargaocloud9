@@ -185,7 +185,8 @@ const faqLd = {
         <div class="shell relative flex min-h-[800px] items-end pb-16 pt-36 md:pb-24">
           <div class="max-w-4xl">
             <p class="eyebrow mb-7 text-[#ffd18b]">{t.hero.eyebrow}</p>
-            <h1 class="max-w-4xl text-[clamp(4.1rem,11vw,9.4rem)] font-black leading-[.76] tracking-[-.075em]">
+            <p class="mb-3 text-2xl font-black uppercase tracking-[.22em] text-white/55" aria-hidden="true">{t.hero.deco}</p>
+            <h1 class="max-w-4xl text-[clamp(3.4rem,10vw,8.4rem)] font-black leading-[.82] tracking-[-.07em]">
               {t.hero.titleLine1}<br /><span class="text-[#7ee5d7]">{t.hero.titleLine2}</span>
             </h1>
             <p class="mt-8 max-w-2xl text-lg leading-8 text-white/88 md:text-xl">
@@ -200,8 +201,8 @@ const faqLd = {
       </section>
 
       <section aria-label="Quick facts" class="relative z-10 -mt-1 bg-[#083b48] text-white">
-        <div class="shell grid grid-cols-2 border-x border-white/10 md:grid-cols-4">
-          <div class="border-b border-r border-white/10 p-5 md:border-b-0 md:p-7">
+        <div class="shell grid grid-cols-2 gap-px bg-white/10 md:grid-cols-3 lg:grid-cols-6">
+          <div class="bg-[#083b48] p-5 md:p-7">
             <p class="text-3xl font-black text-[#7ee5d7]">4.5 <span class="text-lg font-bold text-white/70">/ 5</span></p>
             <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.rating}</p>
             <p class="mt-1 text-xs text-white/55">{t.quickFacts.ratingCount}</p>
@@ -219,15 +220,25 @@ const faqLd = {
               {t.footer.viewAllReviews} ↗
             </a>
           </div>
-          <div class="border-b border-white/10 p-5 md:border-b-0 md:border-r md:p-7">
+          <div class="bg-[#083b48] p-5 md:p-7">
+            <p class="text-3xl font-black text-[#ffd18b]">{t.quickFacts.feeValue}</p>
+            <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.fee}</p>
+            <p class="mt-1 text-xs text-white/55">{t.quickFacts.feeNote}</p>
+          </div>
+          <div class="bg-[#083b48] p-5 md:p-7">
+            <p class="text-3xl font-black text-[#7ee5d7]">{t.quickFacts.locationValue}</p>
+            <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.location}</p>
+            <p class="mt-1 text-xs text-white/55">{t.quickFacts.locationNote}</p>
+          </div>
+          <div class="bg-[#083b48] p-5 md:p-7">
             <p class="text-3xl font-black text-[#ffd18b]">24 hours</p>
             <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.hours}</p>
           </div>
-          <div class="border-r border-white/10 p-5 md:p-7">
+          <div class="bg-[#083b48] p-5 md:p-7">
             <p class="text-3xl font-black text-[#7ee5d7]">Sep–Nov</p>
             <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.season}</p>
           </div>
-          <div class="p-5 md:p-7">
+          <div class="bg-[#083b48] p-5 md:p-7">
             <p class="text-3xl font-black text-[#ffd18b]">≈ 2 hours</p>
             <p class="mt-1 text-xs font-bold uppercase tracking-[.15em] text-white/60">{t.quickFacts.baseline}</p>
           </div>
