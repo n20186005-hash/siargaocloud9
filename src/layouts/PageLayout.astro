@@ -137,7 +137,7 @@ const faqLd = {
         <a href={`${prefix}/#top`} class="shrink-0" aria-label={t.meta.title}>
           <img src="/logo.svg" alt={t.meta.siteName} width="210" height="52" class="h-12 w-auto rounded-md bg-white/90 px-2 py-1" />
         </a>
-        <nav aria-label="Main navigation" class="hidden items-center gap-6 text-sm font-bold md:flex">
+        <nav aria-label="Main navigation" class="hidden items-center gap-4 text-xs font-bold xl:flex 2xl:gap-6 2xl:text-sm">
           <a href={`${prefix}/#visit`} class="transition hover:text-[#ffd18b]">{t.nav.plan}</a>
           <a href={`${prefix}/#getting-there`} class="transition hover:text-[#ffd18b]">{t.nav.gettingThere}</a>
           <a href={`${prefix}/#nearby`} class="transition hover:text-[#ffd18b]">{t.nav.nearby}</a>
@@ -148,10 +148,26 @@ const faqLd = {
           <a href={`${prefix}/#faq`} class="transition hover:text-[#ffd18b]">{t.nav.faq}</a>
           <a href={alternatePath} class="transition hover:text-[#7ee5d7]" hreflang={languages[otherLang].code}>{languages[otherLang].label}</a>
         </nav>
-        <div class="flex items-center gap-2">
+        <div class="flex shrink-0 items-center gap-2">
+          <details class="group relative xl:hidden">
+            <summary class="flex cursor-pointer list-none items-center rounded-full border border-white/35 bg-white/10 px-4 py-2 text-xs font-extrabold text-white transition hover:bg-white/20 [&::-webkit-details-marker]:hidden" aria-label="Open site navigation">
+              <span>Menu</span><span class="ml-2 text-base leading-none" aria-hidden="true">☰</span>
+            </summary>
+            <nav aria-label="Mobile navigation" class="absolute right-0 top-full z-50 mt-3 grid max-h-[min(70vh,32rem)] w-[min(20rem,calc(100vw-2rem))] gap-1 overflow-y-auto rounded-2xl border border-white/20 bg-[#083b48] p-3 text-sm font-bold text-white shadow-2xl">
+              <a href={`${prefix}/#visit`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.plan}</a>
+              <a href={`${prefix}/#getting-there`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.gettingThere}</a>
+              <a href={`${prefix}/#nearby`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.nearby}</a>
+              <a href={`${prefix}/#services`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.services}</a>
+              <a href={`${prefix}/#seasons`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.seasons}</a>
+              <a href={`${prefix}/#routes`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.routes}</a>
+              <a href={`${prefix}/#trip-list`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.tripList}</a>
+              <a href={`${prefix}/#faq`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.faq}</a>
+              <a href={alternatePath} class="rounded-lg px-3 py-2 text-[#7ee5d7] hover:bg-white/15" hreflang={languages[otherLang].code}>{languages[otherLang].label}</a>
+            </nav>
+          </details>
           <a
             href={alternatePath}
-            class="rounded-full border border-white/35 bg-white/10 px-3 py-2 text-xs font-extrabold tracking-wide text-white transition hover:bg-white hover:text-[#083b48] md:hidden"
+            class="hidden rounded-full border border-white/35 bg-white/10 px-3 py-2 text-xs font-extrabold tracking-wide text-white transition hover:bg-white hover:text-[#083b48] sm:inline-flex xl:hidden"
             hreflang={languages[otherLang].code}
           >
             {languages[otherLang].label}
@@ -1026,17 +1042,16 @@ const faqLd = {
       </div>
     </footer>
 
-    <script is:inline define:vars={{ copy: { remove: t.tripList.remove, added: t.tripList.added, removed: t.tripList.removed, cleared: t.tripList.cleared } }}>
+    <script is:inline define:vars={{ itineraryCopy: { remove: t.tripList.remove, added: t.tripList.added('{name}'), removed: t.tripList.removed('{name}'), cleared: t.tripList.cleared } }}>
       (function () {
-        type SavedItem = { id: string; name: string; meta: string };
         const storageKey = window.__STORAGE_KEY__ || 'cloud9-siargao-itinerary-v1';
-        const list = document.querySelector<HTMLUListElement>('#saved-itinerary');
-        const empty = document.querySelector<HTMLElement>('#empty-itinerary');
-        const live = document.querySelector<HTMLElement>('#itinerary-live');
-        const clearButton = document.querySelector<HTMLButtonElement>('#clear-itinerary');
-        const addButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('.itinerary-add'));
+        const list = document.querySelector('#saved-itinerary');
+        const empty = document.querySelector('#empty-itinerary');
+        const live = document.querySelector('#itinerary-live');
+        const clearButton = document.querySelector('#clear-itinerary');
+        const addButtons = Array.from(document.querySelectorAll('.itinerary-add'));
 
-        const readSaved = (): SavedItem[] => {
+        const readSaved = () => {
           try {
             const parsed = JSON.parse(localStorage.getItem(storageKey) ?? '[]');
             return Array.isArray(parsed) ? parsed : [];
@@ -1045,7 +1060,7 @@ const faqLd = {
           }
         };
 
-        const writeSaved = (items: SavedItem[]) => {
+        const writeSaved = (items) => {
           localStorage.setItem(storageKey, JSON.stringify(items));
         };
 
@@ -1071,11 +1086,11 @@ const faqLd = {
             const remove = document.createElement('button');
             remove.type = 'button';
             remove.className = 'shrink-0 rounded-full border border-[#083b48]/15 px-3 py-1.5 text-xs font-extrabold text-[#49666b] hover:bg-[#083b48] hover:text-white';
-            remove.textContent = copy_?.remove ?? 'Remove';
+            remove.textContent = itineraryCopy.remove;
             remove.setAttribute('aria-label', `Remove ${item.name} from itinerary`);
             remove.addEventListener('click', () => {
               writeSaved(readSaved().filter((savedItem) => savedItem.id !== item.id));
-              if (live) live.textContent = (copy_?.removed ?? ((n: string) => `${n} removed.`))(item.name);
+              if (live) live.textContent = itineraryCopy.removed.replace('{name}', item.name);
               render();
             });
 
@@ -1087,14 +1102,14 @@ const faqLd = {
             const isSaved = saved.some((item) => item.id === button.dataset.id);
             button.disabled = isSaved;
             button.classList.toggle('opacity-55', isSaved);
-            const badge = button.querySelector<HTMLElement>('span > span:last-child');
+            const badge = button.querySelector('span > span:last-child');
             if (badge) badge.textContent = isSaved ? '✓' : '+';
           });
         };
 
         addButtons.forEach((button) => {
           button.addEventListener('click', () => {
-            const item: SavedItem = {
+            const item = {
               id: button.dataset.id ?? '',
               name: button.dataset.name ?? '',
               meta: button.dataset.meta ?? '',
@@ -1103,7 +1118,7 @@ const faqLd = {
             const saved = readSaved();
             if (!saved.some((savedItem) => savedItem.id === item.id)) {
               writeSaved([...saved, item]);
-              if (live) live.textContent = (copy_?.added ?? ((n: string) => `${n} added.`))(item.name);
+              if (live) live.textContent = itineraryCopy.added.replace('{name}', item.name);
               render();
             }
           });
@@ -1111,7 +1126,7 @@ const faqLd = {
 
         clearButton?.addEventListener('click', () => {
           localStorage.removeItem(storageKey);
-          if (live) live.textContent = copy_?.cleared ?? 'Itinerary cleared.';
+          if (live) live.textContent = itineraryCopy.cleared;
           render();
         });
 
