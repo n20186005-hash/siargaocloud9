@@ -369,7 +369,7 @@ export const strings: Record<LangCode, Strings> = {
       step3Title: 'From Dapa Port',
       step3Desc: 'Use a tricycle, van or arranged transfer toward General Luna, then continue to Cloud 9. Agree on the fare before departure if it is not clearly posted.',
       step4Title: 'If you rent a scooter',
-      step4Desc: 'Wear a helmet, keep left, slow down through villages and be cautious after rain. Avoid riding if you are not comfortable on unfamiliar island roads.',
+      step4Desc: 'Wear a helmet, keep right, slow down through villages and be cautious after rain. Avoid riding if you are not comfortable on unfamiliar island roads.',
       mapTitle: 'Google Map showing Cloud 9 Surfing Area, General Luna, Siargao',
     },
     nearby: {
@@ -731,7 +731,7 @@ export const strings: Record<LangCode, Strings> = {
       step3Title: 'Mula sa Dapa Port',
       step3Desc: 'Gumamit ng tricycle, van o inayos na transfer patungong General Luna, pagkatapos ay magpatuloy patungong Cloud 9. Magkasundo muna sa pamasahe bago umalis kung hindi ito malinaw na nakapaskil.',
       step4Title: 'Kung kukuha ka ng scooter',
-      step4Desc: 'Magsuot ng helmet, manatili sa kaliwa, magbagal sa mga baryo at mag-ingat pagkatapos ng ulan. Huwag magmaneho kung hindi ka komportable sa hindi pamilyar na kalsada ng isla.',
+      step4Desc: 'Magsuot ng helmet, manatili sa kanan, magbagal sa mga baryo at mag-ingat pagkatapos ng ulan. Huwag magmaneho kung hindi ka komportable sa hindi pamilyar na kalsada ng isla.',
       mapTitle: 'Google Map na nagpapakita ng Cloud 9 Surfing Area, General Luna, Siargao',
     },
     nearby: {
