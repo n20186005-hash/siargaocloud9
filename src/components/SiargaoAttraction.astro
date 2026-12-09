@@ -1,0 +1,92 @@
+---
+import AttractionPageSections from './AttractionPageSections.astro';
+import AttractionVisitDetails from './AttractionVisitDetails.astro';
+import { attractionGuide, attractionMap } from '../data/attraction-guide';
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import modeFaq from '../data/siargao-access-faq.json';
+import '../styles/global.css';
+import draftPlaces from '../data/siargao-expansion.json';
+
+type Place = (typeof draftPlaces)[number];
+const { place, lang } = Astro.props as { place: Place; lang: 'en' | 'fil' };
+const en = lang === 'en';
+const prefix = en ? '' : '/fil';
+const route = '/' + place.slug + '/';
+const base = 'https://siargaocloud9.org';
+const canonical = base + prefix + route;
+const title = en ? place.name + ' Visitor Guide | Siargao' : place.name + ' | Gabay sa Pagbisita sa Siargao';
+const description = (en ? place.enIntro : place.filIntro) + ' ' + (en ? place.enTravel : place.filTravel);
+const photo = '/images/relay-siargao/' + place.slug + '.jpg';
+const district = place.town + ', Surigao del Norte';
+const reviews = attractionMap(place.slug);
+const local = attractionGuide(place.slug);
+const questions = [
+  ['How do I get there?', place.enTravel, 'Paano ako makararating?', place.filTravel],
+  ...place.faq,
+  [local.question.en, local.answer.en, local.question.fil, local.answer.fil],
+  ...modeFaq[place.mode as keyof typeof modeFaq].slice(0, 2),
+];
+const schema = {
+  '@context': 'https://schema.org', '@type': 'TouristAttraction', name: place.name,
+  description, url: canonical, image: base + photo,
+  address: { '@type': 'PostalAddress', addressLocality: place.town, addressRegion: 'Surigao del Norte', addressCountry: 'PH' },
+};
+const related = draftPlaces.filter(({ slug, town }) => slug !== place.slug && town === place.town).slice(0, 3);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={base + route} />
+    <link rel="alternate" hreflang="fil" href={base + '/fil' + route} />
+    <link rel="alternate" hreflang="x-default" href={base + route} />
+    
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  </head>
+  <body>
+    <SiteHeader lang={lang} alternatePath={(en ? '/fil' : '') + route} mapUrl={reviews} />
+    <main id="top">
+      <section class="bg-[#083b48] pt-32 pb-16 text-white">
+        <div class="shell">
+          <p class="font-bold uppercase text-[#7ee5d7]">{place.town} · SIARGAO</p>
+          <h1 class="mt-4 text-5xl font-black">{place.name}</h1>
+          <p class="mt-5 max-w-2xl text-xl">{en ? place.enIntro : place.filIntro}</p>
+          <AttractionPageSections slug={place.slug} lang={lang} part="hero" />
+        </div>
+      </section>
+      <AttractionVisitDetails slug={place.slug} lang={lang} about />
+      <section class="shell py-14">
+        <figure class="max-w-2xl">
+          <img class="w-full rounded-2xl" src={photo} alt={place.name + ', ' + place.town + ', Siargao'} width={place.width} height={place.height} />
+          <figcaption class="mt-2 text-sm">{en ? 'Photo published by' : 'Larawang inilathala ng'} <a class="underline" href={place.photoSource}>{place.photoSource.includes('chabad') ? 'Chabad Siargao' : 'Siargao Island Tour'}</a></figcaption>
+        </figure>
+        <div class="mt-12 max-w-3xl space-y-5 text-lg leading-8">
+          <h2 class="text-3xl font-black">{en ? 'Plan your visit' : 'Planuhin ang pagbisita'}</h2>
+          <p>{en ? 'Location' : 'Lokasyon'} · {district}</p>
+          <p>
+            {place.map && <><a class="font-bold underline" href={place.map}>{en ? 'View mapped location' : 'Tingnan ang lokasyon sa mapa'}</a> · </>}
+            <a class="font-bold underline" href={reviews}>{en ? 'Find the place and visitor reviews on Google Maps' : 'Hanapin ang lugar at mga review sa Google Maps'}</a>
+          </p>
+          <p><a class="font-bold underline" href={place.source}>{en ? 'Visitor information source' : 'Pinagmulan ng impormasyon para sa bisita'}</a></p>
+          <AttractionVisitDetails slug={place.slug} lang={lang} showQuestion={false} />
+          <h2 class="pt-8 text-3xl font-black">{en ? 'Questions for your visit' : 'Mga tanong para sa pagbisita'}</h2>
+          {questions.map(([question, answer, tanong, sagot]) => (
+            <section><h3 class="mt-6 font-bold">{en ? question : tanong}</h3><p>{en ? answer : sagot}</p></section>
+          ))}
+          <AttractionPageSections slug={place.slug} lang={lang} part="faq" />
+          {related.length > 0 && <ul class="list-disc pl-6">
+            {related.map(({ slug, name }) => <li><a class="underline" href={prefix + '/' + slug + '/'}>{name}</a></li>)}
+          </ul>}
+          <p><a class="font-bold underline" href={prefix + '/#nearby'}>{en ? 'More places near Cloud 9' : 'Iba pang lugar malapit sa Cloud 9'}</a></p>
+        </div>
+      </section>
+    <AttractionPageSections slug={place.slug} lang={lang} part="end" />
+</main>
+    <SiteFooter lang={lang} />
+  </body>
+</html>

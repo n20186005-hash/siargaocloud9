@@ -67,5 +67,74 @@
       "fil": "Ang Pamahalaang Bayan ng Del Carmen ang nagtatakda ng pagpasok at rehabilitasyon ayon sa ordinansa nito. Tingnan ang mga abiso bago mag-ayos ng bangka.",
       "url": "https://www.pna.gov.ph/articles/1216614"
     }
+  },
+  "del-carmen-church": {
+    "name": "Nuestra Señora del Carmen Parish Church",
+    "locality": "Del Carmen",
+    "overview": {
+      "en": "The parish marker traces the mission back to the Augustinian Recollects. A storm ruined the earlier church in 1949; the building now on the site went up between 1951 and 1960 under Fr. William Gerats, MSC. From the forecourt, look for the pointed window arches, the cross at the centre of the façade and the bell tower to the side.",
+      "fil": "Iniuugnay ng panandang pangkasaysayan ang misyon sa mga Agustinong Rekoleto. Nasira ang dating simbahan noong bagyo ng 1949 at naitayo ang kasalukuyang gusali mula 1951 hanggang 1960 sa pamumuno ni Padre William Gerats, MSC. Mula sa bakuran, pagmasdan ang matutulis na arko ng mga bintana, ang krus sa gitna ng harapan at ang kampanaryo sa gilid."
+    },
+    "walk": {
+      "en": [
+        "Begin at the forecourt",
+        "read the historical marker",
+        "step back to take in the front elevation before approaching the doors."
+      ],
+      "fil": [
+        "Magsimula sa harapang bakuran",
+        "basahin ang panandang pangkasaysayan",
+        "umatras upang makita ang kabuuang harapan bago lumapit sa pinto."
+      ]
+    },
+    "photoTip": {
+      "en": "Take one wide view of the façade from the forecourt, then a closer photo of the marker. Keep the doorways clear during services.",
+      "fil": "Kunan ang buong harapan mula sa bakuran at saka kunan nang malapitan ang pananda. Huwag harangan ang mga pinto kapag may misa."
+    },
+    "question": {
+      "en": "Is the present building from the Spanish period?",
+      "fil": "Mula ba sa panahon ng Espanyol ang gusali ngayon?"
+    },
+    "answer": {
+      "en": "The history of the parish goes back to that period, while the structure you see dates to the twentieth century. Read the marker for both timelines.",
+      "fil": "Nagsimula ang kasaysayan ng parokya noong panahong iyon ngunit mula sa ikadalawampung siglo ang gusaling nakikita. Basahin ang pananda para sa dalawang yugto."
+    },
+    "stewardship": {
+      "en": "Nuestra Señora del Carmen Parish is under the Diocese of Surigao. Ask the parish about access around services. The NHCP documented the church through its historical marker.",
+      "fil": "Sakop ng Diyosesis ng Surigao ang Parokya ng Nuestra Señora del Carmen. Magtanong sa parokya tungkol sa pagpasok kapag may misa. Itinala ng NHCP ang kasaysayan nito sa pananda.",
+      "url": "https://pia.gov.ph/press-release/nhcp-to-unveil-the-simbahan-ng-del-carmen-historical-marker/"
+    }
+  },
+  "taktak-falls": {
+    "name": "Taktak Falls Tak Tak Falls",
+    "locality": "Santa Monica",
+    "overview": {
+      "en": "The falls cut through the northern island landscape rather than the coastal reef terrain. From the visitor area you can see the cascade, its rock face and the pool below.",
+      "fil": "Nasa loob ng hilagang isla ang talon at naiiba sa bahura sa baybayin. Tanaw mula sa lugar ng bisita ang bagsak ng tubig, bato at tipunan sa ibaba."
+    },
+    "walk": {
+      "en": [
+        "Take the signed approach",
+        "stop on the dry side of the visitor area",
+        "turn back along the approach without climbing beside the falls."
+      ],
+      "fil": [
+        "Sundan ang daang may karatula",
+        "huminto sa tuyong bahagi ng lugar ng bisita",
+        "bumalik sa dinaanan nang hindi umaakyat sa tabi ng talon."
+      ]
+    },
+    "photoTip": {
+      "en": "Capture the whole rock face from a dry viewpoint. Try a tighter frame from the same place if spray reaches the pool-side path.",
+      "fil": "Kunan ang buong batuhan mula sa tuyong tanawan. Higpitan ang kuha mula roon kung umaabot ang tilamsik sa daan sa tabi ng tubig."
+    },
+    "question": {
+      "en": "Where is the best place for a group photo?",
+      "fil": "Saan magandang kumuha ng litrato ng grupo?"
+    },
+    "answer": {
+      "en": "Use the dry viewing area with the cascade behind you and keep the approach clear for other visitors.",
+      "fil": "Gamitin ang tuyong tanawan na may talon sa likod at huwag harangan ang daan."
+    }
   }
 }

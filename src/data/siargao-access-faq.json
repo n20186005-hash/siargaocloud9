@@ -1,0 +1,22 @@
+{
+  "road": [
+    [
+      "How should I arrange the ride back?",
+      "Agree on a pickup place before your driver leaves. Save it with the driver’s contact details.",
+      "Paano aayusin ang pagsakay pabalik?",
+      "Pagkasunduan ang sunduan bago umalis ang drayber. Itabi ito kasama ng numero ng drayber."
+    ],
+    [
+      "What should I check after heavy rain?",
+      "Ask about the final approach and whether staff or residents advise postponing the visit.",
+      "Ano ang susuriin pagkatapos ng malakas na ulan?",
+      "Itanong ang lagay ng huling bahagi ng daan at kung ipinapayo ng tauhan o residente na ipagpaliban ang pagbisita."
+    ],
+    [
+      "What if there is a fee at the entrance?",
+      "Ask what the payment covers and whether transport or parking is charged separately.",
+      "Paano kung may bayad sa pasukan?",
+      "Itanong kung ano ang sakop ng bayad at kung hiwalay ang singil sa biyahe o paradahan."
+    ]
+  ]
+}

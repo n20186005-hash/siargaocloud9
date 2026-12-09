@@ -4,6 +4,7 @@ import access from './attraction-access.json';
 import { attractionGuide } from './attraction-guide';
 
 const roadNotes: Record<string, [string, string]> = {
+  'taktak-falls': ["Travel by road to Santa Monica and ask locally for the signed waterfall approach and its current access.", "Bumiyahe sa kalsada patungong Santa Monica at itanong ang daang may karatula sa talon at kung bukas ito."],
   'guyam-island': ['Travel from Cloud 9 to the General Luna waterfront, then meet the boat at the spot your operator names.', 'Mula Cloud 9, pumunta sa tabing-dagat ng General Luna at makipagkita sa sakayang ibinigay ng operator.'],
   'sugba-lagoon': ['Travel by road to Del Carmen for the boat to the lagoon in barangay Caub. Use the operator’s meeting point as your first map stop.', 'Bumiyahe sa kalsada patungong Del Carmen para sumakay ng bangka papunta sa lagoon sa barangay Caub. Unahing hanapin ang tagpuan ng operator sa mapa.'],
   magpupungko: ['Take the road to Pilar and ask for the rock-pool entrance by name. Save your pickup point before going onto the rock shelf.', 'Dumaan sa kalsada patungong Pilar at banggitin ang pasukan ng mga pool. Itabi ang sunduan bago pumunta sa batuhang pampang.'],

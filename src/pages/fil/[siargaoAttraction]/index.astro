@@ -1,0 +1,14 @@
+---
+import Attraction from '../../../components/SiargaoAttraction.astro';
+import places from '../../../data/siargao-expansion.json';
+
+export function getStaticPaths() {
+  return places.map((place) => ({
+    params: { siargaoAttraction: place.slug },
+    props: { place },
+  }));
+}
+
+const { place } = Astro.props;
+---
+<Attraction place={place} lang="fil" />

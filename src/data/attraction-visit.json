@@ -58,5 +58,65 @@
         "Itanong sa tauhan kung saan maaaring maghintay at magtakda ng tagpuan bago kunin ang kagamitan."
       ]
     ]
+  },
+  "del-carmen-church": {
+    "kind": "parish",
+    "town": "Del Carmen",
+    "stay": {
+      "en": "Del Carmen town proper",
+      "fil": "sentro ng Del Carmen"
+    },
+    "plan": {
+      "en": "Start with the historical marker and façade. Leave entry for a time when parish activity allows visitors.",
+      "fil": "Unahin ang pananda at harapan. Pumasok sa oras na tumatanggap ng bisita ang parokya."
+    },
+    "fees": {
+      "en": "Ask the parish about any visitor arrangements at the time of your visit. Use the forecourt respectfully during services.",
+      "fil": "Itanong sa parokya ang patakaran sa pagbisita. Igalang ang harapang bakuran kapag may misa."
+    },
+    "faq": [
+      [
+        "What should I look for above the doors?",
+        "Look up at the pointed arches and the central cross, then look toward the tower on the side.",
+        "Ano ang titingnan sa itaas ng mga pinto?",
+        "Tingnan ang matutulis na arko at krus sa gitna, saka ang kampanaryo sa gilid."
+      ],
+      [
+        "Can I pair the church with a lagoon trip?",
+        "Use the church as a town stop and leave a time buffer before meeting your Del Carmen boat crew.",
+        "Puwede bang isabay ang simbahan sa biyahe sa lagoon?",
+        "Gawing hinto sa bayan ang simbahan at maglaan ng pagitan bago ang tagpuan sa bangka."
+      ]
+    ]
+  },
+  "taktak-falls": {
+    "kind": "falls",
+    "town": "Santa Monica",
+    "stay": {
+      "en": "Santa Monica",
+      "fil": "Santa Monica"
+    },
+    "plan": {
+      "en": "Start from the signed road access, then use the dry viewing area before deciding whether to approach the pool.",
+      "fil": "Magsimula sa daang may karatula at gamitin muna ang tuyong tanawan bago magpasya kung lalapit sa tubig."
+    },
+    "fees": {
+      "en": "Ask at the entry point about separate visitor and vehicle charges.",
+      "fil": "Itanong sa pasukan kung hiwalay ang singil sa bisita at sasakyan."
+    },
+    "faq": [
+      [
+        "Can I see the cascade without getting wet?",
+        "Use the dry visitor viewpoint and take a tighter photo from there if spray reaches the approach.",
+        "Matatanaw ko ba ang talon nang hindi mababasa?",
+        "Gamitin ang tuyong tanawan at kunan nang mas malapit gamit ang lente kung may tilamsik sa daan."
+      ],
+      [
+        "What happens after a downpour?",
+        "Ask whether the river approach and the pool are open. Choose the dry viewing area when staff direct you there.",
+        "Ano ang gagawin matapos ang malakas na ulan?",
+        "Itanong kung bukas ang daan at ang paliguan. Gamitin ang tuyong tanawan kung iyon ang itinuro."
+      ]
+    ]
   }
 }

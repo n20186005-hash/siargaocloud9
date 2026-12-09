@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "taktak-falls",
+    "name": "Taktak Falls",
+    "town": "Santa Monica",
+    "mode": "road",
+    "enIntro": "A cascade and pool in northern Siargao.",
+    "filIntro": "Talon na may tipunan ng tubig sa paanan nito, sa hilagang Siargao.",
+    "enTravel": "Travel by road to Santa Monica and ask locally for the signed waterfall approach and its current access.",
+    "filTravel": "Bumiyahe sa kalsada patungong Santa Monica at itanong ang daang may karatula sa talon at kung bukas ito.",
+    "faq": [
+      [
+        "Can I swim below the falls?",
+        "Ask staff about current pool access and stay out when flow is strong or access is restricted.",
+        "Puwede bang lumangoy sa ilalim ng talon?",
+        "Itanong sa tauhan kung puwedeng lumusong. Manatili sa labas kapag malakas ang agos o bawal ang pagpasok."
+      ],
+      [
+        "Can I fit in a coast stop afterwards?",
+        "Alegria Beach is also in Santa Monica. Agree on your onward ride before leaving the waterfall.",
+        "Puwede bang dumaan sa dalampasigan pagkatapos?",
+        "Nasa Santa Monica rin ang Alegria Beach. Ayusin ang susunod na sakay bago umalis sa talon."
+      ]
+    ],
+    "source": "https://surigaodelnorte.gov.ph/island-destination/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2020/02/taktak-falls-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": "https://www.openstreetmap.org/node/1952247754"
+  }
+]
