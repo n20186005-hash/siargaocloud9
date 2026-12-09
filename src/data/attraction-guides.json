@@ -306,5 +306,116 @@
       "fil": "Nakasaad ang lugar sa gabay ng Pamahalaang Bayan ng San Benito. Sa tanggapan ng turismo nito maaaring magtanong tungkol sa pagdaong at pagpasok.",
       "url": "https://lgusanbenito.wordpress.com/tourist-spots-destination/"
     }
+  },
+  "daku-island": {
+    "name": "Daku Island",
+    "locality": "General Luna",
+    "overview": {
+      "en": "Daku has an inhabited shoreline, unlike the bare sand of Pansukian. The beach paths, trees and boats are part of an everyday coastal setting as well as a visitor stop.",
+      "fil": "May pamayanan sa baybayin ng Daku, di gaya ng lantad na buhangin ng Pansukian. Bahagi ng pang-araw-araw na buhay ang mga daan sa pampang, puno at bangka."
+    },
+    "walk": {
+      "en": [
+        "Leave the landing with the crew’s directions",
+        "walk along the shared part of the beach",
+        "turn back before paths lead into homes."
+      ],
+      "fil": [
+        "Sundin ang tagubilin sa pagbaba",
+        "lakarin ang bahaging magagamit ng lahat",
+        "bumalik bago makarating sa mga pribadong tahanan."
+      ]
+    },
+    "photoTip": {
+      "en": "Use the palms to frame the anchored boats from a public stretch of sand. Ask before photographing people at work.",
+      "fil": "Isama sa kuha ang mga niyog at nakadaong na bangka mula sa pampublikong buhangin. Humingi ng pahintulot bago kunan ang mga nagtatrabaho."
+    },
+    "question": {
+      "en": "Where should I plan lunch?",
+      "fil": "Saan ako magpaplanong magtanghalian?"
+    },
+    "answer": {
+      "en": "Check whether the boat arrangement includes a meal and where visitors may eat. Bring water even if a meal is included.",
+      "fil": "Kumpirmahin kung may kasamang pagkain sa biyahe at kung saan maaaring kumain. Magdala pa rin ng tubig."
+    },
+    "stewardship": {
+      "en": "Daku is an inhabited island barangay in the municipality of General Luna. Ask the local tourism office about island visits and agree on the day’s boarding spot with your boat crew. Follow the barangay’s instructions when walking near homes and boat work areas.",
+      "fil": "Isang tinitirhang barangay ng munisipalidad ng General Luna ang Daku. Magtanong sa tanggapan ng turismo tungkol sa pagbisita at pagkasunduan sa tripulante ang sakayan sa araw ng biyahe. Sundin ang tagubilin ng barangay kapag naglalakad malapit sa mga bahay at lugar na ginagamit ng mga bangka.",
+      "url": "https://philippines.travel/destinations/guyam-island/index"
+    }
+  },
+  "naked-island": {
+    "name": "Naked Island (Pansukian)",
+    "locality": "General Luna",
+    "overview": {
+      "en": "Also called Pansukian, this stop is a low bank of sand without the palm canopy of nearby Guyam and Daku. Its exposed area changes with the tide.",
+      "fil": "Kilala rin bilang Pansukian, mababang bunton ito ng buhangin na walang lilim ng mga niyog gaya ng Guyam at Daku. Nagbabago ang lawak ng nakalitaw na buhangin kasabay ng tubig."
+    },
+    "walk": {
+      "en": [
+        "Step ashore where the crew directs",
+        "walk only over the dry section",
+        "keep the boat visible and return when called."
+      ],
+      "fil": [
+        "Bumaba sa itinuro ng tripulante",
+        "lakarin lamang ang tuyong bahagi",
+        "tiyaking nakikita ang bangka at bumalik kapag tinawag."
+      ]
+    },
+    "photoTip": {
+      "en": "Crouch on dry sand for a low angle along the curve of the bank. Keep the boarding area out of the way of your group.",
+      "fil": "Yumuko sa tuyong buhangin para makuha ang kurba ng pulo. Lumayo sa sakayan upang hindi makaabala sa grupo."
+    },
+    "question": {
+      "en": "Is there shade for children or older visitors?",
+      "fil": "May lilim ba para sa bata o nakatatanda?"
+    },
+    "answer": {
+      "en": "Plan for an exposed stop. Bring sun protection and tell the crew if anyone should stay aboard rather than wait in the sun.",
+      "fil": "Maghanda para sa lugar na lantad sa araw. Magdala ng panangga at sabihin sa tripulante kung may mas mainam manatili sa bangka."
+    },
+    "stewardship": {
+      "en": "Pansukian is part of General Luna’s island-hopping circuit. Ask the municipal tourism office about visitor access and follow the boat crew’s instructions on where to step ashore. Tides change how much of the sandbar you can walk on.",
+      "fil": "Bahagi ang Pansukian ng rutang pang-isla ng General Luna. Magtanong sa tanggapan ng turismo ng munisipalidad tungkol sa pagbisita at sundin ang tagubilin ng tripulante kung saan bababa. Nagbabago ang lawak ng puwedeng lakaran sa buhanginan kasabay ng taas ng tubig.",
+      "url": "https://philippines.travel/destinations/guyam-island/index"
+    }
+  },
+  "maasin-river": {
+    "name": "Litik Maasin River",
+    "locality": "Pilar",
+    "overview": {
+      "en": "The river visit begins at a road crossing, where you can see how the channel sits between dense palms. Treat old photographs of the bent palm as records of an earlier river scene.",
+      "fil": "Nagsisimula ang pagbisita sa tulay kung saan makikita ang ilog sa pagitan ng makapal na niyugan. Ang mga lumang larawan ng nakabaluktot na niyog ay tala ng dating tanawin."
+    },
+    "walk": {
+      "en": [
+        "Approach the signed river stop",
+        "look along the channel from a permitted position clear of traffic",
+        "ask where to walk to the boat access if joining a trip."
+      ],
+      "fil": [
+        "Pumunta sa hintong may karatula",
+        "tanawin ang ilog mula sa pinapayagang lugar na malayo sa trapiko",
+        "itanong ang lakaran patungo sa sakayan kung sasali sa biyahe."
+      ]
+    },
+    "photoTip": {
+      "en": "Try a bank-level view of palms reflected in slow water from a permitted spot. Avoid stopping on the bridge where vehicles pass.",
+      "fil": "Kunan ang repleksiyon ng mga niyog mula sa pinapayagang bahagi ng pampang. Huwag tumigil sa tulay sa dinaraanan ng mga sasakyan."
+    },
+    "question": {
+      "en": "Can I visit just for the river view?",
+      "fil": "Puwede bang tanawin lang ang ilog?"
+    },
+    "answer": {
+      "en": "Yes, if visitor access is open. Ask where you can stand clear of the road and boat traffic without booking a trip.",
+      "fil": "Oo, kung bukas sa bisita. Itanong kung saan maaaring tumayo nang malayo sa trapiko sa kalsada at sa bangka."
+    },
+    "stewardship": {
+      "en": "The municipal government of Pilar includes Maasin River among its visitor sites. Start at the roadside visitor area near the bridge and ask the attendants where to board before walking to the riverbank.",
+      "fil": "Kabilang ang Maasin River sa mga pasyalan ng munisipalidad ng Pilar. Magsimula sa lugar para sa mga bisita sa tabi ng kalsada malapit sa tulay at itanong sa mga tauhan ang sakayan bago lumapit sa pampang.",
+      "url": "https://www.pna.gov.ph/articles/1134812"
+    }
   }
 }

@@ -10,5 +10,7 @@ export function attractionGuide(slug: string) {
 export function attractionMap(slug: string) {
   const { name, locality } = attractionGuide(slug);
   const place = locality.includes('Surigao del Norte') ? locality : locality + ', Surigao del Norte';
-  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(name + ', ' + place + ', Philippines');
+  const query = encodeURIComponent(name + ', ' + place + ', Philippines');
+  const placeId = slug === 'maasin-river' ? '&query_place_id=ChIJr_qOUOYHBDMRGEGzasHCoYM' : '';
+  return 'https://www.google.com/maps/search/?api=1&query=' + query + placeId;
 }

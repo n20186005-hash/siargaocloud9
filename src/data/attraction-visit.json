@@ -268,5 +268,95 @@
         "Magdala ng inuming tubig mula sa bayan para sa lakad at pagbabalik sa bangka."
       ]
     ]
+  },
+  "daku-island": {
+    "kind": "islet",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Allow time for lunch without shortening your return window. The village shore is also a working waterfront.",
+      "fil": "Maglaan ng oras para sa tanghalian nang hindi pinaiikli ang oras ng pagbalik. Ginagamit din sa kabuhayan ang pampang ng pamayanan."
+    },
+    "fees": {
+      "en": "Ask whether food, shelter rental and any island charge are included in the boat quote.",
+      "fil": "Itanong kung kasama ang pagkain, upa sa silungan at singil sa isla sa presyo ng bangka."
+    },
+    "faq": [
+      [
+        "How do I keep the stop easy for someone with limited mobility?",
+        "Ask about the boat step and pick a waiting point near the landing before the rest of the group walks farther.",
+        "Paano mapapadali ang hinto para sa hirap maglakad?",
+        "Itanong kung paano bababa at pumili ng malapit na hintayan bago lumayo ang iba."
+      ],
+      [
+        "Can I photograph the community from the beach?",
+        "Stay on public sand and ask before framing people, homes or fishing work up close.",
+        "Puwede bang kunan ang pamayanan mula sa dalampasigan?",
+        "Manatili sa pampublikong buhangin at magpaalam bago kunan nang malapitan ang mga tao, bahay o gawaing pangingisda."
+      ]
+    ]
+  },
+  "naked-island": {
+    "kind": "sandbar",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Keep this sandbar stop short and save the longer shaded break for another island.",
+      "fil": "Paikliin ang hinto sa buhanginan at ilaan ang mas mahabang pahinga sa islang may lilim."
+    },
+    "fees": {
+      "en": "Ask whether the trip quote covers the Pansukian stop and any separate landing charge.",
+      "fil": "Itanong kung kasama sa presyo ang paghinto sa Pansukian at anumang singil sa pagbaba."
+    },
+    "faq": [
+      [
+        "Can I leave my bag on the sand?",
+        "Keep it with you or secure it aboard. Water can reach a bag left near the edge.",
+        "Puwede bang iwan ang bag sa buhangin?",
+        "Dalhin ito o itabi nang maayos sa bangka. Maaaring abutin ng tubig ang bag sa gilid."
+      ],
+      [
+        "Is there a place to refill water?",
+        "Bring enough from General Luna for an exposed stop rather than counting on supplies at the sandbar.",
+        "May mapagkukunan ba ng tubig?",
+        "Magdala ng sapat na tubig mula General Luna para sa lantad na hinto sa buhanginan."
+      ]
+    ]
+  },
+  "maasin-river": {
+    "kind": "river",
+    "town": "Pilar",
+    "stay": {
+      "en": "Pilar or General Luna",
+      "fil": "Pilar o General Luna"
+    },
+    "plan": {
+      "en": "Use the bridge as a landmark and choose in advance between a short view and a longer paid river outing.",
+      "fil": "Gawing palatandaan ang tulay at pumili sa maikling pagtanaw o mas mahabang pagsakay sa ilog."
+    },
+    "fees": {
+      "en": "Ask separately about site entry and the boat circuit, including whether the boat returns to the same landing.",
+      "fil": "Itanong nang hiwalay ang pasok at ikot sa bangka, kasama kung saan babalik."
+    },
+    "faq": [
+      [
+        "Do I need to cross the road to see the water?",
+        "Use the visitor approach on the side staff point out. View the channel clear of traffic.",
+        "Kailangan bang tumawid ng kalsada para makita ang tubig?",
+        "Gamitin ang pasukan sa bahaging itinuturo ng tauhan. Tanawin ang ilog nang malayo sa trapiko."
+      ],
+      [
+        "Where do I leave shoes or a bag on the boat?",
+        "Use a dry bag that stays with you and ask the crew how to keep the floor clear.",
+        "Saan ilalagay ang sapatos o bag sa bangka?",
+        "Gumamit ng tuyong lalagyang dala mo at itanong kung paano panatilihing maluwag ang sahig ng bangka."
+      ]
+    ]
   }
 }

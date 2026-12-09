@@ -7,6 +7,16 @@ const local = attractionGuide(slug);
 const info = visitorPlan(slug);
 const map = attractionMap(slug);
 const placeName = local.name;
+const prefix = en ? '' : '/fil';
+const nearbyByPlace: Record<string, [string, string][]> = {
+  'guyam-island': [['daku-island', 'Daku Island'], ['naked-island', 'Naked Island']],
+  'daku-island': [['guyam-island', 'Guyam Island'], ['naked-island', 'Naked Island']],
+  'naked-island': [['guyam-island', 'Guyam Island'], ['daku-island', 'Daku Island']],
+  'maasin-river': [['tayangban-cave', 'Tayangban Cave Pool'], ['magpupungko', 'Magpupungko Rock Pools']],
+  'tayangban-cave': [['maasin-river', 'Maasin River']],
+  'magpupungko': [['maasin-river', 'Maasin River']],
+};
+const nearby = nearbyByPlace[slug];
 ---
 {part === 'hero' && (
   <dl class="mt-7 grid max-w-3xl gap-3 text-sm sm:grid-cols-3">
@@ -105,6 +115,14 @@ const placeName = local.name;
         <p class="mt-2">{placeName} · {info.address}, {en ? 'Philippines' : 'Pilipinas'}</p>
         <p><a class="font-bold underline" href={map}>{en ? 'Open this attraction in Google Maps ↗' : 'Buksan ang lugar na ito sa Google Maps ↗'}</a></p>
       </section>
+      {nearby && (
+        <nav aria-label={en ? 'Nearby attractions' : 'Mga kalapit na pasyalan'}>
+          <h2 class="text-2xl font-black">{en ? 'Nearby attractions' : 'Mga kalapit na pasyalan'}</h2>
+          <ul class="mt-2 flex flex-wrap gap-x-5">
+            {nearby.map(([path, name]) => <li><a class="font-bold underline" href={prefix + '/' + path + '/'}>{name}</a></li>)}
+          </ul>
+        </nav>
+      )}
     </div>
   </section>
 )}
