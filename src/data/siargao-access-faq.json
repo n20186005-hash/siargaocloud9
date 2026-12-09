@@ -38,5 +38,25 @@
       "Paano kung umuulan nitong mga nakaraang oras?",
       "Itanong sa gabay kung may pagbaha o madulas na bahagi na makaaapekto sa pagbisita. Ilipat ang biyahe kung iyon ang payo."
     ]
+  ],
+  "boat": [
+    [
+      "Does the island pin show where to board?",
+      "No. Ask for the day’s meeting point, boat name and boarding spot before travelling to the waterfront.",
+      "Makikita ba sa pin ng isla ang sakayan?",
+      "Hindi. Hingin ang tagpuan, pangalan ng bangka at sakayan bago pumunta sa tabing-dagat."
+    ],
+    [
+      "What should I check before paying for the boat?",
+      "Ask whether the quote covers a return trip, all planned landings and any separate local charges.",
+      "Ano ang susuriin bago magbayad sa bangka?",
+      "Itanong kung kasama ang pagbabalik, mga planong pagdaong at hiwalay na singil sa lugar."
+    ],
+    [
+      "What can I pack for the crossing?",
+      "Bring water and a dry bag. Ask the crew to provide a properly fitting life jacket before leaving.",
+      "Ano ang dadalhin sa pagtawid?",
+      "Magdala ng tubig at tuyong lalagyan. Humingi sa tripulante ng life jacket na kasya bago umalis."
+    ]
   ]
 }

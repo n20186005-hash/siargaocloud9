@@ -358,5 +358,95 @@
         "Gumamit ng tuyong lalagyang dala mo at itanong kung paano panatilihing maluwag ang sahig ng bangka."
       ]
     ]
+  },
+  "kawhagan-island": {
+    "kind": "islet",
+    "town": "Del Carmen",
+    "stay": {
+      "en": "Del Carmen town proper",
+      "fil": "sentro ng Del Carmen"
+    },
+    "plan": {
+      "en": "Give Kawhagan its own landing time. Keep the option of viewing from the boat when the bank is covered.",
+      "fil": "Maglaan ng oras sa sariling babaan ng Kawhagan. Maging handa na tanawin mula sa bangka kapag natatakpan ang buhangin."
+    },
+    "fees": {
+      "en": "Ask whether the Kawhagan landing is included in the Del Carmen boat itinerary and quote.",
+      "fil": "Itanong kung kasama ang pagbaba sa Kawhagan sa ruta at presyo mula Del Carmen."
+    },
+    "faq": [
+      [
+        "Can I leave the island by a different boat?",
+        "Return with the arranged crew unless an operator has agreed to a different plan in advance.",
+        "Puwede bang ibang bangka ang sakyan pabalik?",
+        "Bumalik kasama ang napagkasunduang tripulante maliban kung may naunang ibang kasunduan."
+      ],
+      [
+        "How do I distinguish the exposed bank from the landing?",
+        "Ask the crew to point out where they expect to board again before walking to the sand.",
+        "Paano ko makikilala ang babaan at nakalitaw na buhangin?",
+        "Ipaturo muna ang muling sakayan bago lumakad papunta sa buhangin."
+      ]
+    ]
+  },
+  "pamomoan-beach": {
+    "kind": "beach",
+    "town": "Del Carmen",
+    "stay": {
+      "en": "Del Carmen town proper",
+      "fil": "sentro ng Del Carmen"
+    },
+    "plan": {
+      "en": "Plan the shore break around your actual landing and carry lunch back out if you bring it.",
+      "fil": "Iayon ang pahinga sa pampang sa aktuwal na babaan at iuwi ang natirang tanghalian kung nagdala."
+    },
+    "fees": {
+      "en": "Check which shore charges, meals or rentals the Del Carmen operator includes.",
+      "fil": "Alamin kung alin sa singil sa pampang, pagkain at upa ang kasama sa operator ng Del Carmen."
+    },
+    "faq": [
+      [
+        "What can someone do while the others swim?",
+        "Pick a dry spot along the permitted beach where the crew and walking group can find them.",
+        "Ano ang puwedeng gawin habang lumalangoy ang iba?",
+        "Pumili ng tuyong lugar sa pinapayagang pampang kung saan mahahanap ng tripulante at grupo."
+      ],
+      [
+        "Where should I pack lunch from?",
+        "Bring water and a simple meal from town when meals are outside the booking.",
+        "Saan dapat maghanda ng tanghalian?",
+        "Magdala ng tubig at simpleng pagkain mula sa bayan kung hindi ito kasama sa napagkasunduan."
+      ]
+    ]
+  },
+  "sohoton-cove": {
+    "kind": "cove",
+    "town": "Socorro",
+    "stay": {
+      "en": "Socorro town proper",
+      "fil": "sentro ng Socorro"
+    },
+    "plan": {
+      "en": "Treat the boat passages as the main experience. Discuss in advance which landings and activities suit the group.",
+      "fil": "Gawing pangunahing karanasan ang mga daanan sa bangka. Pag-usapan muna ang babaan at aktibidad na angkop sa grupo."
+    },
+    "fees": {
+      "en": "Request an itemized total for the transfer, local route, guide and site activities you select.",
+      "fil": "Hingin ang nakahiwalay na halaga ng biyahe, lokal na ruta, gabay at napiling aktibidad."
+    },
+    "faq": [
+      [
+        "Can I skip a cave activity without losing the boat trip?",
+        "Ask the crew to describe each landing and where anyone who skips it will wait.",
+        "Puwede bang laktawan ang isang kuweba at sumama pa rin sa bangka?",
+        "Ilarawan sa tripulante ang bawat babaan at itanong kung saan maghihintay ang lalaktaw."
+      ],
+      [
+        "Do I use the same pin for the cove and boarding?",
+        "Save the departure point from your operator as a separate map stop.",
+        "Iisa ba ang pin ng look at sakayan?",
+        "Itabi bilang hiwalay na hinto sa mapa ang sakayang ibinigay ng operator."
+      ]
+    ]
   }
 }

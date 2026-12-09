@@ -15,6 +15,10 @@ const nearbyByPlace: Record<string, [string, string][]> = {
   'maasin-river': [['tayangban-cave', 'Tayangban Cave Pool'], ['magpupungko', 'Magpupungko Rock Pools']],
   'tayangban-cave': [['maasin-river', 'Maasin River']],
   'magpupungko': [['maasin-river', 'Maasin River']],
+  'sugba-lagoon': [['kawhagan-island', 'Kawhagan Island'], ['pamomoan-beach', 'Pamomoan Beach']],
+  'kawhagan-island': [['sugba-lagoon', 'Sugba Lagoon'], ['sohoton-cove', 'Sohoton Cove']],
+  'pamomoan-beach': [['sugba-lagoon', 'Sugba Lagoon'], ['sohoton-cove', 'Sohoton Cove']],
+  'sohoton-cove': [['sugba-lagoon', 'Sugba Lagoon'], ['kawhagan-island', 'Kawhagan Island']],
 };
 const nearby = nearbyByPlace[slug];
 ---

@@ -118,5 +118,113 @@
     "width": 1600,
     "height": 1067,
     "map": "https://www.openstreetmap.org/node/11699766369"
+  },
+  {
+    "slug": "kawhagan-island",
+    "name": "Kawhagan Island",
+    "town": "Del Carmen",
+    "mode": "boat",
+    "enIntro": "A Del Carmen island stop with a sandy shoreline.",
+    "filIntro": "Islang mapupuntahan mula Del Carmen na may mabuhanging baybayin.",
+    "enTravel": "Ask in Del Carmen for a boat itinerary that explicitly includes Kawhagan, also written Kauhagan.",
+    "filTravel": "Sa Del Carmen, magtanong ng rutang tahasang kasama ang Kawhagan, na isinusulat ding Kauhagan.",
+    "faq": [
+      [
+        "Is this another name for Pamomoan?",
+        "Ask for Kawhagan by name. Operators can list both as separate stops.",
+        "Ibang tawag ba ito sa Pamomoan?",
+        "Banggitin mismo ang Kawhagan. Maaaring ilista ng mga operator ang dalawa bilang magkahiwalay na hinto."
+      ],
+      [
+        "Can I walk out on exposed sand?",
+        "Ask the crew how the tide will change during your stop and keep a clear way back.",
+        "Puwede bang maglakad sa nakalitaw na buhangin?",
+        "Itanong sa tripulante kung paano magbabago ang tubig habang naroon at panatilihing bukas ang daan pabalik."
+      ],
+      [
+        "How do I see the sandbar in one stop?",
+        "Ask for the sandbar landing when you book. At the island, check where the crew wants you to turn back before you set out from the palms.",
+        "Paano ko makikita ang buhanginan sa isang hinto?",
+        "Hilinging dumaong sa bahagi ng buhanginan sa pagpareserba. Pagdating, itanong sa tripulante kung hanggang saan lalakad bago lumayo sa hanay ng mga niyog."
+      ],
+      [
+        "Where should I stand for a photograph?",
+        "Face the sandbar from the landward side so the pale sand and the reef colours fit in the same frame. Stay on dry sand when the water starts to cover the tip.",
+        "Saan magandang pumuwesto para kumuha ng larawan?",
+        "Humaharap sa buhanginan mula sa bahagi ng isla para magkasama sa larawan ang maputing buhangin at kulay ng bahura. Manatili sa tuyong bahagi kapag natatakpan ng tubig ang dulo."
+      ],
+      [
+        "Can this be the lunch stop?",
+        "Ask the operator where lunch is planned and whether the boat will wait. Pack drinking water and keep food waste on board for disposal in town.",
+        "Puwede bang dito magtanghalian?",
+        "Itanong sa operator kung saan ang tanghalian at kung maghihintay ang bangka. Magdala ng tubig at isakay muli ang basura para maitapon sa bayan."
+      ],
+      [
+        "Where do I meet the boat again?",
+        "Agree on the boat name, pickup spot and return time when you step ashore. Other crews may use the same landing.",
+        "Saan ako babalik sa bangka?",
+        "Pagkababa, tandaan ang pangalan ng bangka at pagkasunduan ang sunduan at oras ng pagbabalik. Maaaring may ibang bangkang dumadaong sa parehong lugar."
+      ]
+    ],
+    "source": "https://www.visitdelcarmen.com/98th-foundation-day/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2020/02/kauhagan-island-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": "https://siargaospots.com/map/?spot=kawhagan-island"
+  },
+  {
+    "slug": "pamomoan-beach",
+    "name": "Pamomoan Beach",
+    "town": "Del Carmen",
+    "mode": "boat",
+    "enIntro": "A palm-lined beach stop reached from Del Carmen.",
+    "filIntro": "Hintong tabing-dagat na may hanay ng mga niyog at nararating mula Del Carmen.",
+    "enTravel": "Ask a Del Carmen operator for Pamomoan Beach by name and confirm the landing before booking.",
+    "filTravel": "Banggitin ang Pamomoan Beach sa operator sa Del Carmen at kumpirmahin ang babaan bago mag-book.",
+    "faq": [
+      [
+        "Why do some tours say Pamomoan Island?",
+        "Use the beach name and ask the operator to point out the stop on their itinerary.",
+        "Bakit Pamomoan Island ang tawag sa ilang tour?",
+        "Gamitin ang pangalan ng dalampasigan at ipaturo sa operator ang hinto sa ruta."
+      ],
+      [
+        "Should I bring food?",
+        "If you plan lunch on shore, confirm what is available and bring your own water from town.",
+        "Dapat ba akong magdala ng pagkain?",
+        "Kung balak kumain sa pampang, itanong kung ano ang mabibili at magdala ng tubig mula sa bayan."
+      ],
+      [
+        "How do I make sure my boat stops at Pamomoan?",
+        "Name the beach when booking in Del Carmen and ask for the landing and how long the crew will wait.",
+        "Paano ko matitiyak na hihinto sa Pamomoan ang bangka?",
+        "Banggitin ang dalampasigan sa pagpareserba sa Del Carmen. Itanong kung saan bababa at gaano katagal maghihintay ang bangka."
+      ],
+      [
+        "Which way should I walk after landing?",
+        "Follow the open sand parallel to the palms, keeping your boat landing in sight. Turn back at signs or where the rocks cut off the beach.",
+        "Saan ako lalakad pagkababa?",
+        "Sundan ang bukas na buhangin na kahilera ng mga niyog at panatilihing kita ang babaan. Bumalik sa karatula o sa bahaging hinaharangan ng mga bato."
+      ],
+      [
+        "Can I photograph Kawhagan from here?",
+        "Use a clear stretch of beach and frame the distant island from the shore. Ask the crew before stepping into the water or changing sides of the landing.",
+        "Makukunan ko ba ng larawan ang Kawhagan mula rito?",
+        "Pumili ng maluwag na bahagi ng dalampasigan para makunan ang isla sa di-kalayuan. Magtanong sa tripulante bago lumusong o lumipat sa kabila ng babaan."
+      ],
+      [
+        "What if the crew changes the order of the stops?",
+        "Ask which landing and meal arrangements changed. Make a fresh pickup plan before leaving the boat, especially if your group splits up for a walk.",
+        "Paano kung baguhin ng tripulante ang pagkakasunod-sunod ng mga hinto?",
+        "Itanong kung aling babaan at plano sa pagkain ang nagbago. Pagkasunduan muli ang sunduan bago bumaba, lalo na kung magkakahiwalay ang grupo sa paglalakad."
+      ]
+    ],
+    "source": "https://www.visitdelcarmen.com/98th-foundation-day/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2020/02/pamomoan-island-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": "https://siargaospots.com/map/?spot=pamomoan-beach"
   }
 ]

@@ -4,6 +4,8 @@ import access from './attraction-access.json';
 import { attractionGuide } from './attraction-guide';
 
 const roadNotes: Record<string, [string, string]> = {
+  'kawhagan-island': ['Drive to Del Carmen, then take the boat arranged for Kawhagan. Ask the crew where they will land and how long the sandbar will stay exposed.', 'Bumiyahe sa kalsada patungong Del Carmen, saka sumakay sa napagkasunduang bangka para sa Kawhagan. Itanong kung saan bababa at hanggang kailan litaw ang buhanginan.'],
+  'pamomoan-beach': ['Meet your boat in Del Carmen. Ask for Pamomoan Beach as a named landing on Caub and agree where the crew will pick you up after your stop.', 'Makipagkita sa bangka sa Del Carmen. Banggitin ang Pamomoan Beach sa Caub at pagkasunduan kung saan kayo susunduin pagkatapos ng paghinto.'],
   "alegria-beach": ["Ask your driver for Alegria in Santa Monica. Ask locally which access leads to the beach.", "Sabihin sa drayber na Alegria sa Santa Monica ang pupuntahan. Itanong sa lugar kung aling daan ang patungo sa dalampasigan."],
   "tayangban-cave": ["Travel by road to Pilar and begin at the Tayangban visitor entrance. Ask about guide availability and water level before joining.", "Bumiyahe sa Pilar at magsimula sa pasukan ng Tayangban. Itanong kung may gabay at gaano kataas ang tubig bago sumali."],
   "somyot-cave": ["Go to Burgos and ask how to meet a guide for Somyot and which approach is open that day.", "Pumunta sa Burgos at itanong kung saan makikipagkita sa gabay sa Somyot at aling pasukan ang bukas."],

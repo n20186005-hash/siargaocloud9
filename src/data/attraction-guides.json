@@ -417,5 +417,116 @@
       "fil": "Kabilang ang Maasin River sa mga pasyalan ng munisipalidad ng Pilar. Magsimula sa lugar para sa mga bisita sa tabi ng kalsada malapit sa tulay at itanong sa mga tauhan ang sakayan bago lumapit sa pampang.",
       "url": "https://www.pna.gov.ph/articles/1134812"
     }
+  },
+  "kawhagan-island": {
+    "name": "Kawhagan Island",
+    "locality": "Del Carmen",
+    "overview": {
+      "en": "The island’s sand and shallows are part of the separate Kawhagan stop on Del Carmen boat itineraries. View it as a beach visit, rather than an extension of the lagoon platform.",
+      "fil": "Bahagi ng hiwalay na hintong Kawhagan ang buhangin at mababaw na tubig sa mga rutang mula Del Carmen. Pasyal ito sa dalampasigan na hiwalay sa plataporma ng lagoon."
+    },
+    "walk": {
+      "en": [
+        "Use the chosen landing",
+        "walk toward the exposed sand only as far as your crew advises",
+        "return along the same dry route."
+      ],
+      "fil": [
+        "Gamitin ang napiling babaan",
+        "lakarin ang nakalitaw na buhangin hanggang sa ipinayong hangganan",
+        "bumalik sa parehong tuyong daan."
+      ]
+    },
+    "photoTip": {
+      "en": "From the beach, shoot toward the boundary between pale sand and darker water. Stay landward of working boats.",
+      "fil": "Mula sa dalampasigan, kunan ang hangganan ng mapusyaw na buhangin at mas madilim na tubig. Manatili sa bahaging malayo sa bangka."
+    },
+    "question": {
+      "en": "Where should I meet the crew on return?",
+      "fil": "Saan dapat makipagkita pabalik?"
+    },
+    "answer": {
+      "en": "Pick a point on the main shore that will remain visible if the exposed sand gets smaller.",
+      "fil": "Pumili ng lugar sa pangunahing pampang na makikita pa rin kapag lumiit ang nakalitaw na buhangin."
+    },
+    "stewardship": {
+      "en": "The Municipality of Del Carmen includes Kawhagan in the local visitor boat routes. Arrange the landing with the tourism office or your operator, then follow the crew’s directions on the sandbar as the water rises.",
+      "fil": "Kasama ang Kawhagan sa mga rutang panturismo ng munisipalidad ng Del Carmen. Pag-usapan ang babaan sa tanggapan ng turismo o sa operator, at sundin ang tripulante sa buhanginan habang tumataas ang tubig.",
+      "url": "https://www.visitdelcarmen.com/98th-foundation-day/"
+    }
+  },
+  "pamomoan-beach": {
+    "name": "Pamomoan Beach",
+    "locality": "Del Carmen",
+    "overview": {
+      "en": "Pamomoan’s palm-backed shoreline is the focus of this stop. The beach appears under different labels on some boat itineraries, so identify the shore before booking.",
+      "fil": "Ang baybaying may mga niyog ang sentro ng paghinto sa Pamomoan. Iba-iba ang katawagan sa ilang ruta, kaya ipatukoy ang pampang bago mag-book."
+    },
+    "walk": {
+      "en": [
+        "Confirm the beach landing",
+        "take the clear sandy route beside the palm line",
+        "turn back before entering any signed private area."
+      ],
+      "fil": [
+        "Kumpirmahin ang babaan",
+        "lakarin ang bukas na buhangin sa tabi ng niyog",
+        "bumalik bago pumasok sa pribadong bahagi."
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the palms from the open beach, with the tree line running across the picture and the footholds clear.",
+      "fil": "Kunan ang mga niyog mula sa bukas na buhangin at isama ang buong hanay. Tiyaking matatag ang kinatatayuan."
+    },
+    "question": {
+      "en": "Do we head to Pamomoan or Kawhagan first?",
+      "fil": "Pamomoan ba o Kawhagan ang mauuna?"
+    },
+    "answer": {
+      "en": "Ask your operator to order the stops around the day’s conditions, especially if there is limited time ashore.",
+      "fil": "Ipaayos sa operator ang pagkakasunod ayon sa kondisyon, lalo na kung maikli ang oras sa pampang."
+    },
+    "stewardship": {
+      "en": "The Municipality of Del Carmen lists Pamomoan, also written Pamumuan, as a separate beach stop on its boat routes. Ask the local tourism office which boat can land at the beach, and check lunch arrangements before leaving Del Carmen.",
+      "fil": "Inililista ng munisipalidad ng Del Carmen ang Pamomoan, na binabaybay ding Pamumuan, bilang hiwalay na hinto sa dalampasigan. Itanong sa tanggapan ng turismo kung aling bangka ang dumadaong dito at ayusin ang tanghalian bago umalis sa Del Carmen.",
+      "url": "https://www.visitdelcarmen.com/98th-foundation-day/"
+    }
+  },
+  "sohoton-cove": {
+    "name": "Sohoton Cove",
+    "locality": "Socorro",
+    "overview": {
+      "en": "The cove’s enclosed water and limestone edges are the reason for visiting. The approach and activities depend on waterways rather than a continuous shore path.",
+      "fil": "Ang nakukulong na tubig at mga gilid na apog ang tampok sa look. Sa mga daluyan dumaraan at walang tuloy-tuloy na lakaran sa pampang."
+    },
+    "walk": {
+      "en": [
+        "Use the crew’s boarding point",
+        "take the permitted boat circuit",
+        "walk only at an assigned landing before rejoining the boat."
+      ],
+      "fil": [
+        "Magsimula sa itinurong sakayan",
+        "sundan ang pinapayagang ikot sa bangka",
+        "lumakad lamang sa itinakdang babaan bago muling sumakay."
+      ]
+    },
+    "photoTip": {
+      "en": "From your seat, frame the dark limestone edge against the bright opening. Keep hands and equipment inside the boat in narrow passages.",
+      "fil": "Mula sa upuan, isama ang madilim na apog at maliwanag na bukana sa kuha. Panatilihin sa loob ng bangka ang kamay at kagamitan sa masikip na daan."
+    },
+    "question": {
+      "en": "Can I assume the cove’s caves will be accessible?",
+      "fil": "Sigurado bang mapapasok ang mga kuweba sa look?"
+    },
+    "answer": {
+      "en": "Ask the crew which passages are included and how tide and operator restrictions affect the route that day.",
+      "fil": "Itanong kung aling daanan ang kasama at kung paano nakaaapekto ang tubig at patakaran sa ruta sa araw na iyon."
+    },
+    "stewardship": {
+      "en": "Local boat operators in Socorro guide visitors through Sohoton Cove on Bucas Grande. MARINA Caraga oversees boat documentation and licensing. Arrange visitor access through Socorro Tourism and ask your operator where to meet the local boat.",
+      "fil": "Mga lokal na bangkero ng Socorro ang gumagabay sa mga bisita sa Sohoton Cove sa Bucas Grande. Ang MARINA Caraga ang nangangasiwa sa papeles at lisensiya ng mga bangka. Makipag-ugnayan sa tanggapan ng turismo ng Socorro para sa pagbisita at itanong sa operator ang sakayan.",
+      "url": "https://pia.gov.ph/news/marina-caraga-simplifies-compliance-empowers-sohoton-cove-operators/"
+    }
   }
 }
