@@ -352,5 +352,183 @@
     "width": 400,
     "height": 225,
     "map": "https://www.openstreetmap.org/node/3393709650"
+  },
+  {
+    "slug": "pasikon-beach",
+    "name": "Pasikon Beach",
+    "town": "Burgos",
+    "mode": "road",
+    "enIntro": "A north coast beach in Burgos with an open view of the water.",
+    "filIntro": "Dalampasigan sa hilagang baybayin ng Burgos na may malawak na tanaw sa tubig.",
+    "enTravel": "Take the road toward Burgos and look for the signed beach turn-off. Use the entrance track and ask about the shore access before leaving the gate.",
+    "filTravel": "Dumaan sa kalsada patungong Burgos at hanapin ang karatula sa likuan papuntang dalampasigan. Gamitin ang pasukang daan at itanong sa tarangkahan kung saang bahagi puwedeng bumaba.",
+    "faq": [
+      [
+        "Is Pasikon a stop on the Cloud 9 boardwalk?",
+        "No. Ask for Pasikon Beach in Burgos when arranging transport.",
+        "Hinto ba sa boardwalk ng Cloud 9 ang Pasikon?",
+        "Hindi. Sabihin na Pasikon Beach sa Burgos ang pupuntahan kapag nag-aayos ng sasakyan."
+      ],
+      [
+        "Where should I stop when the last road is rough?",
+        "Ask where parking is permitted and whether to finish the approach on foot.",
+        "Saan ako hihinto kung lubak ang huling bahagi ng daan?",
+        "Itanong kung saan maaaring pumarada at kung mas mainam lakarin ang natitirang daan."
+      ]
+    ],
+    "source": "https://siargaowonder.com/tours/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2026/04/Pasikon-Beach-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": ""
+  },
+  {
+    "slug": "dapa-parish-church",
+    "name": "Santo Niño Parish Church",
+    "town": "Dapa",
+    "mode": "walk",
+    "enIntro": "A town church with a circular window and a square bell tower in central Dapa.",
+    "filIntro": "Simbahan sa sentro ng Dapa na may bilog na bintana at parisukat na kampanaryo.",
+    "enTravel": "Follow Santo Niño Street in central Dapa and use the street-facing entrance. Keep the gate and sidewalk clear when parishioners arrive.",
+    "filTravel": "Sundan ang Kalye Santo Niño sa sentro ng Dapa at gamitin ang pasukang nakaharap sa kalsada. Huwag harangan ang tarangkahan at bangketa kapag dumarating ang mga nagsisimba.",
+    "faq": [
+      [
+        "Can I visit while Mass is underway?",
+        "If you are visiting for the architecture, take in the exterior and ask the parish office when the nave is available.",
+        "Puwede bang bumisita habang may misa?",
+        "Kung arkitektura ang sadya, pagmasdan muna ang labas at itanong sa tanggapan kung kailan maaaring pumasok sa bulwagan."
+      ],
+      [
+        "Does the 1914 date apply to the building?",
+        "The directory gives the parish’s founding date. Use the parish’s notices for the building’s own history.",
+        "Para ba sa gusali ang petsang 1914?",
+        "Petsa iyon ng pagtatatag ng parokya. Sumangguni sa mga anunsiyo ng parokya para sa kasaysayan ng gusali."
+      ],
+      [
+        "Where can I make a quick stop before leaving Dapa?",
+        "Stay near the forecourt if you have a transfer to catch. Set a pickup point away from the main entrance.",
+        "Saan puwedeng sandaling huminto bago umalis sa Dapa?",
+        "Manatili malapit sa bakuran kung may susunod na sasakyan. Pumili ng sunduan na malayo sa pangunahing pasukan."
+      ]
+    ],
+    "source": "https://claretianpublications.com/directory/diocese-of-surigao/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dapa_church.jpg",
+    "photoCredit": "Wolfgang Hägele / Wikimedia Commons (CC BY-SA 4.0)",
+    "photoUrl": "https://commons.wikimedia.org/wiki/File:Dapa_church.jpg",
+    "width": 1280,
+    "height": 1280,
+    "map": ""
+  },
+  {
+    "slug": "del-carmen-boardwalk",
+    "name": "Numancia Mangrove Boardwalk",
+    "town": "Del Carmen",
+    "mode": "walk",
+    "enIntro": "Follow the walkway from town to see how the mangroves meet the channel.",
+    "filIntro": "Sundan ang lakaran mula sa bayan para makita kung paano nagtatagpo ang bakawan at daluyan ng tubig.",
+    "enTravel": "Ask a tricycle driver in Del Carmen for Numancia Mangrove Boardwalk. Use the town-side entrance, then walk out and return along the same open route.",
+    "filTravel": "Sabihin sa drayber ng traysikel sa Del Carmen na Numancia Mangrove Boardwalk ang sadya. Gamitin ang pasukan sa panig ng bayan at bumalik sa dinaanang bukas na bahagi.",
+    "faq": [
+      [
+        "Do I need to book a boat?",
+        "Approach the walkway from town on foot after your road transfer. Arrange boat trips into other parts of the mangroves separately.",
+        "Kailangan bang magpareserba ng bangka?",
+        "Tapusin ang biyahe sa kalsada at lakarin ang pasukan mula sa bayan. Hiwalay na ayusin ang bangka kung pupunta sa ibang bahagi ng bakawan."
+      ],
+      [
+        "How can I make the walk shorter?",
+        "Turn back at the first open stretch with a clear view of the channel. Save the time and energy you need for the return leg.",
+        "Paano paiikliin ang lakad?",
+        "Bumalik sa unang bukas na bahaging tanaw ang daluyan ng tubig. Maglaan ng oras at lakas para sa lakad pabalik."
+      ],
+      [
+        "What should I bring for a morning or afternoon walk?",
+        "Take water and a hat. If rain has made the walkway slippery, slow down at turns and check whether any section is closed.",
+        "Ano ang dadalhin sa paglalakad sa umaga o hapon?",
+        "Magdala ng tubig at sombrero. Kung madulas ang lakaran matapos umulan, magdahan-dahan sa mga liko at tingnan kung may bahaging sarado."
+      ]
+    ],
+    "source": "https://www.visitdelcarmen.com/del-carmen-siargao-boardwalk-a-scenic-gateway-to-island-life/",
+    "photoSource": "https://www.visitdelcarmen.com/del-carmen-siargao-boardwalk-a-scenic-gateway-to-island-life/",
+    "photoCredit": "Municipality of Del Carmen (photo credit as published)",
+    "photoUrl": "https://www.visitdelcarmen.com/del-carmen-siargao-boardwalk-a-scenic-gateway-to-island-life/",
+    "width": 1440,
+    "height": 720,
+    "map": ""
+  },
+  {
+    "slug": "pacifico-beach",
+    "name": "Pacifico Beach",
+    "town": "San Isidro",
+    "mode": "road",
+    "enIntro": "A long sandy shore on the northeast coast, with a reef break offshore.",
+    "filIntro": "Mahabang mabuhanging baybayin sa hilagang-silangan na may bahurang binabasagan ng alon sa laot.",
+    "enTravel": "Follow the Circumferential Road north toward Barangay Pacifico and use the Pacifico Beach map card. Arrange your return before heading down to the shore.",
+    "filTravel": "Sundan ang Circumferential Road pahilaga patungong Barangay Pacifico at gamitin ang mapa ng Pacifico Beach. Pagkasunduan ang sunduan bago bumaba sa baybayin.",
+    "faq": [
+      [
+        "Can I learn to surf at Pacifico?",
+        "Tell a local instructor your experience level and ask which part of the beach they are using that day. Watch from shore if the instructor calls off a lesson.",
+        "Puwede bang matutong mag-surf sa Pacifico?",
+        "Sabihin sa lokal na guro ang antas ng iyong karanasan at itanong kung aling bahagi ang ginagamit sa araw na iyon. Manood mula sa pampang kung kanselado ang aralin."
+      ],
+      [
+        "What is Big Wish?",
+        "It is the offshore reef break at Pacifico. Ask a local guide about conditions if you are considering it, and watch from dry sand if you are visiting for the view.",
+        "Ano ang Big Wish?",
+        "Bahura itong binabasagan ng alon sa laot ng Pacifico. Magtanong sa lokal na gabay tungkol sa kondisyon kung balak mong pumunta roon. Sa tuyong buhangin manood kung tanawin ang sadya."
+      ],
+      [
+        "What should I bring from town?",
+        "Bring water, sun protection and cash for local charges. Ask your driver for a pickup point before they leave.",
+        "Ano ang dapat dalhin mula sa bayan?",
+        "Magdala ng tubig, panangga sa araw at perang pambayad sa lugar. Itanong sa drayber ang sunduan bago siya umalis."
+      ]
+    ],
+    "source": "https://wavecatchersiargao.com/pacifico-beach-siargao",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoCredit": "Siargao Island Tour",
+    "photoUrl": "https://www.siargaoislandtour.com/tourist-spots/",
+    "width": 400,
+    "height": 225,
+    "map": ""
+  },
+  {
+    "slug": "doot-beach",
+    "name": "Doot Beach",
+    "town": "Malinao, General Luna",
+    "mode": "road",
+    "enIntro": "A sandy shore by a sheltered inlet just beyond Malinao, near the Dapa–General Luna boundary.",
+    "filIntro": "Mabuhanging baybayin sa may look lampas ng Malinao, malapit sa hangganan ng Dapa at General Luna.",
+    "enTravel": "Follow Malinao Road from the Dapa road junction to the end, then take the rocky walk to the beach. Use marked access and keep the route clear for local boats.",
+    "filTravel": "Mula sa sangandaan ng kalsadang patungong Dapa, sundan ang Malinao Road hanggang dulo at lakarin ang mabatong daan papunta sa dalampasigan. Gamitin ang minarkahang pasukan at huwag harangan ang daanan ng mga bangka.",
+    "faq": [
+      [
+        "What can I see from shore?",
+        "Look toward the curve of the sand and the mangrove edge across the inlet.",
+        "Ano ang makikita mula sa pampang?",
+        "Tanawin ang kurba ng buhangin at mga bakawan sa kabilang panig ng look."
+      ],
+      [
+        "Can I wade across the inlet?",
+        "Stay on the beach unless a local guide identifies a permitted route and suitable water conditions.",
+        "Puwede bang tumawid sa look nang naglalakad sa tubig?",
+        "Manatili sa dalampasigan maliban kung may gabay na nagturo ng pinapayagang daan at angkop na kondisyon."
+      ],
+      [
+        "When should I arrange a ride back?",
+        "Ask for a pickup before you leave the road. The driver can meet you at the road end when you return from the rocky footpath.",
+        "Kailan dapat mag-ayos ng sasakyan pabalik?",
+        "Magkasunduan sa sundo bago umalis sa kalsada. Maaaring maghintay ang drayber sa dulo ng kalsada pagbalik mo mula sa mabatong lakaran."
+      ]
+    ],
+    "source": "https://siargao-chabad.ph/en/things-to-do/doot-secret-beach/",
+    "photoSource": "https://siargao-chabad.ph/en/things-to-do/doot-secret-beach/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2026/04/Secret-Beach-Final-400x225_c.jpg",
+    "width": 1440,
+    "height": 811,
+    "map": "https://www.openstreetmap.org/node/7111593085",
+    "photoCredit": "Chabad Siargao"
   }
 ]

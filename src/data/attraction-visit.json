@@ -568,5 +568,176 @@
         "Pag-usapan ang mga alternatibong hinto bago umalis at sundin ang pasya ng tripulante sa tubig."
       ]
     ]
+  },
+  "kangkangon-white-beach": {
+    "kind": "islet",
+    "town": "San Benito",
+    "stay": {
+      "en": "San Benito town proper",
+      "fil": "sentro ng San Benito"
+    },
+    "plan": {
+      "en": "Ask the boat crew to name the stop on approach. Keep some shore time for the return to the landing.",
+      "fil": "Ipatukoy sa tripulante ang hinto habang papalapit. Maglaan ng oras sa pampang para makabalik sa babaan."
+    },
+    "fees": {
+      "en": "Ask which Kangkangon beach and landing charges are covered by the booked route.",
+      "fil": "Itanong kung aling singil sa pampang at pagdaong sa Kangkangon ang kasama sa ruta."
+    },
+    "faq": [
+      [
+        "Should I bring a large bag for the stop?",
+        "Use a small dry bag so your hands are free when stepping ashore.",
+        "Dapat bang magdala ng malaking bag?",
+        "Gumamit ng maliit na tuyong lagayan para malaya ang mga kamay sa pagbaba."
+      ],
+      [
+        "What can I do while waiting to reboard?",
+        "Pick a dry waiting point visible to the crew and stay clear of the loading area.",
+        "Ano ang gagawin habang naghihintay sumakay muli?",
+        "Pumili ng tuyong hintayang nakikita ng tripulante at lumayo sa sakayan."
+      ]
+    ]
+  },
+  "pagbasayan-beach": {
+    "kind": "islet",
+    "town": "San Benito",
+    "stay": {
+      "en": "San Benito town proper",
+      "fil": "sentro ng San Benito"
+    },
+    "plan": {
+      "en": "Keep the walk on the visitor side of the beach and give the seaweed cultivation a wide berth.",
+      "fil": "Manatili sa bahagi ng bisita sa pampang at lumayo sa taniman ng halamang-dagat."
+    },
+    "fees": {
+      "en": "Ask whether the tour covers the Pagbasayan landing separately from the boat fare.",
+      "fil": "Itanong kung hiwalay ang singil sa pagbaba sa Pagbasayan at ang pamasahe sa bangka."
+    },
+    "faq": [
+      [
+        "What do I do if I see rows of ropes near shore?",
+        "Treat them as working lines and stay on dry sand until the crew points out a public access route.",
+        "Ano ang gagawin kapag may hanay ng tali malapit sa pampang?",
+        "Ituring itong bahagi ng taniman at manatili sa buhangin hanggang ituro ang daanan ng bisita."
+      ],
+      [
+        "Can I take a quick dip near the landing?",
+        "Use a place selected by the crew away from boats and cultivation lines.",
+        "Puwede bang lumusong saglit malapit sa babaan?",
+        "Gamitin ang lugar na itinuro ng tripulante na malayo sa bangka at mga tali."
+      ]
+    ]
+  },
+  "pasikon-beach": {
+    "kind": "beach",
+    "town": "Burgos",
+    "stay": {
+      "en": "Burgos",
+      "fil": "Burgos"
+    },
+    "plan": {
+      "en": "Arrange the last stretch with a local driver and plan a short beach walk during daylight.",
+      "fil": "Ayusin ang huling bahagi ng daan sa lokal na drayber at magplano ng maikling lakad habang maliwanag."
+    },
+    "fees": {
+      "en": "Ask about the permitted drop-off, parking and any beach access charge.",
+      "fil": "Itanong ang pinapayagang babaan, paradahan at singil sa pasukan."
+    },
+    "faq": [
+      [
+        "Do I need to drive onto the beach?",
+        "Keep vehicles on the permitted approach or parking area and finish on foot.",
+        "Kailangan bang magmaneho sa buhangin?",
+        "Iwan ang sasakyan sa pinapayagang daan o paradahan at lakarin ang natitira."
+      ],
+      [
+        "What counts as a clear turnaround point?",
+        "Use a landmark on dry sand before the beach narrows or gives way to rock.",
+        "Ano ang magandang palatandaan ng pagbalik?",
+        "Pumili ng palatandaan sa tuyong buhangin bago kumipot ang pampang o maging batuhan."
+      ]
+    ]
+  },
+  "dapa-parish-church": {
+    "kind": "parish",
+    "town": "Dapa",
+    "stay": {
+      "en": "Dapa",
+      "fil": "Dapa"
+    },
+    "plan": {
+      "en": "Start from Santo Niño Street and look for the façade with a circular window.",
+      "fil": "Magsimula sa Kalye Santo Niño at hanapin ang harapang may bilog na bintana."
+    },
+    "fees": {
+      "en": "Check the notice at the entrance for any local charges or visitor arrangements.",
+      "fil": "Basahin ang abiso sa pasukan para sa bayarin o patakaran sa pagbisita."
+    },
+    "faq": []
+  },
+  "del-carmen-boardwalk": {
+    "kind": "promenade",
+    "town": "Del Carmen",
+    "stay": {
+      "en": "Del Carmen",
+      "fil": "Del Carmen"
+    },
+    "plan": {
+      "en": "Start on the town side at the entrance shown on the map.",
+      "fil": "Magsimula sa pasukan sa panig ng bayan na nasa mapa."
+    },
+    "fees": {
+      "en": "Check the notice at the entrance for any local charges or visitor arrangements.",
+      "fil": "Basahin ang abiso sa pasukan para sa bayarin o patakaran sa pagbisita."
+    },
+    "faq": []
+  },
+  "pacifico-beach": {
+    "kind": "beach",
+    "town": "San Isidro",
+    "stay": {
+      "en": "San Isidro",
+      "fil": "San Isidro"
+    },
+    "plan": {
+      "en": "Leave the road at the beach access and look for a dry stretch above the wash.",
+      "fil": "Mula sa kalsada, gamitin ang pasukan at humanap ng tuyong bahaging hindi naaabot ng alon."
+    },
+    "fees": {
+      "en": "Check the notice at the entrance for any local charges or visitor arrangements.",
+      "fil": "Basahin ang abiso sa pasukan para sa bayarin o patakaran sa pagbisita."
+    },
+    "faq": []
+  },
+  "doot-beach": {
+    "kind": "beach",
+    "town": "Malinao, General Luna",
+    "stay": {
+      "en": "General Luna or the Malinao road area",
+      "fil": "General Luna o sa paligid ng Malinao Road"
+    },
+    "plan": {
+      "en": "Approach past Malinao and plan a short dry-shore walk by the inlet.",
+      "fil": "Dumaan lampas Malinao at maglaan ng maikling lakad sa tuyong pampang ng look."
+    },
+    "fees": {
+      "en": "Ask about parking and any charge for the specific route your driver uses.",
+      "fil": "Itanong ang paradahan at singil sa mismong daang gagamitin ng drayber."
+    },
+    "faq": [
+      [
+        "Can I cross to the mangroves on foot?",
+        "Keep to the shore side of the inlet and use a permitted guide route for any crossing.",
+        "Malalakad ba papunta sa bakawan sa kabila?",
+        "Manatili sa pampang at gumamit lamang ng pinapayagang rutang may gabay para sa pagtawid."
+      ],
+      [
+        "How should I arrange a return ride?",
+        "Agree on the same road access for pickup before you leave your driver.",
+        "Paano mag-aayos ng sakay pabalik?",
+        "Pagkasunduan na sa parehong pasukan susunduin bago umalis ang drayber."
+      ]
+    ]
   }
 }

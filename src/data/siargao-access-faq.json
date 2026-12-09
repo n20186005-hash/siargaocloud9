@@ -58,5 +58,25 @@
       "Ano ang dadalhin sa pagtawid?",
       "Magdala ng tubig at tuyong lalagyan. Humingi sa tripulante ng life jacket na kasya bago umalis."
     ]
+  ],
+  "walk": [
+    [
+      "Can I arrive by motor vehicle?",
+      "Arrange a drop-off nearby. Walk the last part using posted or locally designated access.",
+      "Puwede bang magpahatid sa sasakyan?",
+      "Magpababa sa malapit at lakarin ang huling bahagi gamit ang daang itinakda sa lugar."
+    ],
+    [
+      "Where can I stop for a photo?",
+      "Use an open spot with firm footing. Keep the path clear and stay within public access.",
+      "Saan puwedeng huminto para kumuha ng litrato?",
+      "Pumuwesto sa bukas at matatag na lugar. Huwag harangan ang daan at manatili sa pampublikong bahagi."
+    ],
+    [
+      "What if the public approach is blocked?",
+      "Ask locally whether there is an open visitor route. Leave the stop for another day if none is available.",
+      "Paano kung sarado ang daan para sa bisita?",
+      "Itanong kung may bukas na daan para sa bisita. Ipagpaliban kung walang madaanan."
+    ]
   ]
 }

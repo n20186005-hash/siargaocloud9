@@ -676,5 +676,264 @@
       "fil": "Kinikilala ng lalawigan ang La Januza bilang isang barangay na pulo ng General Luna. Maaaring isama ito ng lokal na operator sa rutang mula General Luna. Itanong sa tripulante kung aling pampang ang maaaring puntahan at gaano sila katagal maghihintay.",
       "url": "https://surigaodelnorte.gov.ph/general-luna/"
     }
+  },
+  "kangkangon-white-beach": {
+    "name": "Kangkangon Island",
+    "locality": "San Benito",
+    "overview": {
+      "en": "The municipality lists Kangkangon as a separate white beach on its island routes. The light sand and thin shoreline are easier to appreciate from the approach than from the water’s edge alone.",
+      "fil": "Inililista ng munisipyo ang Kangkangon bilang hiwalay na puting dalampasigan sa mga ruta nito. Mas kita mula sa paparating na bangka ang manipis na guhit ng mapusyaw na buhangin."
+    },
+    "walk": {
+      "en": [
+        "Confirm your landing",
+        "walk on dry sand toward a clear turning point",
+        "retrace your route to the crew."
+      ],
+      "fil": [
+        "Kumpirmahin ang babaan",
+        "lakarin ang tuyong buhangin patungo sa malinaw na likuan",
+        "bumalik sa dinaanan patungo sa tripulante."
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the outline of the island from your seat before landing. Leave the crew clear space to work.",
+      "fil": "Kunan ang hugis ng pulo mula sa upuan bago dumaong. Mag-iwan ng puwang para sa tripulante."
+    },
+    "question": {
+      "en": "How do I tell this beach apart from the other white sand stops?",
+      "fil": "Paano ko matitiyak na ito ang dalampasigan?"
+    },
+    "answer": {
+      "en": "Ask the crew to name the island before landing and check that your itinerary says Kangkangon.",
+      "fil": "Ipatukoy sa tripulante ang pangalan bago bumaba at tiyaking Kangkangon ang nakasulat sa ruta."
+    },
+    "stewardship": {
+      "en": "Ask the San Benito tourism office about the route to Kangkangon. Check the beach landing with the crew and pack lunch in town.",
+      "fil": "Itanong sa tanggapan ng turismo ng San Benito ang ruta patungong Kangkangon. Alamin sa tripulante ang babaan at magbaon ng tanghalian mula sa bayan.",
+      "url": "https://lgusanbenito.wordpress.com/tourist-spots-destination/"
+    }
+  },
+  "pagbasayan-beach": {
+    "name": "Pagbasayan Islet",
+    "locality": "San Benito",
+    "overview": {
+      "en": "The municipality describes seaweed cultivation in the shallows near Pagbasayan. Look for the contrast between the island’s sandy edge and the working water around it.",
+      "fil": "Inilalarawan ng munisipyo ang pagtatanim ng halamang-dagat sa mababaw na bahagi ng Pagbasayan. Mapapansin ang kaibhan ng buhangin at ng tubig na ginagamit sa kabuhayan."
+    },
+    "walk": {
+      "en": [
+        "Ask the crew to identify the landing",
+        "walk the open sandy stretch",
+        "turn back before shore gives way to cultivation lines."
+      ],
+      "fil": [
+        "Ipatukoy ang babaan",
+        "lakarin ang bukas na buhangin",
+        "bumalik bago marating ang mga tali ng taniman."
+      ]
+    },
+    "photoTip": {
+      "en": "Use the dry beach for a view along the shore. Photograph cultivation from a distance without crossing its boundaries.",
+      "fil": "Kunan ang kahabaan ng baybayin mula sa tuyong buhangin. Kunan ang taniman mula sa malayo at huwag tumawid sa hangganan."
+    },
+    "question": {
+      "en": "Can I wade past the seaweed lines for a photo?",
+      "fil": "Puwede bang lumusong lampas sa mga tali para kumuha ng litrato?"
+    },
+    "answer": {
+      "en": "Stay outside the cultivation area. Ask the crew for a view you can reach while staying on shore.",
+      "fil": "Manatili sa labas ng taniman. Itanong sa tripulante kung saan puwedeng kumuha mula sa pampang."
+    },
+    "stewardship": {
+      "en": "Arrange a boat in San Benito and ask for the Pagbasayan Islet landing. Keep the route clear of seaweed lines in the shallows.",
+      "fil": "Mag-ayos ng bangka sa San Benito at itanong ang babaan sa Pagbasayan Islet. Iwasan ang mga tali ng taniman ng halamang-dagat sa mababaw na tubig.",
+      "url": "https://lgusanbenito.wordpress.com/tourist-spots-destination/"
+    }
+  },
+  "pasikon-beach": {
+    "name": "Pasikon Beach",
+    "locality": "Burgos",
+    "overview": {
+      "en": "Pasikon’s open northern coast contrasts with calmer Siargao inlets. The final approach is as useful to plan as the time you spend on the beach.",
+      "fil": "Kaiba ang bukas na hilagang baybayin ng Pasikon sa mas kanlungang look ng Siargao. Mahalagang planuhin ang huling daan gaya ng oras sa pampang."
+    },
+    "walk": {
+      "en": [
+        "Confirm a permitted drop-off",
+        "walk the final approach if advised",
+        "choose a dry spot to turn back before reaching wet rock."
+      ],
+      "fil": [
+        "Kumpirmahin ang pinapayagang babaan",
+        "lakarin ang huling bahagi kung ipinayo",
+        "pumili ng tuyong likuan bago marating ang basang bato."
+      ]
+    },
+    "photoTip": {
+      "en": "Take a wide frame toward open water from upper sand. Leave enough space in the foreground to show the reach of the surf.",
+      "fil": "Kumuha ng malawak na tanawin ng dagat mula sa mataas na buhangin. Isama ang abot ng alon sa harapan."
+    },
+    "question": {
+      "en": "What if a driver says the road is unsuitable that day?",
+      "fil": "Paano kung hindi madaanan ang huling kalsada sa araw na iyon?"
+    },
+    "answer": {
+      "en": "Ask about a legal drop-off for a short walk. Skip the stop if the remaining approach is not safe or open.",
+      "fil": "Magtanong ng pinapayagang babaan para maglakad. Laktawan ang hinto kung sarado o hindi ligtas ang natitirang daan."
+    },
+    "stewardship": {
+      "en": "Take the road toward Burgos and look for the signed beach turn-off. Use the entrance track and ask about the shore access before leaving the gate.",
+      "fil": "Dumaan sa kalsada patungong Burgos at hanapin ang karatula sa likuan papuntang dalampasigan. Gamitin ang pasukang daan at itanong sa tarangkahan kung saang bahagi puwedeng bumaba.",
+      "url": "https://siargaowonder.com/tours/"
+    }
+  },
+  "dapa-parish-church": {
+    "name": "Santo Niño Parish Church",
+    "locality": "Dapa",
+    "overview": {
+      "en": "A town church with a circular window and a square bell tower in central Dapa.",
+      "fil": "Simbahan sa sentro ng Dapa na may bilog na bintana at parisukat na kampanaryo."
+    },
+    "walk": {
+      "en": [
+        "Start from Santo Niño Street and look for the façade with a circular window.",
+        "From the forecourt, compare the central façade with the taller bell tower on its right.",
+        "If the parish welcomes visitors inside, step in quietly and leave the aisle open."
+      ],
+      "fil": [
+        "Magsimula sa Kalye Santo Niño at hanapin ang harapang may bilog na bintana.",
+        "Mula sa bakuran, ihambing ang gitnang harapan sa mas mataas na kampanaryo sa kanan.",
+        "Kung tumatanggap ng bisita ang parokya, pumasok nang tahimik at huwag humarang sa pasilyo."
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the round window and tower together from the forecourt. Stand clear of the main doors and ask the parish before photographing indoors.",
+      "fil": "Isama sa isang larawan ang bilog na bintana at kampanaryo mula sa bakuran. Huwag humarang sa pangunahing pinto at magpaalam muna bago kumuha sa loob."
+    },
+    "question": {
+      "en": "What name should I tell my driver?",
+      "fil": "Anong pangalan ang sasabihin sa drayber?"
+    },
+    "answer": {
+      "en": "Say Santo Niño Church in Dapa town, on Santo Niño Street. Use the map card for the central Dapa church.",
+      "fil": "Sabihing Simbahan ng Santo Niño sa bayan ng Dapa, sa Kalye Santo Niño. Gamitin ang mapa ng simbahan sa sentro ng Dapa."
+    },
+    "stewardship": {
+      "en": "Dapa’s Santo Niño parish is under the Diocese of Surigao. The Catholic directory dates the parish to 1914. Ask the parish office about visiting around services.",
+      "fil": "Sakop ng Diyosesis ng Surigao ang Parokya ng Santo Niño sa Dapa. Ayon sa talaan ng Simbahang Katolika, itinatag ang parokya noong 1914. Magtanong sa tanggapan ng parokya tungkol sa pagbisita kapag may misa.",
+      "url": "https://claretianpublications.com/directory/diocese-of-surigao/"
+    }
+  },
+  "del-carmen-boardwalk": {
+    "name": "Numancia Mangrove Boardwalk",
+    "locality": "Del Carmen",
+    "overview": {
+      "en": "Follow the walkway from town to see how the mangroves meet the channel.",
+      "fil": "Sundan ang lakaran mula sa bayan para makita kung paano nagtatagpo ang bakawan at daluyan ng tubig."
+    },
+    "walk": {
+      "en": [
+        "Start on the town side at the entrance shown on the map.",
+        "At the first bend, pause to look down at the channel and the edge of the mangrove roots.",
+        "Turn around at the last open section or earlier if your group wants a shorter walk."
+      ],
+      "fil": [
+        "Magsimula sa pasukan sa panig ng bayan na nasa mapa.",
+        "Sa unang liko, huminto para silipin ang daluyan ng tubig at gilid ng mga ugat ng bakawan.",
+        "Bumalik sa huling bukas na bahagi o mas maaga kung nais ng grupo ng mas maikling lakad."
+      ]
+    },
+    "photoTip": {
+      "en": "Use a bend in the walkway to frame the rail and the mangrove canopy. In the late afternoon, look for reflections on the channel from an open section.",
+      "fil": "Gamitin ang liko para magkasama sa larawan ang rehas at mga dahon ng bakawan. Sa bandang hapon, pagmasdan ang repleksiyon sa tubig mula sa bukas na bahagi."
+    },
+    "question": {
+      "en": "Which map point is the entrance?",
+      "fil": "Alin sa mapa ang pasukan?"
+    },
+    "answer": {
+      "en": "Use Numancia Mangrove Boardwalk on the town side. The result labelled Del Carmen Boardwalk – End is farther along the walkway.",
+      "fil": "Gamitin ang Numancia Mangrove Boardwalk sa panig ng bayan. Mas malayo sa lakaran ang markang Del Carmen Boardwalk – End."
+    },
+    "stewardship": {
+      "en": "The Municipality of Del Carmen lists the boardwalk as a public-facing place to experience the mangroves. Start at the Numancia side and use posted information to check which sections are open.",
+      "fil": "Itinatampok ng munisipalidad ng Del Carmen ang pasyalang ito para makita ng mga bisita ang bakawan. Magsimula sa panig ng Numancia at basahin ang mga karatula kung aling bahagi ang bukas.",
+      "url": "https://www.visitdelcarmen.com/del-carmen-siargao-boardwalk-a-scenic-gateway-to-island-life/"
+    }
+  },
+  "pacifico-beach": {
+    "name": "Pacifico Beach",
+    "locality": "San Isidro",
+    "overview": {
+      "en": "A long sandy shore on the northeast coast, with a reef break offshore.",
+      "fil": "Mahabang mabuhanging baybayin sa hilagang-silangan na may bahurang binabasagan ng alon sa laot."
+    },
+    "walk": {
+      "en": [
+        "Leave the road at the beach access and look for a dry stretch above the wash.",
+        "Walk along the sand while watching where the beach narrows near rock and reef.",
+        "Stop before the shoreline forces you into the water and return to your point of entry."
+      ],
+      "fil": [
+        "Mula sa kalsada, gamitin ang pasukan at humanap ng tuyong bahaging hindi naaabot ng alon.",
+        "Lakarin ang buhangin at pagmasdan kung saan kumikipot ang baybayin malapit sa bato at bahura.",
+        "Bumalik bago ka mapilitang lumusong at sundan ang dinaanan pabalik sa pasukan."
+      ]
+    },
+    "photoTip": {
+      "en": "Stand on dry sand and frame the curve of the beach with the palms behind it. Watch the reef break from shore if swells are running.",
+      "fil": "Pumuwesto sa tuyong buhangin at isama sa larawan ang kurba ng baybayin at mga niyog. Pagmasdan mula sa pampang ang basag ng alon sa bahura kung malaki ang alon."
+    },
+    "question": {
+      "en": "Which map result takes me to the beach?",
+      "fil": "Aling resulta sa mapa ang papunta sa dalampasigan?"
+    },
+    "answer": {
+      "en": "Choose Pacifico Beach in Barangay Pacifico, San Isidro. The resort has its own separate listing.",
+      "fil": "Piliin ang Pacifico Beach sa Barangay Pacifico, San Isidro. May sariling tala sa mapa ang resort."
+    },
+    "stewardship": {
+      "en": "Pacifico sits on the coast of Barangay Pacifico in San Isidro. The beach is reached from the Circumferential Road. Ask at the beach about access, and speak with a local instructor before deciding where to enter the surf.",
+      "fil": "Nasa baybayin ng Barangay Pacifico sa San Isidro ang dalampasigan. Mararating ito mula sa Circumferential Road. Itanong sa lugar ang pagpasok at magtanong sa lokal na guro ng surfing bago pumili kung saan lulusong.",
+      "url": "https://wavecatchersiargao.com/pacifico-beach-siargao"
+    }
+  },
+  "doot-beach": {
+    "name": "Doot Beach",
+    "locality": "Malinao, General Luna",
+    "overview": {
+      "en": "You reach Doot on foot from the end of Malinao Road. At the sheltered shore, look toward the mangrove bank and keep clear of the fishing boats and their landing space.",
+      "fil": "Mararating ang Doot sa paglalakad mula sa dulo ng Malinao Road. Sa silong na baybayin, pagmasdan ang bakawan sa kabilang pampang at umiwas sa mga bangkang pangisda at kanilang babaan."
+    },
+    "walk": {
+      "en": [
+        "Approach via the designated access past Malinao",
+        "follow the dry sand toward the inlet view",
+        "turn back where the shore narrows into the channel."
+      ],
+      "fil": [
+        "Dumaan sa itinakdang pasukan lampas Malinao",
+        "sundan ang tuyong buhangin patungo sa tanaw sa look",
+        "bumalik kung sumikip ang pampang sa daluyan."
+      ]
+    },
+    "photoTip": {
+      "en": "Shoot across the inlet from shore to show the sand curve and mangroves in the same frame.",
+      "fil": "Kunan mula sa pampang ang kurba ng buhangin at mga bakawan sa kabila sa iisang larawan."
+    },
+    "question": {
+      "en": "Will the approach from General Luna put me at Cloud 9?",
+      "fil": "Dadaan ba ako sa Cloud 9 kung mula General Luna?"
+    },
+    "answer": {
+      "en": "Tell your driver you want the Doot approach beyond Malinao. Save the beach name before setting out.",
+      "fil": "Sabihin sa drayber na pasukan ng Doot lampas Malinao ang sadya. Itabi ang pangalan bago umalis."
+    },
+    "stewardship": {
+      "en": "Doot is reached from Malinao Road near General Luna. Use the local beach access and follow the instructions of the people overseeing the entrance or the boat landing.",
+      "fil": "Mula sa Malinao Road malapit sa General Luna mararating ang Doot. Gamitin ang lokal na pasukan at sundin ang tagubilin ng mga namamahala sa pasukan o sa babaan ng bangka.",
+      "url": "https://siargao-chabad.ph/en/things-to-do/doot-secret-beach/"
+    }
   }
 }

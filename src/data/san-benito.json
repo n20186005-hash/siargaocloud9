@@ -47,5 +47,103 @@
         "Pagkasunduan ang lugar at oras ng sundo bago maglakad. Maglaan ng oras para sa pagbaba."
       ]
     ]
+  },
+  {
+    "slug": "pagbasayan-beach",
+    "name": "Pagbasayan Beach",
+    "photo": "puyo",
+    "filName": "Dalampasigan ng Pagbasayan",
+    "enIntro": "A sandy islet off San Benito with seaweed growing in nearby shallows.",
+    "filIntro": "Mabuhanging pulo sa tapat ng San Benito na may taniman ng halamang-dagat sa mababaw na tubig.",
+    "enTravel": "Ask in San Benito town about a boat landing on Pagbasayan and where visitors can stay clear of seaweed plots.",
+    "filTravel": "Magtanong sa bayan ng San Benito tungkol sa babaan sa Pagbasayan at kung saan makakaiwas ang bisita sa taniman ng halamang-dagat.",
+    "map": "https://www.openstreetmap.org/node/302033803",
+    "faq": [
+      [
+        "Is Pagbasayan on the mainland road?",
+        "No. Use San Benito town to arrange a boat to the islet.",
+        "Nasa pangunahing kalsada ba ang Pagbasayan?",
+        "Hindi. Mag-ayos ng bangka sa bayan ng San Benito para makarating sa pulo."
+      ],
+      [
+        "Can I walk through seaweed plots?",
+        "Keep clear of cultivation lines and ask the crew which parts of the shore visitors can use.",
+        "Puwede bang dumaan sa taniman ng halamang-dagat?",
+        "Umiwas sa mga tali ng taniman at itanong sa tripulante kung saang bahagi maaaring pumunta."
+      ],
+      [
+        "Where should children enter the water?",
+        "Ask about the current and boat traffic at the landing before letting children enter.",
+        "Saan dapat pumasok sa tubig ang mga bata?",
+        "Itanong muna ang agos at galaw ng mga bangka sa babaan bago sila palusungin."
+      ],
+      [
+        "What should I pack for a shore stop?",
+        "Bring water and sun protection from town, and carry your rubbish back on the boat.",
+        "Ano ang dadalhin sa hintong tabing-dagat?",
+        "Magdala ng tubig at panangga sa araw mula sa bayan. Isakay pabalik ang basura."
+      ],
+      [
+        "What name should I give the boat operator?",
+        "Say Pagbasayan Islet in San Benito and repeat it when confirming your itinerary.",
+        "Anong pangalan ang sasabihin sa bangkero?",
+        "Sabihing Pagbasayan Islet sa San Benito at ulitin ito kapag kinukumpirma ang ruta."
+      ],
+      [
+        "Can I combine it with a lake visit?",
+        "Ask the operator if there is time for Poneas Lake, including its walk and separate landing.",
+        "Puwede bang isabay ang pagpunta sa lawa?",
+        "Itanong kung may oras para sa Poneas Lake, kasama ang paglalakad at hiwalay na babaan."
+      ]
+    ]
+  },
+  {
+    "slug": "kangkangon-white-beach",
+    "name": "Kangkangon White Beach",
+    "photo": "kangkangon",
+    "filName": "Puting Dalampasigan ng Kangkangon",
+    "enIntro": "A white sand beach reached by boat from San Benito.",
+    "filIntro": "Dalampasigang may puting buhangin na mararating sa bangka mula San Benito.",
+    "enTravel": "Ask for Kangkangon White Beach when arranging a boat in San Benito. Confirm where the boat can land for your visit.",
+    "filTravel": "Banggitin ang Kangkangon White Beach kapag nag-aayos ng bangka sa San Benito. Kumpirmahin kung saan maaaring dumaong sa araw ng pagbisita.",
+    "map": "",
+    "faq": [
+      [
+        "Is this a stop on the usual tour from General Luna?",
+        "Arrange the stop through San Benito and name Kangkangon when confirming the boat route.",
+        "Kasama ba ito sa karaniwang ikot mula General Luna?",
+        "Mag-ayos sa San Benito at banggitin ang Kangkangon sa pagkumpirma ng ruta."
+      ],
+      [
+        "Can I bring lunch for the beach?",
+        "Bring food and drinking water from town if you plan to eat there. Pack out leftovers and packaging.",
+        "Puwede bang magdala ng tanghalian?",
+        "Magdala ng pagkain at tubig mula sa bayan kung doon kakain. Iuwi ang tira at balot."
+      ],
+      [
+        "Can the boat wait while I walk?",
+        "Agree on how long it will wait and choose a meeting point you can identify from shore.",
+        "Puwede bang maghintay ang bangka habang naglalakad ako?",
+        "Pagkasunduan ang tagal ng paghihintay at pumili ng tagpuang madaling makita mula sa dalampasigan."
+      ],
+      [
+        "Should I swim right after landing?",
+        "Ask the crew to point out an area clear of moving boats and check the water conditions first.",
+        "Dapat ba agad lumangoy pagkababa?",
+        "Ipaturo muna sa tripulante ang bahaging malayo sa gumagalaw na bangka at suriin ang lagay ng tubig."
+      ],
+      [
+        "Can I go late in the day?",
+        "Confirm your return before departing and leave enough daylight to board again.",
+        "Puwede bang pumunta sa bandang hapon?",
+        "Kumpirmahin ang pagbalik bago umalis at maglaan ng liwanag para makasakay muli."
+      ],
+      [
+        "What if waves prevent a landing?",
+        "Ask the crew about another permitted stop or reschedule. Do not count on a landing at every stop.",
+        "Paano kung hindi makadaong dahil sa alon?",
+        "Magtanong sa tripulante tungkol sa ibang pinapayagang hinto o ilipat ang biyahe."
+      ]
+    ]
   }
 ]
