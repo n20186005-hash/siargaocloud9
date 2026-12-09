@@ -4,6 +4,9 @@ import access from './attraction-access.json';
 import { attractionGuide } from './attraction-guide';
 
 const roadNotes: Record<string, [string, string]> = {
+  'mamon-island': ['Ask in General Luna for an outer-island boat that lands on Mam-on. Confirm where the boat waits and whether lunch is on the island or aboard.', 'Sa General Luna, magtanong ng bangkang dumadaong sa Mam-on. Itanong kung saan ito maghihintay at kung sa isla o sa bangka ang tanghalian.'],
+  'suyangan-island': ['Ask your operator to name Suyangan as a separate stop. Have them point out the arrival and pickup spots before you board in General Luna.', 'Banggitin sa operator na hiwalay na hinto ang Suyangan. Ipaturo ang babaan at sunduan bago sumakay sa General Luna.'],
+  'la-januza-island': ['Book the La Januza stop with an outer-island operator in General Luna and ask which beach they use for the landing. Confirm the return time before leaving.', 'Ipareserba ang hinto sa La Januza sa operator sa General Luna. Itanong kung aling dalampasigan ang babaan at kumpirmahin ang oras ng pagbalik bago umalis.'],
   'kawhagan-island': ['Drive to Del Carmen, then take the boat arranged for Kawhagan. Ask the crew where they will land and how long the sandbar will stay exposed.', 'Bumiyahe sa kalsada patungong Del Carmen, saka sumakay sa napagkasunduang bangka para sa Kawhagan. Itanong kung saan bababa at hanggang kailan litaw ang buhanginan.'],
   'pamomoan-beach': ['Meet your boat in Del Carmen. Ask for Pamomoan Beach as a named landing on Caub and agree where the crew will pick you up after your stop.', 'Makipagkita sa bangka sa Del Carmen. Banggitin ang Pamomoan Beach sa Caub at pagkasunduan kung saan kayo susunduin pagkatapos ng paghinto.'],
   "alegria-beach": ["Ask your driver for Alegria in Santa Monica. Ask locally which access leads to the beach.", "Sabihin sa drayber na Alegria sa Santa Monica ang pupuntahan. Itanong sa lugar kung aling daan ang patungo sa dalampasigan."],

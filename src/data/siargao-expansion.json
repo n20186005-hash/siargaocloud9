@@ -226,5 +226,131 @@
     "width": 400,
     "height": 225,
     "map": "https://siargaospots.com/map/?spot=pamomoan-beach"
+  },
+  {
+    "slug": "mamon-island",
+    "name": "Mam-on Island",
+    "town": "General Luna",
+    "mode": "boat",
+    "enIntro": "An offshore island with a broad sandy shore, listed separately from the familiar three-island route.",
+    "filIntro": "Pulo na may malapad na mabuhanging baybayin at hiwalay na hinto sa karaniwang ikot sa tatlong isla.",
+    "enTravel": "Ask a General Luna boat operator for Mam-on and confirm whether there is a shore landing that day.",
+    "filTravel": "Maghanap ng bangkero sa General Luna na may biyahe sa Mam-on at kumpirmahin kung makadaong sa araw na iyon.",
+    "faq": [
+      [
+        "Is Mam-on another name for Daku?",
+        "No. Confirm Mam-on on the itinerary before paying for a trip.",
+        "Ibang pangalan ba ng Daku ang Mam-on?",
+        "Hindi. Tiyaking nakalista ang Mam-on sa ruta bago magbayad."
+      ],
+      [
+        "Can I see Suyangan on the same trip?",
+        "Some operators pair them. Ask how much shore time each stop allows before booking.",
+        "Puwede bang isabay ang Suyangan?",
+        "Pinagsasama sila ng ilang operator. Itanong bago mag-book kung gaano katagal ang bawat hinto."
+      ],
+      [
+        "How do I plan lunch without losing beach time?",
+        "Ask whether your boat stops for lunch on Mam-on and whether you need to bring it. Set a return time before walking away from the landing.",
+        "Paano ko maisasabay ang tanghalian nang may oras pa sa dalampasigan?",
+        "Itanong kung sa Mam-on magtatanghalian at kung kailangan mong magbaon. Magtakda ng oras ng pagbabalik bago lumayo sa babaan."
+      ],
+      [
+        "Where can I start a shore walk?",
+        "Start at the landing and follow the open sand where your crew can see you. Ask where moored boats and homes begin before continuing.",
+        "Saan maaaring magsimulang maglakad sa pampang?",
+        "Magsimula sa babaan at sundan ang bukas na buhangin kung saan nakikita ka ng tripulante. Itanong kung saan nagsisimula ang daungan ng mga bangka at mga tahanan bago magpatuloy."
+      ]
+    ],
+    "source": "https://www.siargaoislandtour.com/tour-packages/ultimate-5-island-hopping/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2020/02/mam-on-island-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": "https://mapcarta.com/15750166"
+  },
+  {
+    "slug": "suyangan-island",
+    "name": "Suyangan Island",
+    "town": "General Luna",
+    "mode": "boat",
+    "enIntro": "A separate island stop off the General Luna coast, sometimes paired with Mam-on.",
+    "filIntro": "Hiwalay na hintong pulo sa tapat ng General Luna na minsang isinasabay sa Mam-on.",
+    "enTravel": "Ask a General Luna operator for Suyangan by name and confirm the landing and time on shore.",
+    "filTravel": "Banggitin mismo ang Suyangan sa operator sa General Luna at kumpirmahin ang babaan at oras sa pampang.",
+    "faq": [
+      [
+        "Do I land at the same place as Mam-on?",
+        "No. Ask the crew to identify each island stop and the plan to get back aboard.",
+        "Sa babaan din ba ng Mam-on ako bababa?",
+        "Hindi. Ipatukoy sa tripulante ang bawat pulo at ang paraan ng muling pagsakay."
+      ],
+      [
+        "Can I walk through the settlement?",
+        "Ask which paths are public. Stay on the route the crew or residents identify and respect private property.",
+        "Puwede bang maglakad sa pamayanan?",
+        "Itanong kung aling daan ang pampubliko. Sundin ang rutang itinuturo ng tripulante o residente at igalang ang pribadong lugar."
+      ],
+      [
+        "How should I approach the rocky coast?",
+        "Ask your guide which part of the coast is visible from the boat. For a shore stop, use the designated landing and stay clear of wet rock.",
+        "Paano lalapitan ang mabatong baybayin?",
+        "Itanong sa gabay kung aling bahagi ang matatanaw mula sa bangka. Kung bababa, gamitin ang itinakdang babaan at umiwas sa basang bato."
+      ],
+      [
+        "Can I walk through the settlement?",
+        "Ask at the landing which paths visitors use. Keep gates and boat access clear and ask permission before photographing a home.",
+        "Puwede bang maglakad sa pamayanan?",
+        "Itanong sa babaan kung aling daan ang para sa mga bisita. Huwag harangan ang mga tarangkahan o daanan ng bangka, at magpaalam bago kumuha ng larawan ng bahay."
+      ]
+    ],
+    "source": "https://www.siargaoislandtour.com/tour-packages/ultimate-5-island-hopping/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2026/04/Suyangan-Island-1-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": "https://www.openstreetmap.org/node/3393709682"
+  },
+  {
+    "slug": "la-januza-island",
+    "name": "La Januza Island",
+    "town": "General Luna",
+    "mode": "boat",
+    "enIntro": "An outer island in the municipality of General Luna with a sandy coast.",
+    "filIntro": "Pulo sa panlabas na bahagi ng General Luna na may mabuhanging baybayin.",
+    "enTravel": "Ask a General Luna operator specifically about La Januza and whether your trip includes a shore stop.",
+    "filTravel": "Itanong mismo ang La Januza sa operator sa General Luna at kung may pagbaba sa pampang.",
+    "faq": [
+      [
+        "Do all island-hopping routes include La Januza?",
+        "Confirm it by name before booking. The operator may offer a separate route for the outer islands.",
+        "Kasama ba ang La Januza sa lahat ng island hopping?",
+        "Kumpirmahin ang pangalan bago mag-book. Maaaring hiwalay ang ruta ng operator para sa malalayong isla."
+      ],
+      [
+        "What if the crew cancels the crossing?",
+        "Keep the day flexible and ask about a closer stop only if the crew says conditions allow it.",
+        "Paano kung kanselahin ng tripulante ang pagtawid?",
+        "Maglaan ng kaluwagan sa plano at magtanong lang tungkol sa mas malapit na hinto kung pinapayagan ng kondisyon."
+      ],
+      [
+        "What do I ask about the island’s east side?",
+        "Tell the crew if your goal is to see the exposed shore. Ask which coast they can approach that day and where you can step ashore.",
+        "Ano ang itatanong ko tungkol sa silangang bahagi ng isla?",
+        "Sabihin sa tripulante kung nais mong makita ang pampang na lantad sa alon. Itanong kung aling bahagi ang malalapitan sa araw na iyon at kung saan makabababa."
+      ],
+      [
+        "How do I keep the return plan clear?",
+        "Save your operator’s meeting point separately from the island pin. Ask the crew for the last pickup time before you take a walk.",
+        "Paano ko lilinawin ang plano ng pagbabalik?",
+        "Itabi nang hiwalay sa pin ng isla ang tagpuan ng operator. Itanong sa tripulante ang huling oras ng sundo bago maglakad."
+      ]
+    ],
+    "source": "https://www.siargaoislandtour.com/tour-packages/ultimate-5-island-hopping/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2026/04/La-Januza-1-400x225_c.jpeg",
+    "width": 400,
+    "height": 225,
+    "map": "https://www.openstreetmap.org/node/3393709650"
   }
 ]

@@ -528,5 +528,153 @@
       "fil": "Mga lokal na bangkero ng Socorro ang gumagabay sa mga bisita sa Sohoton Cove sa Bucas Grande. Ang MARINA Caraga ang nangangasiwa sa papeles at lisensiya ng mga bangka. Makipag-ugnayan sa tanggapan ng turismo ng Socorro para sa pagbisita at itanong sa operator ang sakayan.",
       "url": "https://pia.gov.ph/news/marina-caraga-simplifies-compliance-empowers-sohoton-cove-operators/"
     }
+  },
+  "casolian-island": {
+    "name": "Corregidor Island",
+    "locality": "Dapa",
+    "overview": {
+      "en": "The names Casolian and Corregidor identify the same Siargao-area island. Its grassy rise gives a different perspective from the sand and palms of the smaller island stops.",
+      "fil": "Iisang pulo malapit sa Siargao ang Casolian at Corregidor. Naiiba ang tanawin mula sa madamong mataas na bahagi kumpara sa buhangin at niyog ng maliliit na isla."
+    },
+    "walk": {
+      "en": [
+        "Check the landing first",
+        "follow the path your guide approves toward the rise",
+        "return along that path while the boat is still waiting."
+      ],
+      "fil": [
+        "Kumpirmahin muna ang babaan",
+        "sundan ang daang itinuro ng gabay paakyat",
+        "bumalik sa parehong daan habang naghihintay ang bangka."
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the coast from a wide, stable part of the grassy rise. Keep away from steep or unmarked edges.",
+      "fil": "Kunan ang baybayin mula sa malapad at matatag na bahagi ng gulod. Lumayo sa matarik o walang palatandaang gilid."
+    },
+    "question": {
+      "en": "Is this the Corregidor near Manila?",
+      "fil": "Ito ba ang Corregidor malapit sa Maynila?"
+    },
+    "answer": {
+      "en": "No. Use Casolian or Corregidor with Dapa, Surigao del Norte, when asking about transport.",
+      "fil": "Hindi. Banggitin ang Casolian o Corregidor na nasa Dapa, Surigao del Norte, kapag nagtatanong sa masasakyan."
+    },
+    "stewardship": {
+      "en": "Corregidor is the other name for Casolian in Dapa. Arrange the island landing with your operator, and ask your guide where the climb from the beach starts. The Dapa municipal tourism material uses the Corregidor name.",
+      "fil": "Corregidor ang isa pang pangalan ng Casolian sa Dapa. Pag-usapan sa operator ang babaan at itanong sa gabay kung saan nagsisimula ang paakyat mula sa dalampasigan. Corregidor ang pangalang ginagamit sa gabay ng munisipalidad ng Dapa.",
+      "url": "https://dapasdn.wordpress.com/"
+    }
+  },
+  "mamon-island": {
+    "name": "Mam-on Island",
+    "locality": "General Luna",
+    "overview": {
+      "en": "Mam-on is one of General Luna’s outer islands. Its wider sandy shore is a different visit from the small sandbank on the usual three-island circuit.",
+      "fil": "Isa ang Mam-on sa mga panlabas na isla ng General Luna. Naiiba ang malapad na buhangin nito sa maliit na buhanginan sa karaniwang ikot sa tatlong isla."
+    },
+    "walk": {
+      "en": [
+        "Step off at the agreed beach",
+        "follow the open part of the shore",
+        "return before the crew moves the boat or calls the group back."
+      ],
+      "fil": [
+        "Bumaba sa napagkasunduang dalampasigan",
+        "sundan ang bukas na pampang",
+        "bumalik bago ilipat ang bangka o tawagin ang grupo."
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the shoreline at an angle so the sandy foreground leads toward the island’s green interior.",
+      "fil": "Kunan nang pahilis ang baybayin para gabayan ng buhangin ang tingin patungo sa luntiang loob ng isla."
+    },
+    "question": {
+      "en": "Can I plan a pickup at the far end of the beach?",
+      "fil": "Puwede bang sa kabilang dulo ako sunduin?"
+    },
+    "answer": {
+      "en": "Agree on any change of landing with the crew before walking. Otherwise plan to return to the same place.",
+      "fil": "Pag-usapan muna sa tripulante ang anumang pagbabago. Kung wala, bumalik sa parehong babaan."
+    },
+    "stewardship": {
+      "en": "Mam-on is a separate island in Barangay Suyangan, General Luna. GL Island Tours lists it as a regular stop on its outer-island trip. Have the crew confirm the landing, pickup and meal plan before you leave the mainland.",
+      "fil": "Hiwalay na pulo ang Mam-on sa Barangay Suyangan, General Luna. Karaniwang hinto ito sa rutang panlabas na mga isla ng GL Island Tours. Pagkasunduan sa tripulante ang babaan, sunduan at pagkain bago umalis sa pangunahing isla.",
+      "url": "https://www.siargaoislandtour.com/tour-packages/ultimate-5-island-hopping/"
+    }
+  },
+  "suyangan-island": {
+    "name": "Suyangan Island",
+    "locality": "General Luna",
+    "overview": {
+      "en": "Suyangan is a separate outer island sometimes paired with Mam-on. Its settlement and working shore require the same care as any residential waterfront.",
+      "fil": "Hiwalay na panlabas na pulo ang Suyangan na minsang isinasabay sa Mam-on. Igalang ang pamayanan at pampang na ginagamit sa kabuhayan."
+    },
+    "walk": {
+      "en": [
+        "Ask where visitors can step ashore",
+        "take the agreed route clear of homes and moored boats",
+        "return to the planned pickup."
+      ],
+      "fil": [
+        "Itanong kung saan maaaring bumaba",
+        "sundan ang napagkasunduang daan na malayo sa bahay at bangka",
+        "bumalik sa takdang sunduan."
+      ]
+    },
+    "photoTip": {
+      "en": "Prefer the view of the shore from the approaching boat. If taking portraits on land, get permission first.",
+      "fil": "Kunan ang baybayin mula sa paparating na bangka. Humingi muna ng pahintulot para sa larawan ng tao sa lupa."
+    },
+    "question": {
+      "en": "How can I make sure I have time here as well as on Mam-on?",
+      "fil": "Paano matitiyak na may oras dito at sa Mam-on?"
+    },
+    "answer": {
+      "en": "Ask how much shore time the plan gives each island, including getting back aboard and allowing for the crossing.",
+      "fil": "Itanong ang oras sa bawat pampang, kasama ang muling pagsakay at oras ng pagtawid."
+    },
+    "stewardship": {
+      "en": "Suyangan is an island barangay of General Luna. Visitors use an agreed landing on an outer-island boat itinerary. Check the landing with the operator and keep the working shore clear for residents.",
+      "fil": "Isang barangay na pulo ng General Luna ang Suyangan. May napagkasunduang babaan ang mga bisita sa biyahe sa panlabas na mga isla. Itanong sa operator ang babaan at huwag humarang sa bahaging ginagamit ng mga residente.",
+      "url": "https://www.siargaoislandtour.com/tour-packages/ultimate-5-island-hopping/"
+    }
+  },
+  "la-januza-island": {
+    "name": "La Januza Island",
+    "locality": "General Luna",
+    "overview": {
+      "en": "La Januza belongs to the outer islands of General Luna. Its distance from the usual nearshore circuit makes the boat plan central to the visit.",
+      "fil": "Kabilang ang La Januza sa mga panlabas na isla ng General Luna. Dahil mas malayo ito sa karaniwang ikot, mahalaga ang malinaw na plano sa bangka."
+    },
+    "walk": {
+      "en": [
+        "Confirm the landing with the crew",
+        "use the permitted beach section for a short walk",
+        "return along the same stretch for pickup."
+      ],
+      "fil": [
+        "Kumpirmahin ang babaan sa tripulante",
+        "maglakad sa pinapayagang bahagi ng baybayin",
+        "bumalik sa parehong daan patungo sa sunduan."
+      ]
+    },
+    "photoTip": {
+      "en": "From the shore, look back along the palms with the boat in the distance. Do not step into private or planted ground for the angle.",
+      "fil": "Mula sa pampang, kuhanan ang hanay ng niyog at bangka sa malayo. Huwag pumasok sa pribado o tanimang lupa."
+    },
+    "question": {
+      "en": "Is it sensible to book the island right before an onward flight?",
+      "fil": "Mainam ba itong isingit bago ang susunod na flight?"
+    },
+    "answer": {
+      "en": "Leave flexibility for sea conditions and the return crossing. Avoid linking an outer-island boat trip to a tight flight connection.",
+      "fil": "Maglaan ng oras para sa kondisyon ng dagat at pagbabalik. Iwasang itapat sa flight na maliit ang pagitan."
+    },
+    "stewardship": {
+      "en": "The province identifies La Januza as an island barangay of General Luna. Local tours can arrange a stop on a route from General Luna. Ask the crew which shore can be accessed and how long they will wait.",
+      "fil": "Kinikilala ng lalawigan ang La Januza bilang isang barangay na pulo ng General Luna. Maaaring isama ito ng lokal na operator sa rutang mula General Luna. Itanong sa tripulante kung aling pampang ang maaaring puntahan at gaano sila katagal maghihintay.",
+      "url": "https://surigaodelnorte.gov.ph/general-luna/"
+    }
   }
 }

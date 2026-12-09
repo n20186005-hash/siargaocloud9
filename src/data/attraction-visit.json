@@ -448,5 +448,125 @@
         "Itabi bilang hiwalay na hinto sa mapa ang sakayang ibinigay ng operator."
       ]
     ]
+  },
+  "casolian-island": {
+    "kind": "islet",
+    "town": "Dapa",
+    "stay": {
+      "en": "Dapa or General Luna",
+      "fil": "Dapa o General Luna"
+    },
+    "plan": {
+      "en": "Set aside time for the grassy rise and reserve a firm pickup time before walking uphill.",
+      "fil": "Maglaan ng oras para sa madamong gulod at itakda ang oras ng sundo bago umakyat."
+    },
+    "fees": {
+      "en": "Ask whether your quote includes beach landing and a guide for the climb.",
+      "fil": "Itanong kung kasama sa presyo ang pagbaba sa dalampasigan at gabay sa pag-akyat."
+    },
+    "faq": [
+      [
+        "Can we split up between the beach and the hill?",
+        "Agree on a shared meeting point and the latest turnaround time before anyone starts the climb.",
+        "Puwede bang maghiwalay ang grupo sa pampang at gulod?",
+        "Pagkasunduan ang iisang tagpuan at pinakahuling oras ng pagbalik bago may umakyat."
+      ],
+      [
+        "Where should I bring water from?",
+        "Fill your bottle before boarding and keep some for the downhill walk.",
+        "Saan ako maghahanda ng tubig?",
+        "Punuin ang bote bago sumakay at magtira para sa pagbaba."
+      ]
+    ]
+  },
+  "mamon-island": {
+    "kind": "islet",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Make room for the outer-island crossing and give Mam-on a separate turnaround time.",
+      "fil": "Maglaan ng oras para sa pagtawid sa panlabas na isla at magtakda ng sariling oras ng pagbalik sa Mam-on."
+    },
+    "fees": {
+      "en": "Ask for the full round-trip boat quote, including any landing charge and other islands on the itinerary.",
+      "fil": "Hingin ang buong presyo ng balikan kasama ang anumang singil sa pagbaba at iba pang pulo."
+    },
+    "faq": [
+      [
+        "Should I schedule a tight transfer after this trip?",
+        "Keep a buffer for the outer-island crossing and avoid a same-hour connection.",
+        "Dapat ba akong magtakda ng dikit na susunod na biyahe?",
+        "Maglaan ng pagitan para sa pagtawid at iwasang magsunod ng biyahe sa parehong oras."
+      ],
+      [
+        "Can I take a short beach walk with no guide?",
+        "Ask which open stretch stays within sight of the arranged landing and return on that path.",
+        "Puwede bang maglakad saglit nang walang gabay?",
+        "Itanong kung aling bukas na bahagi ang tanaw pa rin ang babaan at bumalik sa parehong daan."
+      ]
+    ]
+  },
+  "suyangan-island": {
+    "kind": "islet",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Allow Suyangan its own shore time and keep the visit clear of residential paths and boat work.",
+      "fil": "Maglaan ng sariling oras para sa Suyangan at lumayo sa daan ng mga residente at gawain sa bangka."
+    },
+    "fees": {
+      "en": "Ask which landing rights and return arrangements are part of the outer-island fare.",
+      "fil": "Itanong kung kasama sa pamasahe ang pagbaba at pagbabalik."
+    },
+    "faq": [
+      [
+        "Is the shore a work area?",
+        "Give local boats clearance and ask which part of the landing visitors can use.",
+        "Ginagamit ba ang pampang sa kabuhayan?",
+        "Maglaan ng puwang sa mga bangka at itanong ang bahagi para sa bisita."
+      ],
+      [
+        "How far can I go from the pickup point?",
+        "Agree on a turnaround time, then use the public route identified by the crew or residents.",
+        "Gaano kalayo ang puwedeng lakarin mula sa sunduan?",
+        "Magtakda ng oras ng pagbalik at gamitin ang pampublikong daang itinuro."
+      ]
+    ]
+  },
+  "la-januza-island": {
+    "kind": "islet",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Book for La Januza by name and allow a generous buffer on the outer route.",
+      "fil": "Banggitin ang La Januza kapag nag-aayos ng bangka at maglaan ng sapat na pagitan para sa malayong ruta."
+    },
+    "fees": {
+      "en": "Ask for the round-trip rate, each shore landing and any meal charge in one itemized quote.",
+      "fil": "Hingin ang nakahiwalay na halaga ng balikan, bawat pagbaba at anumang pagkain."
+    },
+    "faq": [
+      [
+        "Should I rely on phone reception to call the boat?",
+        "Set the place and time in person before leaving the landing.",
+        "Aasa ba ako sa signal para tawagan ang bangka?",
+        "Itakda nang harapan ang lugar at oras bago lumayo sa babaan."
+      ],
+      [
+        "Can I change the day’s route once we are out there?",
+        "Discuss nearby backup stops before departure and follow the crew’s judgement on the water.",
+        "Puwede bang baguhin ang ruta kapag nasa labas na?",
+        "Pag-usapan ang mga alternatibong hinto bago umalis at sundin ang pasya ng tripulante sa tubig."
+      ]
+    ]
   }
 }
