@@ -530,5 +530,158 @@
     "height": 811,
     "map": "https://www.openstreetmap.org/node/7111593085",
     "photoCredit": "Chabad Siargao"
+  },
+  {
+    "slug": "halian-island",
+    "name": "Halian Island",
+    "town": "Del Carmen",
+    "mode": "boat",
+    "enIntro": "A small fishing island between Siargao and Dinagat, with low beaches around a working village.",
+    "filIntro": "Maliit na pulong pangisda sa pagitan ng Siargao at Dinagat, na may mababang baybayin sa paligid ng pamayanan.",
+    "enTravel": "Start with the Del Carmen tourism office and confirm where your boat boards, where it will land on Halian and when it will return.",
+    "filTravel": "Magsimula sa tanggapan ng turismo ng Del Carmen. Kumpirmahin ang sakayan, babaan sa Halian at oras ng pagbabalik.",
+    "faq": [
+      [
+        "Is the island pin also the boarding point?",
+        "Use it to identify Halian and save the mainland meeting point separately.",
+        "Sakayan din ba ang pin ng isla?",
+        "Gamitin iyon para matukoy ang Halian at itabi nang hiwalay ang tagpuan sa pangunahing isla."
+      ],
+      [
+        "How can I avoid disturbing turtles?",
+        "Walk only where hosts direct you. Give animals and nests room, and keep lights away from the shore after dark.",
+        "Paano ko maiiwasang maabala ang mga pawikan?",
+        "Lumakad lamang sa itinuro ng gabay. Lumayo sa mga hayop at pugad, at huwag magtutok ng ilaw sa pampang sa gabi."
+      ],
+      [
+        "What should I bring on the crossing?",
+        "Carry water, a hat and a dry bag. Ask the operator if a meal is part of the visit.",
+        "Ano ang dadalhin sa pagtawid?",
+        "Magdala ng tubig, sombrero at lalagyang hindi tinatablan ng tubig. Itanong kung kasama ang pagkain."
+      ]
+    ],
+    "source": "https://edgedavao.net/the-economy/2026/02/siargao-lgu-launches-island-escapade-tourism-program/",
+    "photoSource": "https://rpnradio.com/exploring-siargaos-hidden-island-paradise-of-halian/",
+    "photoCredit": "Erwin M. Mascariñas / BusinessMirror, via Radio Philippines Network",
+    "photoUrl": "https://rpnradio.com/exploring-siargaos-hidden-island-paradise-of-halian/",
+    "width": 720,
+    "height": 480,
+    "map": ""
+  },
+  {
+    "slug": "sunset-bridge",
+    "name": "Catangnan-Cabitoonan Bridge",
+    "town": "General Luna",
+    "mode": "walk",
+    "enIntro": "A working road bridge with views of the evening sky over the mangrove channel.",
+    "filIntro": "Tulay sa kalsada na tanaw ang kalangitan sa dapithapon sa ibabaw ng daluyan sa bakawan.",
+    "enTravel": "Ask your driver for Catangnan Bridge from General Luna and get out at a safe stopping point off the approach. Continue on foot in the designated pedestrian area.",
+    "filTravel": "Mula General Luna, sabihin sa drayber na Catangnan Bridge ang sadya at bumaba sa ligtas na hintuan sa labas ng daan paakyat. Magpatuloy sa itinakdang lakaran.",
+    "faq": [
+      [
+        "Do I need to walk all the way across?",
+        "Use a short out-and-back from the approach if your group has limited time.",
+        "Kailangan bang tumawid nang buo?",
+        "Maglakad nang kaunti mula sa pasukan at bumalik kung maikli ang oras ng grupo."
+      ],
+      [
+        "Can I park on the bridge?",
+        "Use a legal parking space away from the span and its approaches.",
+        "Puwede bang pumarada sa tulay?",
+        "Gumamit ng pinapayagang paradahan na malayo sa tulay at mga pasukan."
+      ],
+      [
+        "How should I plan a sunset photo?",
+        "Arrive in daylight, arrange your pickup and move aside when other pedestrians need to pass.",
+        "Paano magplano ng larawan ng paglubog ng araw?",
+        "Dumating habang maliwanag, ayusin ang sunduan at tumabi kung may dadaan."
+      ]
+    ],
+    "source": "https://pco.gov.ph/news_releases/major-infrastructure-projects-inaugurated-on-siargao-island/",
+    "photoSource": "https://www.sunstar.com.ph/davao/feature/catangnan-cabitoonan-bridge-siargaos-scenic-and-social-hub-2",
+    "photoCredit": "SunStar, Catangnan-Cabitoonan Bridge feature",
+    "photoUrl": "https://www.sunstar.com.ph/davao/feature/catangnan-cabitoonan-bridge-siargaos-scenic-and-social-hub-2",
+    "width": 1100,
+    "height": 670,
+    "map": ""
+  },
+  {
+    "slug": "general-luna-parish-church",
+    "name": "Sto. Tomas de Villanueva Parish Church",
+    "town": "General Luna",
+    "mode": "walk",
+    "enIntro": "A parish church in General Luna’s town centre with two towers and tall coloured windows.",
+    "filIntro": "Simbahan sa sentro ng General Luna na may dalawang tore at matataas na bintanang may kulay.",
+    "enTravel": "Find the parish in the town centre and use the street-facing entrance. Keep the forecourt clear for worshippers.",
+    "filTravel": "Hanapin ang parokya sa sentro ng bayan at gamitin ang pasukang nakaharap sa kalsada. Huwag harangan ang bakuran para sa mga magsisimba.",
+    "faq": [
+      [
+        "What can I see from outside?",
+        "The tower faces, coloured windows and main doorway are visible from the forecourt.",
+        "Ano ang makikita sa labas?",
+        "Tanaw mula sa bakuran ang mga tore, mga bintanang may kulay at pangunahing pasukan."
+      ],
+      [
+        "Can I visit while Mass is underway?",
+        "Use the exterior for sightseeing and ask the parish when the nave is open to visitors.",
+        "Puwede bang bumisita habang may misa?",
+        "Sa labas lamang magmasid at itanong sa parokya kung kailan puwedeng pumasok sa bulwagan."
+      ],
+      [
+        "Can I visit before an island trip?",
+        "Allow time to get from the church to the meeting point given by your boat operator.",
+        "Puwede bang bumisita bago bumiyahe sa mga isla?",
+        "Maglaan ng oras mula sa simbahan hanggang sa tagpuang ibinigay ng operator ng bangka."
+      ]
+    ],
+    "source": "https://claretianpublications.com/directory/diocese-of-surigao/",
+    "photoSource": "https://www.parishph.com/2022/07/sto-tomas-de-villanueva-parish-gen-luna.html",
+    "photoCredit": "Sto. Tomas de Villanueva Parish, via ParishPH (April 2022)",
+    "photoUrl": "https://www.parishph.com/2022/07/sto-tomas-de-villanueva-parish-gen-luna.html",
+    "width": 1200,
+    "height": 900,
+    "map": ""
+  },
+  {
+    "slug": "paghungawan-marsh",
+    "name": "Paghungawan Marsh",
+    "town": "Pilar",
+    "mode": "walk",
+    "enIntro": "A freshwater conservation marsh in Jaboy with a designated observation area.",
+    "filIntro": "Protektadong latiang tubig-tabang sa Jaboy na may itinakdang tanawan.",
+    "enTravel": "Get the visitor meeting point from Pilar Tourism or a guide before driving to Jaboy. The map shows the marsh. Follow the designated approach to the observation area.",
+    "filTravel": "Kunin ang tagpuan mula sa tanggapan ng turismo ng Pilar o sa gabay bago bumiyahe sa Jaboy. Ang marka sa mapa ay para sa latian. Sundin ang itinakdang daan patungo sa tanawan.",
+    "faq": [
+      [
+        "Can I walk down to the water?",
+        "Stay in the visitor area and away from the water’s edge. Do not enter the marsh.",
+        "Puwede bang bumaba sa gilid ng tubig?",
+        "Manatili sa lugar ng bisita at lumayo sa gilid ng tubig. Huwag pumasok sa latian."
+      ],
+      [
+        "Is a wildlife sighting guaranteed?",
+        "No. Take binoculars and treat the visit as a chance to see the wetland without disturbing it.",
+        "Sigurado bang may makikitang hayop?",
+        "Hindi. Magdala ng binocular at pagmasdan ang latian nang hindi ginagambala ang mga hayop."
+      ],
+      [
+        "Can I walk along the bank or enter the marsh?",
+        "Use only the approved observation area, stay out of the water and keep away from the banks.",
+        "Puwede bang maglakad sa pampang o lumusong sa latian?",
+        "Gamitin lamang ang itinakdang tanawan. Huwag lumusong o lumapit sa pampang."
+      ],
+      [
+        "How can I take a wildlife photograph?",
+        "Use a long lens from behind the visitor boundary and do not call, feed or approach wildlife.",
+        "Paano kumuha ng larawan ng mga hayop?",
+        "Gumamit ng mahabang lente sa likod ng hangganan. Huwag tawagin, pakainin o lapitan ang mga hayop."
+      ]
+    ],
+    "source": "https://www.iucn-ctsg.org/publication/conservation-introduction-of-the-philippine-crocodile-in-pag/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2020/02/paghungawan-marsh-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": ""
   }
 ]

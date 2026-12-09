@@ -935,5 +935,153 @@
       "fil": "Mula sa Malinao Road malapit sa General Luna mararating ang Doot. Gamitin ang lokal na pasukan at sundin ang tagubilin ng mga namamahala sa pasukan o sa babaan ng bangka.",
       "url": "https://siargao-chabad.ph/en/things-to-do/doot-secret-beach/"
     }
+  },
+  "halian-island": {
+    "name": "Halian Island",
+    "locality": "Del Carmen",
+    "overview": {
+      "en": "A small fishing island between Siargao and Dinagat, with low beaches around a working village.",
+      "fil": "Maliit na pulong pangisda sa pagitan ng Siargao at Dinagat, na may mababang baybayin sa paligid ng pamayanan."
+    },
+    "walk": {
+      "en": [
+        "Meet the crew at the mainland point given by the tourism office.",
+        "Ask your local host which shore path stays clear of working boats and homes.",
+        "Return to the agreed landing in time to board with the group."
+      ],
+      "fil": [
+        "Makipagkita sa tripulante sa tagpuan sa pangunahing isla na ibinigay ng tanggapan ng turismo.",
+        "Ipaturo sa gabay ang daan sa baybayin na malayo sa mga bangka at tahanan.",
+        "Bumalik sa napagkasunduang babaan para makasakay kasama ng grupo."
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the beach and boats from a clear part of the shore. Ask before photographing residents or homes.",
+      "fil": "Kunan ang baybayin at mga bangka mula sa maluwag na pampang. Magpaalam bago kunan ang mga residente o bahay."
+    },
+    "question": {
+      "en": "Where do I book a community visit?",
+      "fil": "Saan magpapareserba para bumisita sa komunidad?"
+    },
+    "answer": {
+      "en": "Ask Del Carmen Tourism for the Halian route and confirm the return before paying.",
+      "fil": "Itanong sa Del Carmen Tourism ang ruta sa Halian at kumpirmahin ang pagbabalik bago magbayad."
+    },
+    "stewardship": {
+      "en": "Del Carmen coordinates its Island Escapade with community groups. Halian residents lead visits. Contact the municipal tourism office for the route and the day’s open-water crossing.",
+      "fil": "Nakikipag-ugnayan ang Del Carmen sa mga samahan ng komunidad para sa Island Escapade. Mga residente ng Halian ang gumagabay. Itanong sa tanggapan ng turismo ang ruta at pagtawid sa laot sa araw na iyon.",
+      "url": "https://edgedavao.net/the-economy/2026/02/siargao-lgu-launches-island-escapade-tourism-program/"
+    }
+  },
+  "sunset-bridge": {
+    "name": "Catangnan-Cabitoonan Bridge",
+    "locality": "General Luna",
+    "overview": {
+      "en": "A working road bridge with views of the evening sky over the mangrove channel.",
+      "fil": "Tulay sa kalsada na tanaw ang kalangitan sa dapithapon sa ibabaw ng daluyan sa bakawan."
+    },
+    "walk": {
+      "en": [
+        "Find the pedestrian space on the Catangnan side before walking out.",
+        "Look across the channel from behind the railing and keep the path clear for walkers.",
+        "Return by the same side to your pickup away from the bridge deck."
+      ],
+      "fil": [
+        "Hanapin muna ang lakaran sa panig ng Catangnan bago lumakad sa tulay.",
+        "Tumingin sa daluyan mula sa likod ng rehas at magbigay-daan sa mga naglalakad.",
+        "Bumalik sa parehong lakaran patungo sa sunduan sa labas ng tulay."
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the bridge lights and the water from the pedestrian side. Step back only when it is clear behind you.",
+      "fil": "Kunan ang mga ilaw at tubig mula sa lakaran. Umatras lamang kapag walang tao sa likod."
+    },
+    "question": {
+      "en": "What name should I give the driver?",
+      "fil": "Anong pangalan ang sasabihin sa drayber?"
+    },
+    "answer": {
+      "en": "Say Catangnan Bridge or Sunset Bridge and ask to get off before the bridge.",
+      "fil": "Sabihing Catangnan Bridge o Sunset Bridge at magpababa bago ang tulay."
+    },
+    "stewardship": {
+      "en": "The national government inaugurated the bridge system in 2021 with the Department of Public Works and Highways and provincial officials. Follow the local traffic rules when you visit.",
+      "fil": "Pinasinayaan ng pambansang pamahalaan ang sistema ng tulay noong 2021 kasama ang DPWH at mga opisyal ng lalawigan. Sundin ang mga tuntunin sa trapiko sa pagbisita.",
+      "url": "https://pco.gov.ph/news_releases/major-infrastructure-projects-inaugurated-on-siargao-island/"
+    }
+  },
+  "general-luna-parish-church": {
+    "name": "Sto. Tomas de Villanueva Parish Church",
+    "locality": "General Luna",
+    "overview": {
+      "en": "A parish church in General Luna’s town centre with two towers and tall coloured windows.",
+      "fil": "Simbahan sa sentro ng General Luna na may dalawang tore at matataas na bintanang may kulay."
+    },
+    "walk": {
+      "en": [
+        "Start in the forecourt with both towers in view.",
+        "Look for the circular opening above the central doors and compare the coloured windows.",
+        "Ask permission before entering or photographing indoors."
+      ],
+      "fil": [
+        "Magsimula sa bakuran kung saan tanaw ang dalawang tore.",
+        "Hanapin ang bilog na bintana sa itaas ng gitnang pinto at paghambingin ang mga bintanang may kulay.",
+        "Magpaalam bago pumasok o kumuha ng larawan sa loob."
+      ]
+    },
+    "photoTip": {
+      "en": "Include both towers in a wide exterior photograph. Keep the door and approach clear.",
+      "fil": "Isama ang dalawang tore sa malapad na larawan ng harapan. Huwag harangan ang pinto at daanan."
+    },
+    "question": {
+      "en": "Which name should I tell the driver?",
+      "fil": "Anong pangalan ang sasabihin sa drayber?"
+    },
+    "answer": {
+      "en": "Say Sto. Tomas de Villanueva Parish in General Luna town and use this parish’s local map card.",
+      "fil": "Sabihing Parokya ng Sto. Tomas de Villanueva sa bayan ng General Luna at gamitin ang lokal na marka nito sa mapa."
+    },
+    "stewardship": {
+      "en": "Sto. Tomas de Villanueva belongs to the Diocese of Surigao. The Catholic directory records the parish’s founding in 1883. Ask the parish office about visiting around worship.",
+      "fil": "Sakop ng Diyosesis ng Surigao ang Sto. Tomas de Villanueva. Nakatala sa direktoryo ng Simbahang Katolika ang pagtatatag ng parokya noong 1883. Itanong sa tanggapan ang oras ng pagbisita kapag may misa.",
+      "url": "https://claretianpublications.com/directory/diocese-of-surigao/"
+    }
+  },
+  "paghungawan-marsh": {
+    "name": "Paghungawan Marsh",
+    "locality": "Pilar",
+    "overview": {
+      "en": "The freshwater marsh is habitat for the Philippine crocodile. This makes the wetland a place to observe quietly from a designated visitor area.",
+      "fil": "Tirahan ng buwayang Pilipino ang latiang may tubig-tabang. Pagmasdan ito nang tahimik mula sa itinakdang lugar ng bisita."
+    },
+    "walk": {
+      "en": [
+        "Check the open observation area with Pilar tourism",
+        "take the designated approach",
+        "return on the same path without going down to the water."
+      ],
+      "fil": [
+        "Alamin sa turismo ng Pilar kung aling tanawan ang bukas",
+        "sundan ang itinakdang daan",
+        "bumalik sa parehong ruta nang hindi bumababa sa tubig."
+      ]
+    },
+    "photoTip": {
+      "en": "Use binoculars or a long lens to observe the water from behind the designated boundary. Photograph the wetland even if no wildlife appears.",
+      "fil": "Gumamit ng binocular o mahabang lente mula sa likod ng hangganan. Kunin ang tanawin kahit walang lumitaw na hayop."
+    },
+    "question": {
+      "en": "What can I look for besides a crocodile?",
+      "fil": "Ano pa ang mapagmamasdan bukod sa buwaya?"
+    },
+    "answer": {
+      "en": "Watch changes in the water surface and the mix of open water and vegetation. Give wildlife space and keep voices down.",
+      "fil": "Tingnan ang galaw sa tubig at kaibhan ng bukas na bahagi at mga halaman. Lumayo sa mga hayop at hinaan ang boses."
+    },
+    "stewardship": {
+      "en": "Paghungawan is a protected freshwater marsh in Barangay Jaboy. A community-monitored conservation programme introduced Philippine crocodiles here in 2013. Ask Pilar Tourism which visitor observation area is open.",
+      "fil": "Protektadong latiang tubig-tabang sa Barangay Jaboy ang Paghungawan. Noong 2013 nagpakawala rito ng buwayang Pilipino ang programang minomonitor ng komunidad. Itanong sa tanggapan ng turismo ng Pilar kung aling tanawan ang bukas.",
+      "url": "https://www.iucn-ctsg.org/publication/conservation-introduction-of-the-philippine-crocodile-in-pag/"
+    }
   }
 }

@@ -739,5 +739,86 @@
         "Pagkasunduan na sa parehong pasukan susunduin bago umalis ang drayber."
       ]
     ]
+  },
+  "halian-island": {
+    "kind": "islet",
+    "town": "Del Carmen",
+    "stay": {
+      "en": "Del Carmen",
+      "fil": "Del Carmen"
+    },
+    "plan": {
+      "en": "Meet the crew at the mainland point given by the tourism office.",
+      "fil": "Makipagkita sa tripulante sa tagpuan sa pangunahing isla na ibinigay ng tanggapan ng turismo."
+    },
+    "fees": {
+      "en": "Ask the tourism office for the boat and community visit costs before booking.",
+      "fil": "Itanong sa tanggapan ng turismo ang gastos sa bangka at sa pagbisita sa komunidad bago magpareserba."
+    },
+    "faq": []
+  },
+  "sunset-bridge": {
+    "kind": "promenade",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Find the pedestrian space on the Catangnan side before walking out.",
+      "fil": "Hanapin muna ang lakaran sa panig ng Catangnan bago lumakad sa tulay."
+    },
+    "fees": {
+      "en": "Check local instructions for parking and use the pedestrian areas.",
+      "fil": "Sundin ang lokal na tuntunin sa paradahan at gamitin ang lakaran."
+    },
+    "faq": []
+  },
+  "general-luna-parish-church": {
+    "kind": "parish",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Start in the forecourt with both towers in view.",
+      "fil": "Magsimula sa bakuran kung saan tanaw ang dalawang tore."
+    },
+    "fees": {
+      "en": "Use posted parish instructions for visitor access.",
+      "fil": "Sundin ang nakapaskil na patakaran ng parokya para sa mga bisita."
+    },
+    "faq": []
+  },
+  "paghungawan-marsh": {
+    "kind": "marsh",
+    "town": "Pilar",
+    "stay": {
+      "en": "Pilar or General Luna",
+      "fil": "Pilar o General Luna"
+    },
+    "plan": {
+      "en": "Choose a quiet observation stop from the designated visitor area and bring binoculars.",
+      "fil": "Maglaan ng tahimik na oras sa itinakdang tanawan at magdala ng binocular."
+    },
+    "fees": {
+      "en": "Ask Pilar tourism about access arrangements and any charge for a guide.",
+      "fil": "Itanong sa turismo ng Pilar ang patakaran sa pagpasok at singil sa gabay."
+    },
+    "faq": [
+      [
+        "What can I do if the observation area is closed?",
+        "Use another Pilar stop and leave the marsh for a day when the designated area is open.",
+        "Ano ang gagawin kung sarado ang tanawan?",
+        "Pumili ng ibang hinto sa Pilar at balikan ang latian kapag bukas ang itinakdang lugar."
+      ],
+      [
+        "Can I take a close photo of the water’s edge?",
+        "Stay behind the visitor boundary and use a long lens from the approved area.",
+        "Puwede bang kunan nang malapitan ang gilid ng tubig?",
+        "Manatili sa likod ng hangganan at gumamit ng mahabang lente mula sa tanawan."
+      ]
+    ]
   }
 }
