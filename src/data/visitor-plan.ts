@@ -1,0 +1,59 @@
+import visits from './attraction-visit.json';
+import observations from './attraction-observations.json';
+import access from './attraction-access.json';
+import { attractionGuide } from './attraction-guide';
+
+const roadNotes: Record<string, [string, string]> = {
+  'guyam-island': ['Travel from Cloud 9 to the General Luna waterfront, then meet the boat at the spot your operator names.', 'Mula Cloud 9, pumunta sa tabing-dagat ng General Luna at makipagkita sa sakayang ibinigay ng operator.'],
+  'sugba-lagoon': ['Travel by road to Del Carmen for the boat to the lagoon in barangay Caub. Use the operator’s meeting point as your first map stop.', 'Bumiyahe sa kalsada patungong Del Carmen para sumakay ng bangka papunta sa lagoon sa barangay Caub. Unahing hanapin ang tagpuan ng operator sa mapa.'],
+  magpupungko: ['Take the road to Pilar and ask for the rock-pool entrance by name. Save your pickup point before going onto the rock shelf.', 'Dumaan sa kalsada patungong Pilar at banggitin ang pasukan ng mga pool. Itabi ang sunduan bago pumunta sa batuhang pampang.'],
+  'naked-island': ['Arrange a boat from the General Luna waterfront and ask for Pansukian by name.', 'Mag-ayos ng bangka mula sa tabing-dagat ng General Luna at banggitin mismo ang Pansukian.'],
+  'daku-island': ['Go from Cloud 9 to the General Luna waterfront for your arranged boat. Ask the crew for the landing and meal stop on Daku.', 'Mula Cloud 9, pumunta sa tabing-dagat ng General Luna para sa napagkasunduang bangka. Itanong ang babaan at hintuan para sa pagkain sa Daku.'],
+  'coconut-view-deck': ['Ask your driver for the Dapa roadside viewpoint. Get out at an appropriate pull-off and approach the viewing side on foot.', 'Sabihin sa drayber na tanawan sa tabi ng kalsada sa Dapa ang sadya. Bumaba sa maayos na hintuan at lakarin ang tanawan.'],
+  'del-carmen-church': ['Go to Del Carmen town proper and approach the parish forecourt on foot. Use the parish name in the map search.', 'Pumunta sa sentro ng Del Carmen at lakarin ang bakuran ng simbahan. Gamitin ang pangalan ng parokya sa mapa.'],
+  'sohoton-cove': ['Arrange the transfer to Bucas Grande with an operator serving Socorro. Use the meeting pin for boarding and the cove pin to identify the destination.', 'Mag-ayos ng biyahe sa Bucas Grande sa operator na nagsisilbi sa Socorro. Gamitin ang pin ng tagpuan para sumakay at ang pin ng look upang matukoy ang destinasyon.'],
+  'maasin-river': ['Ask for Maasin River Bridge in Pilar. Use the signed visitor approach and ask staff for the boat landing when booking a ride.', 'Banggitin ang Maasin River Bridge sa Pilar. Sundan ang pasukang may karatula at itanong sa tauhan ang sakayan kung sasakay sa bangka.'],
+  'casolian-island': ['Request Casolian or Corregidor in Dapa when arranging the crossing. Ask where the boat leaves and where the hill walk begins.', 'Banggitin ang Casolian o Corregidor sa Dapa kapag nag-aayos ng biyahe. Itanong ang sakayan at simula ng pag-akyat.'],
+};
+
+const prices: Record<string, { en: string; fil: string; source: string }> = {
+  magpupungko: {
+    en: '2026 local guide: ₱50–₱100 admission, with parking charged separately.',
+    fil: 'Lokal na gabay noong 2026: ₱50–₱100 sa pagpasok, hiwalay ang paradahan.',
+    source: 'https://siargao-chabad.ph/en/things-to-do/magpopongko-rock-pools/',
+  },
+  'taktak-falls': {
+    en: '2026 local guide: ₱50 for admission and ₱20 for parking.',
+    fil: 'Lokal na gabay noong 2026: ₱50 sa pagpasok at ₱20 sa paradahan.',
+    source: 'https://siargao-chabad.ph/en/things-to-do/tak-tak-falls/',
+  },
+  'sugba-lagoon': {
+    en: '2026 local guide: ₱100 admission and ₱50 environmental fee. It lists a shared-cost boat at about ₱2,150 and kayak rental at ₱300.',
+    fil: 'Lokal na gabay noong 2026: ₱100 sa pagpasok at ₱50 na bayaring pangkapaligiran. Nakalista rin ang bangkang may hatian sa gastos sa humigit-kumulang ₱2,150 at upa sa kayak na ₱300.',
+    source: 'https://siargao-chabad.ph/en/things-to-do/sugba-lagoon/',
+  },
+  'tayangban-cave': {
+    en: '2026 local guide: about ₱70 admission and ₱100 for the required guide.',
+    fil: 'Lokal na gabay noong 2026: humigit-kumulang ₱70 sa pagpasok at ₱100 para sa kailangang gabay.',
+    source: 'https://siargao-chabad.ph/en/things-to-do/tayangban-cave/',
+  },
+};
+
+export function visitorPlan(slug: string) {
+  const entry = visits[slug as keyof typeof visits];
+  if (!entry) throw new Error('Missing visitor plan for ' + slug);
+  const profile = access[entry.kind as keyof typeof access];
+  const [en, fil] = roadNotes[slug] ?? [];
+  if (!en || !fil) throw new Error('Missing transport for ' + slug);
+  const guide = attractionGuide(slug);
+  const address = guide.locality.includes('Surigao del Norte') ? guide.locality : guide.locality + ', Surigao del Norte';
+  const byLang = (pair: number) => ({ en: profile[pair], fil: profile[pair + 1] });
+  const hours = slug === 'sugba-lagoon' ? {
+    en: '6:00 am–5:00 pm on the Department of Tourism listing.',
+    fil: '6:00 n.u.–5:00 n.h. sa tala ng Kagawaran ng Turismo.',
+    source: 'https://www.tourism.gov.ph/explore/sugba-lagoon/',
+  } : undefined;
+  const observation = observations[slug as keyof typeof observations];
+  if (!observation) throw new Error('Missing observation for ' + slug);
+  return { ...entry, observation, address, category: byLang(0), approach: byLang(2), timing: byLang(4), reminders: byLang(6), transport: { en, fil }, hours, price: prices[slug] };
+}

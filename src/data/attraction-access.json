@@ -1,0 +1,152 @@
+{
+  "islet": [
+    "Offshore island",
+    "Pulo sa laot",
+    "Boat landing and short shore walk",
+    "Pagdaong at maikling lakad sa pampang",
+    "Arrive at the agreed boarding time. Leave a buffer before your return trip.",
+    "Dumating sa takdang oras ng pagsakay. Maglaan ng pagitan bago ang pagbabalik.",
+    "Use the crew’s boarding instructions, keep both hands free on the boat step and wear your life jacket during the crossing.",
+    "Sundin ang tagubilin sa pagsakay, panatilihing libre ang mga kamay at isuot ang life jacket sa pagtawid."
+  ],
+  "lagoon": [
+    "Lagoon",
+    "Lagoon",
+    "Road transfer, boat and lagoon landing",
+    "Biyahe sa kalsada, bangka at babaan sa lagoon",
+    "Read Del Carmen’s access and rehabilitation notices before booking the boat.",
+    "Basahin ang mga abiso ng Del Carmen sa pagpasok at rehabilitasyon bago mag-ayos ng bangka.",
+    "Keep the landing clear. Follow the crew’s instructions and return rental equipment before boarding.",
+    "Panatilihing maluwag ang babaan. Sundin ang tripulante at isauli ang inarkila bago sumakay."
+  ],
+  "reef": [
+    "Coastal rock pools",
+    "Mga pool sa batuhang baybayin",
+    "Road approach and uneven rock shelf",
+    "Daan sa kalsada at hindi pantay na batuhan",
+    "Match your visit to the access window posted for the local tide.",
+    "Iayon ang pagbisita sa oras ng pagpasok na inaanunsiyo para sa lokal na kati.",
+    "Wear grippy shoes, give the seaward edge a wide berth and turn back when staff direct you inland.",
+    "Magsuot ng makapit na sapatos, lumayo sa gilid ng dagat at bumalik kapag pinapabalik sa lupa."
+  ],
+  "sandbar": [
+    "Tidal sandbar",
+    "Buhanginang naaapektuhan ng tubig",
+    "Boat landing on exposed sand",
+    "Pagdaong sa nakalitaw na buhangin",
+    "Arrange the stop around the tide window your crew gives you.",
+    "Iayon ang hinto sa oras ng tubig na ibinigay ng tripulante.",
+    "Carry water and sun protection. Keep the boarding point in sight and avoid wading toward deeper water.",
+    "Magdala ng tubig at panangga sa araw. Panatilihing tanaw ang sakayan at iwasang lumusong sa malalim."
+  ],
+  "viewpoint": [
+    "Roadside outlook",
+    "Tanawan sa tabi ng kalsada",
+    "Road transfer and short walk to viewing side",
+    "Biyahe sa kalsada at maikling lakad sa tanawan",
+    "Visit in daylight for a clear view and an easier roadside approach.",
+    "Pumunta habang maliwanag para malinaw ang tanaw at ang daan sa gilid ng kalsada.",
+    "Keep children away from moving traffic and cross only where you have a clear view.",
+    "Ilayo ang mga bata sa trapiko at tumawid lamang kung malinaw ang tanaw sa daan."
+  ],
+  "parish": [
+    "Parish church and heritage marker",
+    "Simbahan at panandang pangkasaysayan",
+    "Town streets and church forecourt",
+    "Kalsada sa bayan at bakuran ng simbahan",
+    "Ask the parish for a time outside services if you plan to enter.",
+    "Magtanong sa parokya ng oras na walang misa kung balak pumasok.",
+    "Dress for a place of worship, keep doorways clear and put away the camera during services.",
+    "Magsuot ng angkop sa simbahan, huwag harangan ang pinto at itabi ang kamera kapag may misa."
+  ],
+  "cove": [
+    "Limestone cove",
+    "Look na may pader na apog",
+    "Boat circuit and selected shore stops",
+    "Ikot sa bangka at mga itinakdang babaan",
+    "Agree on the passage time and return arrangements with the local operator before the crossing.",
+    "Pagkasunduan ang oras ng pagdaan at pagbabalik sa lokal na operator bago tumawid.",
+    "Keep equipment inside the boat in narrow passages. Use the local guide’s approved landing and climbing points.",
+    "Panatilihin sa loob ng bangka ang kagamitan sa masikip na daanan. Gamitin ang babaan at akyatang itinuro ng gabay."
+  ],
+  "river": [
+    "River and bridge",
+    "Ilog at tulay",
+    "Road access with optional river boat",
+    "Daan sa kalsada na may opsiyong sumakay sa bangka",
+    "Arrange a daytime river visit and book your boat or guide before heading to the landing.",
+    "Magplano ng pagbisita habang maliwanag at mag-ayos ng bangka o gabay bago pumunta sa sakayan.",
+    "Keep clear of bridge traffic and watch for wet steps at the river edge.",
+    "Lumayo sa trapiko sa tulay at mag-ingat sa basang hagdan sa pampang."
+  ],
+  "lake": [
+    "Freshwater lake",
+    "Lawang may tubig-tabang",
+    "Boat followed by an uphill trail",
+    "Bangka na sinusundan ng paakyat na daan",
+    "Leave a daylight buffer for the climb, the descent and the boat pickup.",
+    "Maglaan ng oras habang maliwanag para sa pag-akyat, pagbaba at sundo ng bangka.",
+    "Use shoes with grip. Carry drinking water from town and follow the guide on wet sections.",
+    "Magsuot ng makapit na sapatos. Magdala ng tubig mula sa bayan at sundin ang gabay sa basang bahagi."
+  ],
+  "beach": [
+    "Coastal beach",
+    "Dalampasigan",
+    "Visitor access and a walk on sand",
+    "Pasukan ng bisita at lakad sa buhangin",
+    "Plan your beach walk in daylight around the beach access or boat pickup time.",
+    "Maglakad habang maliwanag at iayon ang oras sa pasukan o sundo ng bangka.",
+    "Keep clear of boat or vehicle approach areas, and leave a dry route back before walking farther.",
+    "Lumayo sa dinaraanan ng bangka o sasakyan, at tiyaking may tuyong daan pabalik bago lumayo."
+  ],
+  "promenade": [
+    "Town waterfront promenade",
+    "Pasyalan sa tabing-dagat ng bayan",
+    "Town roads and shared pavement",
+    "Kalsada sa bayan at pampublikong bangketa",
+    "Walk the open public waterfront and choose a time with good visibility along the pavement.",
+    "Lakarin ang bukas na tabing-dagat at pumili ng oras na malinaw ang tanaw sa bangketa.",
+    "Keep the walkway clear at landing steps, road crossings and vehicle loading areas.",
+    "Panatilihing maluwag ang bangketa sa hagdan ng babaan, tawiran at sakayan."
+  ],
+  "marsh": [
+    "Freshwater marsh",
+    "Latian na may tubig-tabang",
+    "Designated observation area",
+    "Itinakdang tanawan",
+    "Check the observation-area schedule with Pilar tourism before travelling.",
+    "Itanong sa turismo ng Pilar ang oras ng tanawan bago bumiyahe.",
+    "Stay behind the visitor boundary, keep noise down and observe wildlife from a distance.",
+    "Manatili sa likod ng hangganan, hinaan ang boses at pagmasdan ang mga hayop mula sa malayo."
+  ],
+  "falls": [
+    "Waterfall and pool",
+    "Talon at tipunan ng tubig",
+    "Road approach and short visitor path",
+    "Daan sa kalsada at maikling lakaran",
+    "Set out during daylight and ask about the waterfall approach before driving up.",
+    "Umalis habang maliwanag at itanong ang lagay ng daan bago magtungo sa talon.",
+    "Keep to firm footing, give spray-soaked rock a wide berth and follow any barriers around the pool.",
+    "Manatili sa matatag na tuntungan, iwasan ang batong basa sa tilamsik at sundin ang mga harang sa paligid ng tubig."
+  ],
+  "cave": [
+    "Guided cave",
+    "Kuweba na nililibot nang may gabay",
+    "Guide check-in and uneven interior terrain",
+    "Pagpapatala sa gabay at hindi pantay na daan sa loob",
+    "Arrange a guided entry and ask when the last group starts before driving to the entrance.",
+    "Mag-ayos ng pagpasok na may gabay at itanong ang oras ng huling grupo bago pumunta.",
+    "Keep your hands available for balance. Leave fragile equipment outside or secure it before entering.",
+    "Panatilihing libre ang kamay para sa balanse. Iwan ang maselang gamit sa labas o ikabit nang maayos bago pumasok."
+  ],
+  "spring": [
+    "Freshwater spring",
+    "Bukal na may tubig-tabang",
+    "Road access and rocky approach",
+    "Daan sa kalsada at mabatong lakaran",
+    "Visit while there is daylight on the approach and ask about entry before heading down.",
+    "Pumunta habang maliwanag ang daan at itanong ang pagpasok bago bumaba.",
+    "Go slowly on uneven rock and keep soap, food and waste away from the spring water.",
+    "Dahan-dahan sa hindi pantay na bato at ilayo sa bukal ang sabon, pagkain at basura."
+  ]
+}

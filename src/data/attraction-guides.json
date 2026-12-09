@@ -1,0 +1,71 @@
+{
+  "guyam-island": {
+    "name": "Guyam Island",
+    "locality": "General Luna",
+    "overview": {
+      "en": "The small coconut-covered islet is one of the stops on the island circuit off General Luna. Its sand and exposed coral rock give the two sides of the shore different character.",
+      "fil": "Ang maliit na pulong may mga niyog ay isa sa mga hinto sa ikot mula General Luna. Magkaiba ang anyo ng mabuhanging pampang at ng bahaging may nakalitaw na batong korales."
+    },
+    "walk": {
+      "en": [
+        "Start where the crew puts you ashore",
+        "look back from dry sand toward the palms",
+        "return to the same pickup point before the crew’s agreed time."
+      ],
+      "fil": [
+        "Magsimula sa itinurong babaan",
+        "tanawin ang mga niyog mula sa tuyong buhangin",
+        "bumalik sa parehong sunduan bago ang takdang oras."
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the palms from the sandy side. If the coral edge is being washed by waves, leave that angle out.",
+      "fil": "Kunan ang mga niyog mula sa mabuhanging bahagi. Laktawan ang anggulong nasa batuhan kung inaabot ito ng alon."
+    },
+    "question": {
+      "en": "Can I circle the whole islet on foot?",
+      "fil": "Malilibot ko ba ang buong pulo sa paglalakad?"
+    },
+    "answer": {
+      "en": "Ask the crew which shoreline sections are passable that day. Turn back if the route narrows onto wet rock.",
+      "fil": "Itanong sa tripulante kung aling bahagi ang madaraanan. Bumalik kung ang daan ay sumikip sa basang bato."
+    }
+  },
+  "sugba-lagoon": {
+    "name": "Sugba Lagoon",
+    "locality": "Caub, Del Carmen",
+    "overview": {
+      "en": "The lagoon sits within Del Carmen’s mangrove waterways. The municipality has used scheduled rehabilitation closures to give the site a break from visitor activity.",
+      "fil": "Nasa mga daluyang may bakawan ng Del Carmen ang lagoon. Naglaan ang munisipyo ng mga panahon ng pagsasara upang makapagpahinga ang lugar mula sa pagbisita."
+    },
+    "walk": {
+      "en": [
+        "Check in with your boat crew in Del Carmen",
+        "arrive at the lagoon landing",
+        "follow the open platform or boardwalk and return to the designated pickup."
+      ],
+      "fil": [
+        "Makipagkita sa tripulante sa Del Carmen",
+        "bumaba sa daungan sa lagoon",
+        "sundan ang bukas na plataporma o daanang kahoy at bumalik sa sunduan."
+      ]
+    },
+    "photoTip": {
+      "en": "From a permitted platform, use the wooded banks to frame the water. Keep landing steps and the diving platform clear.",
+      "fil": "Mula sa pinapayagang plataporma, isama ang magkabilang luntiang pampang sa kuha. Huwag harangan ang hagdan o plataporma para sa pagtalon."
+    },
+    "question": {
+      "en": "Can I visit without swimming?",
+      "fil": "Puwede bang bumisita nang hindi lumalangoy?"
+    },
+    "answer": {
+      "en": "Ask whether the deck is open for sightseeing that day. Agree with the crew on the pickup time even if you stay on the platform.",
+      "fil": "Itanong kung bukas ang plataporma para sa pamamasyal. Pagkasunduan ang oras ng sundo kahit doon ka lang manatili."
+    },
+    "stewardship": {
+      "en": "The Municipality of Del Carmen regulates visitor access and schedules rehabilitation under its municipal ordinance. Check its notices before arranging the crossing.",
+      "fil": "Ang Pamahalaang Bayan ng Del Carmen ang nagtatakda ng pagpasok at rehabilitasyon ayon sa ordinansa nito. Tingnan ang mga abiso bago mag-ayos ng bangka.",
+      "url": "https://www.pna.gov.ph/articles/1216614"
+    }
+  }
+}

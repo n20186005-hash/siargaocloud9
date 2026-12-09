@@ -1,0 +1,60 @@
+---
+import { languages, defaultLang, type LangCode } from "../i18n/config";
+import { strings } from "../i18n/ui";
+const { lang, alternatePath, mapUrl = "https://maps.app.goo.gl/9QxXhm87kWjkYFy27" } = Astro.props as { lang: LangCode; alternatePath: string; mapUrl?: string };
+const t = strings[lang];
+const prefix = lang === defaultLang ? "" : `/${lang}`;
+const otherLang = lang === "en" ? "fil" : "en";
+---
+    <header class="absolute inset-x-0 top-0 z-30 border-b border-white/15 bg-[#083b48]/35 text-white backdrop-blur-md">
+      <div class="shell flex min-h-20 items-center justify-between gap-2 sm:gap-6">
+        <a href={`${prefix}/#top`} class="shrink-0" aria-label={t.meta.title}>
+          <img src="/logo.svg" alt={t.meta.siteName} width="210" height="52" class="h-auto w-[clamp(6rem,35vw,9.5rem)] rounded-md bg-white/90 px-2 py-1 sm:h-12 sm:w-auto" />
+        </a>
+        <nav aria-label={lang === "en" ? "Main navigation" : "Pangunahing nabigasyon"} class="hidden items-center gap-4 text-xs font-bold xl:flex 2xl:gap-6 2xl:text-sm">
+          <a href={`${prefix}/#visit`} class="transition hover:text-[#ffd18b]">{t.nav.plan}</a>
+          <a href={`${prefix}/#getting-there`} class="transition hover:text-[#ffd18b]">{t.nav.gettingThere}</a>
+          <a href={`${prefix}/#nearby`} class="transition hover:text-[#ffd18b]">{t.nav.nearby}</a>
+          <a href={`${prefix}/#services`} class="transition hover:text-[#ffd18b]">{t.nav.services}</a>
+          <a href={`${prefix}/#seasons`} class="transition hover:text-[#ffd18b]">{t.nav.seasons}</a>
+          <a href={`${prefix}/#routes`} class="transition hover:text-[#ffd18b]">{t.nav.routes}</a>
+          <a href={`${prefix}/#trip-list`} class="transition hover:text-[#ffd18b]">{t.nav.tripList}</a>
+          <a href={`${prefix}/#faq`} class="transition hover:text-[#ffd18b]">{t.nav.faq}</a>
+          <a href={alternatePath} class="transition hover:text-[#7ee5d7]" hreflang={languages[otherLang].code}>{languages[otherLang].label}</a>
+        </nav>
+        <div class="relative flex shrink-0 items-center gap-2">
+          <details class="group xl:hidden">
+            <summary class="flex cursor-pointer list-none items-center rounded-full border border-white/35 bg-white/10 px-2.5 py-2 sm:px-4 text-xs font-extrabold text-white transition hover:bg-white/20 [&::-webkit-details-marker]:hidden" aria-label={lang === "en" ? "Open site navigation" : "Buksan ang nabigasyon"}>
+              <span>Menu</span><span class="ml-2 text-base leading-none" aria-hidden="true">☰</span>
+            </summary>
+            <nav aria-label={lang === "en" ? "Mobile navigation" : "Nabigasyon sa telepono"} class="absolute right-0 top-full z-50 mt-3 grid max-h-[min(70vh,32rem)] w-[min(20rem,calc(100vw-2rem))] gap-1 overflow-y-auto rounded-2xl border border-white/20 bg-[#083b48] p-3 text-sm font-bold text-white shadow-2xl">
+              <a href={`${prefix}/#visit`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.plan}</a>
+              <a href={`${prefix}/#getting-there`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.gettingThere}</a>
+              <a href={`${prefix}/#nearby`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.nearby}</a>
+              <a href={`${prefix}/#services`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.services}</a>
+              <a href={`${prefix}/#seasons`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.seasons}</a>
+              <a href={`${prefix}/#routes`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.routes}</a>
+              <a href={`${prefix}/#trip-list`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.tripList}</a>
+              <a href={`${prefix}/#faq`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.faq}</a>
+              <a href={alternatePath} class="rounded-lg px-3 py-2 text-[#7ee5d7] hover:bg-white/15" hreflang={languages[otherLang].code}>{languages[otherLang].label}</a>
+            </nav>
+          </details>
+          <a
+            href={alternatePath}
+            class="hidden rounded-full border border-white/35 bg-white/10 px-3 py-2 text-xs font-extrabold tracking-wide text-white transition hover:bg-white hover:text-[#083b48] sm:inline-flex xl:hidden"
+            hreflang={languages[otherLang].code}
+          >
+            {languages[otherLang].label}
+          </a>
+          <a
+            href={mapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="rounded-full border border-white/35 bg-white/10 px-2.5 py-2 sm:px-4 text-xs font-extrabold tracking-wide text-white transition hover:bg-white hover:text-[#083b48]"
+            aria-label={t.nav.openMap}
+          >
+            {t.nav.openMap}
+          </a>
+        </div>
+      </div>
+    </header>

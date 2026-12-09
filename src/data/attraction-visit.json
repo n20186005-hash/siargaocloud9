@@ -1,0 +1,62 @@
+{
+  "guyam-island": {
+    "kind": "islet",
+    "town": "General Luna",
+    "stay": {
+      "en": "General Luna",
+      "fil": "General Luna"
+    },
+    "plan": {
+      "en": "Make Guyam your short shore stop, with a longer lunch break on Daku if both are on your route.",
+      "fil": "Gawing maikling hinto ang Guyam at ilaan ang mas mahabang tanghalian sa Daku kung kasama ang dalawa sa ruta."
+    },
+    "fees": {
+      "en": "Ask the boat operator to itemize island access separately from the crossing.",
+      "fil": "Ipaiba sa talaan ng bangkero ang bayad sa isla at sa pagtawid."
+    },
+    "faq": [
+      [
+        "Can I bring a stroller?",
+        "Ask about the step from boat to sand before bringing one. A carrier leaves your hands free for boarding.",
+        "Puwede bang magdala ng stroller?",
+        "Itanong muna kung paano bababa mula sa bangka. Mas malaya ang kamay sa pagsakay kung may kargahan ng bata."
+      ],
+      [
+        "Will I be picked up at the far side?",
+        "Agree on a single pickup point before walking away from the landing.",
+        "Sa kabilang panig ba ako susunduin?",
+        "Pagkasunduan ang iisang sunduan bago lumayo sa babaan."
+      ]
+    ]
+  },
+  "sugba-lagoon": {
+    "kind": "lagoon",
+    "town": "Del Carmen",
+    "stay": {
+      "en": "Del Carmen town proper",
+      "fil": "sentro ng Del Carmen"
+    },
+    "plan": {
+      "en": "Leave time for the mangrove crossing and choose one lagoon activity before booking equipment.",
+      "fil": "Maglaan ng oras sa biyahe sa bakawan at pumili muna ng isang aktibidad bago umarkila ng kagamitan."
+    },
+    "fees": {
+      "en": "Ask for the boat, site and equipment charges as separate amounts. Check Del Carmen’s rehabilitation notices before travelling.",
+      "fil": "Hingin nang hiwalay ang singil sa bangka, pagpasok at kagamitan. Tingnan ang abiso ng Del Carmen tungkol sa rehabilitasyon bago bumiyahe."
+    },
+    "faq": [
+      [
+        "Where do I meet the crew?",
+        "Use the meeting point supplied by the operator in Del Carmen. Save it separately from the lagoon pin.",
+        "Saan ako makikipagkita sa tripulante?",
+        "Gamitin ang tagpuang ibinigay ng operator sa Del Carmen. Itabi ito nang hiwalay sa pin ng lagoon."
+      ],
+      [
+        "Can one person watch while others paddle?",
+        "Ask staff where spectators can wait and set a reunion point before taking the equipment out.",
+        "Puwedeng manood ang isa habang nagsasagwan ang iba?",
+        "Itanong sa tauhan kung saan maaaring maghintay at magtakda ng tagpuan bago kunin ang kagamitan."
+      ]
+    ]
+  }
+}

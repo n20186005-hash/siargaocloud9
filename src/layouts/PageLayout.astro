@@ -2,6 +2,8 @@
 import { languages, defaultLang, type LangCode } from '../i18n/config';
 import { strings } from '../i18n/ui';
 import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 
 export interface Props {
   lang: LangCode;
@@ -132,58 +134,7 @@ const faqLd = {
     </script>
   </head>
   <body>
-    <header class="absolute inset-x-0 top-0 z-30 border-b border-white/15 bg-[#083b48]/35 text-white backdrop-blur-md">
-      <div class="shell flex min-h-20 items-center justify-between gap-6">
-        <a href={`${prefix}/#top`} class="shrink-0" aria-label={t.meta.title}>
-          <img src="/logo.svg" alt={t.meta.siteName} width="210" height="52" class="h-12 w-auto rounded-md bg-white/90 px-2 py-1" />
-        </a>
-        <nav aria-label="Main navigation" class="hidden items-center gap-4 text-xs font-bold xl:flex 2xl:gap-6 2xl:text-sm">
-          <a href={`${prefix}/#visit`} class="transition hover:text-[#ffd18b]">{t.nav.plan}</a>
-          <a href={`${prefix}/#getting-there`} class="transition hover:text-[#ffd18b]">{t.nav.gettingThere}</a>
-          <a href={`${prefix}/#nearby`} class="transition hover:text-[#ffd18b]">{t.nav.nearby}</a>
-          <a href={`${prefix}/#services`} class="transition hover:text-[#ffd18b]">{t.nav.services}</a>
-          <a href={`${prefix}/#seasons`} class="transition hover:text-[#ffd18b]">{t.nav.seasons}</a>
-          <a href={`${prefix}/#routes`} class="transition hover:text-[#ffd18b]">{t.nav.routes}</a>
-          <a href={`${prefix}/#trip-list`} class="transition hover:text-[#ffd18b]">{t.nav.tripList}</a>
-          <a href={`${prefix}/#faq`} class="transition hover:text-[#ffd18b]">{t.nav.faq}</a>
-          <a href={alternatePath} class="transition hover:text-[#7ee5d7]" hreflang={languages[otherLang].code}>{languages[otherLang].label}</a>
-        </nav>
-        <div class="flex shrink-0 items-center gap-2">
-          <details class="group relative xl:hidden">
-            <summary class="flex cursor-pointer list-none items-center rounded-full border border-white/35 bg-white/10 px-4 py-2 text-xs font-extrabold text-white transition hover:bg-white/20 [&::-webkit-details-marker]:hidden" aria-label="Open site navigation">
-              <span>Menu</span><span class="ml-2 text-base leading-none" aria-hidden="true">☰</span>
-            </summary>
-            <nav aria-label="Mobile navigation" class="absolute right-0 top-full z-50 mt-3 grid max-h-[min(70vh,32rem)] w-[min(20rem,calc(100vw-2rem))] gap-1 overflow-y-auto rounded-2xl border border-white/20 bg-[#083b48] p-3 text-sm font-bold text-white shadow-2xl">
-              <a href={`${prefix}/#visit`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.plan}</a>
-              <a href={`${prefix}/#getting-there`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.gettingThere}</a>
-              <a href={`${prefix}/#nearby`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.nearby}</a>
-              <a href={`${prefix}/#services`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.services}</a>
-              <a href={`${prefix}/#seasons`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.seasons}</a>
-              <a href={`${prefix}/#routes`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.routes}</a>
-              <a href={`${prefix}/#trip-list`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.tripList}</a>
-              <a href={`${prefix}/#faq`} class="rounded-lg px-3 py-2 hover:bg-white/15">{t.nav.faq}</a>
-              <a href={alternatePath} class="rounded-lg px-3 py-2 text-[#7ee5d7] hover:bg-white/15" hreflang={languages[otherLang].code}>{languages[otherLang].label}</a>
-            </nav>
-          </details>
-          <a
-            href={alternatePath}
-            class="hidden rounded-full border border-white/35 bg-white/10 px-3 py-2 text-xs font-extrabold tracking-wide text-white transition hover:bg-white hover:text-[#083b48] sm:inline-flex xl:hidden"
-            hreflang={languages[otherLang].code}
-          >
-            {languages[otherLang].label}
-          </a>
-          <a
-            href={mapUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="rounded-full border border-white/35 bg-white/10 px-4 py-2 text-xs font-extrabold tracking-wide text-white transition hover:bg-white hover:text-[#083b48]"
-            aria-label={t.nav.openMap}
-          >
-            {t.nav.openMap}
-          </a>
-        </div>
-      </div>
-    </header>
+    <SiteHeader lang={lang} alternatePath={alternatePath} />
 
     <main id="top">
       <section class="relative isolate min-h-[800px] overflow-hidden bg-[#083b48] text-white">
@@ -753,6 +704,7 @@ const faqLd = {
 
       <section id="nearby" class="scroll-mt-24 bg-[#083b48] py-20 text-white md:py-28">
         <div class="shell">
+          <a class="mb-6 inline-block font-bold text-[#7ee5d7] underline" href={`${prefix}/sugba-lagoon/`}>{lang === "en" ? "Explore Sugba Lagoon →" : "Tuklasin ang Sugba Lagoon →"}</a>
           <div class="grid gap-8 lg:grid-cols-[.82fr_1.18fr] lg:items-end">
             <div>
               <p class="eyebrow text-[#7ee5d7]">{t.nearby.eyebrow}</p>
@@ -797,6 +749,7 @@ const faqLd = {
               <div class="p-7">
                 <p class="text-xs font-black uppercase tracking-[.18em] text-[#0a6e86]">{t.nearby.attGuyamLabel}</p>
                 <h3 class="mt-3 text-3xl font-black">{t.nearby.attGuyam}</h3>
+                <a href={`${prefix}/guyam-island/`} class="mt-3 inline-block font-bold text-[#0a6e86] underline">{lang === "en" ? "Plan a Guyam Island visit →" : "Gabay sa pagbisita sa Guyam Island →"}</a>
                 <p class="mt-3 leading-7 text-[#506b72]">{t.nearby.attGuyamDesc}</p>
               </div>
             </article>
@@ -1003,44 +956,7 @@ const faqLd = {
       </section>
     </main>
 
-    <footer class="bg-[#052c35] py-12 text-white">
-      <div class="shell grid gap-8 lg:grid-cols-[.75fr_1.25fr]">
-        <div>
-          <img src="/logo.svg" alt={t.meta.siteName} width="210" height="52" class="h-12 w-auto rounded-md bg-white/90 px-2 py-1" />
-          <p class="mt-5 max-w-md text-sm leading-6 text-white/58">{t.footer.disclaimer}</p>
-        </div>
-        <div class="grid gap-7 sm:grid-cols-2">
-          <div>
-            <h2 class="text-xs font-black uppercase tracking-[.18em] text-[#7ee5d7]">{t.footer.sourcesLabel}</h2>
-            <p class="mt-3 text-sm font-semibold leading-6 text-white/70">{t.footer.sourcesRatingLine}</p>
-            <p class="mt-2 text-xs leading-5 text-white/50">{t.footer.reviewSourceNote}</p>
-            <a
-              href={mapUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center text-xs font-bold text-[#7ee5d7] underline decoration-white/25 underline-offset-2 transition hover:text-white"
-            >
-              {t.footer.viewAllReviews} ↗
-            </a>
-            <p class="mt-3 text-sm leading-6 text-white/58">{t.footer.sourcesBody}</p>
-            <a
-              href={govtTourismUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center text-xs font-bold text-[#7ee5d7] underline decoration-white/25 underline-offset-2 transition hover:text-white"
-            >
-              {t.footer.govtTourismLine}
-            </a>
-          </div>
-          <div>
-            <h2 class="text-xs font-black uppercase tracking-[.18em] text-[#7ee5d7]">{t.footer.creditsLabel}</h2>
-            <p class="mt-3 text-xs leading-6 text-white/55">
-              {t.footer.creditsBody}
-            </p>
-          </div>
-        </div>
-      </div>
-    </footer>
+    <SiteFooter lang={lang} />
 
     <script is:inline define:vars={{ itineraryCopy: { remove: t.tripList.remove, added: t.tripList.added('{name}'), removed: t.tripList.removed('{name}'), cleared: t.tripList.cleared } }}>
       (function () {

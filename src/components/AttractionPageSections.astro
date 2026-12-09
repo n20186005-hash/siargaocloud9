@@ -1,0 +1,110 @@
+---
+import { attractionGuide, attractionMap } from '../data/attraction-guide';
+import { visitorPlan } from '../data/visitor-plan';
+const { slug, lang, part } = Astro.props as { slug: string; lang: 'en' | 'fil'; part: 'hero' | 'lead' | 'practical' | 'faq' | 'end' | 'stay' };
+const en = lang === 'en';
+const local = attractionGuide(slug);
+const info = visitorPlan(slug);
+const map = attractionMap(slug);
+const placeName = local.name;
+---
+{part === 'hero' && (
+  <dl class="mt-7 grid max-w-3xl gap-3 text-sm sm:grid-cols-3">
+    <div class="rounded-xl border border-white/30 p-3">
+      <dt class="font-bold text-[#7ee5d7]">{en ? 'Ratings and reviews' : 'Mga marka at pagsusuri'}</dt>
+      <dd class="mt-1"><a href={map} class="underline">{en ? 'Read Google Maps reviews' : 'Basahin ang mga pagsusuri sa Google Maps'}</a></dd>
+    </div>
+    <div class="rounded-xl border border-white/30 p-3">
+      <dt class="font-bold text-[#7ee5d7]">{en ? 'Opening hours and access' : 'Oras at pagpasok'}</dt>
+      <dd class="mt-1"><a href="#opening-hours" class="underline">{info.hours?.[lang] ?? (en ? 'Plan your arrival' : 'Planuhin ang pagdating')}</a></dd>
+    </div>
+    <div class="rounded-xl border border-white/30 p-3">
+      <dt class="font-bold text-[#7ee5d7]">{en ? 'Location' : 'Lokasyon'}</dt>
+      <dd class="mt-1"><a href={map} class="underline">{info.address} ↗</a></dd>
+    </div>
+  </dl>
+)}
+{part === 'lead' && (
+  <div class="mb-9 max-w-3xl space-y-5 text-lg leading-8">
+    <section aria-labelledby="intro-place">
+      <h2 id="intro-place" class="text-3xl font-black">{en ? 'Explore the area' : 'Kilalanin ang lugar'}</h2>
+      <p class="mt-2">{local.overview[lang]}</p>
+    </section>
+    <section aria-labelledby="visit-suggestions">
+      <h2 id="visit-suggestions" class="text-2xl font-black">{en ? 'How to plan the visit' : 'Paano planuhin ang pagbisita'}</h2>
+      <p class="mt-2">{info.plan[lang]}</p>
+    </section>
+    <section aria-labelledby="place-highlights">
+      <h2 id="place-highlights" class="text-2xl font-black">{en ? 'Highlights' : 'Mga tampok'}</h2>
+      <ul class="mt-2 list-disc pl-6">
+        <li>{info.category[lang]}</li>
+        <li>{info.approach[lang]}</li>
+      </ul>
+    </section>
+  </div>
+)}
+{part === 'practical' && (
+  <div class="mt-10 max-w-3xl space-y-7 text-lg leading-8">
+    <section aria-labelledby="basic-facts">
+      <h2 id="basic-facts" class="text-3xl font-black">{en ? 'Essential information' : 'Mahahalagang impormasyon'}</h2>
+      <table class="mt-4 w-full table-fixed border-collapse border border-[#083b48]/20 text-left text-base">
+        <tbody>
+          {[
+            [en ? 'Search name' : 'Pangalan sa mapa', placeName],
+            [en ? 'Location' : 'Lokasyon', info.address],
+            [en ? 'Type of place' : 'Uri ng lugar', info.category[lang]],
+            [en ? 'Access and terrain' : 'Daan at kalupaan', info.approach[lang]],
+          ].map(([label, value]) => (
+            <tr class="border-b border-[#083b48]/15">
+              <th scope="row" class="w-[38%] break-words p-3 align-top">{label}</th>
+              <td class="break-words p-3 align-top">{value}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+    <section aria-labelledby="opening-hours">
+      <h2 id="opening-hours" class="scroll-mt-8 text-2xl font-black">{en ? 'Opening hours and access' : 'Oras at pagpasok'}</h2>
+      {info.hours && <p class="mt-2"><a href={info.hours.source} class="underline">{info.hours[lang]}</a></p>}
+      <p class="mt-2">{info.timing[lang]}</p>
+    </section>
+    <section aria-labelledby="tickets-and-costs">
+      <h2 id="tickets-and-costs" class="text-2xl font-black">{en ? 'Tickets and costs' : 'Mga tiket at bayarin'}</h2>
+      {info.price && <p class="mt-2"><a href={info.price.source} class="underline">{info.price[lang]}</a></p>}
+      <p class="mt-2">{info.fees[lang]}</p>
+    </section>
+    <section aria-labelledby="getting-to-place">
+      <h2 id="getting-to-place" class="text-2xl font-black">{en ? 'Getting there' : 'Paano makarating'}</h2>
+      <p class="mt-2">{info.transport[lang]}</p>
+    </section>
+  </div>
+)}
+{part === 'faq' && info.faq.map(([question, answer, tanong, sagot]) => (
+  <section>
+    <h3 class="mt-6 font-bold">{en ? question : tanong}</h3>
+    <p>{en ? answer : sagot}</p>
+  </section>
+))}
+{part === 'stay' && (
+  <section aria-labelledby="where-to-stay">
+    <h2 id="where-to-stay" class="text-2xl font-black">{en ? 'Where to stay' : 'Saan maaaring tumuloy'}</h2>
+        <p class="mt-2">{en
+          ? 'Look in ' + info.stay[lang] + ' for a base close to the road stop or your agreed departure point. Before booking, check how you will get there from the accommodation.'
+          : 'Maghanap ng matutuluyan sa ' + info.stay[lang] + ' na malapit sa hintuan o napagkasunduang sakayan. Bago magpareserba, alamin kung paano pupunta roon mula sa tutuluyan.'}</p>
+      </section>
+)}
+{part === 'end' && (
+  <section class="shell pb-16" aria-label={en ? 'Reviews and directions' : 'Mga pagsusuri at direksiyon'}>
+    <div class="max-w-3xl space-y-7 rounded-2xl border border-[#083b48]/15 p-6 text-lg leading-8 md:p-8">
+      <section aria-labelledby="visitor-reviews">
+        <h2 id="visitor-reviews" class="text-2xl font-black">{en ? 'Visitor reviews' : 'Mga pagsusuri ng bisita'}</h2>
+        <p class="mt-2"><a class="font-bold underline" href={map}>{en ? 'See ratings, dates and visitor photos on Google Maps ↗' : 'Tingnan sa Google Maps ang mga marka, petsa at larawan ng bisita ↗'}</a></p>
+      </section>
+      <section aria-labelledby="location-map">
+        <h2 id="location-map" class="text-2xl font-black">{en ? 'Address and map' : 'Lokasyon at mapa'}</h2>
+        <p class="mt-2">{placeName} · {info.address}, {en ? 'Philippines' : 'Pilipinas'}</p>
+        <p><a class="font-bold underline" href={map}>{en ? 'Open this attraction in Google Maps ↗' : 'Buksan ang lugar na ito sa Google Maps ↗'}</a></p>
+      </section>
+    </div>
+  </section>
+)}
