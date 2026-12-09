@@ -18,5 +18,25 @@
       "Paano kung may bayad sa pasukan?",
       "Itanong kung ano ang sakop ng bayad at kung hiwalay ang singil sa biyahe o paradahan."
     ]
+  ],
+  "cave": [
+    [
+      "Should I go in without a guide?",
+      "Ask at the visitor entrance for the guided route and wait until the guide confirms conditions and access.",
+      "Puwede bang pumasok nang walang gabay?",
+      "Magtanong sa pasukan tungkol sa rutang may gabay at hintaying kumpirmahin ang lagay at pagpasok."
+    ],
+    [
+      "What should I ask before committing to the route?",
+      "Ask about the tightest or wettest sections, equipment and the available exits. Mention any mobility limits.",
+      "Ano ang itatanong bago sumali sa paglilibot?",
+      "Itanong ang pinakamasisikip o pinakabasang bahagi, kagamitan at mga labasan. Sabihin kung may hirap sa paggalaw."
+    ],
+    [
+      "What if it has been raining?",
+      "Ask the guide whether flooding or slippery footing changes the visit. Move the cave trip to another day if advised.",
+      "Paano kung umuulan nitong mga nakaraang oras?",
+      "Itanong sa gabay kung may pagbaha o madulas na bahagi na makaaapekto sa pagbisita. Ilipat ang biyahe kung iyon ang payo."
+    ]
   ]
 }

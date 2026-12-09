@@ -4,6 +4,10 @@ import access from './attraction-access.json';
 import { attractionGuide } from './attraction-guide';
 
 const roadNotes: Record<string, [string, string]> = {
+  "alegria-beach": ["Ask your driver for Alegria in Santa Monica. Ask locally which access leads to the beach.", "Sabihin sa drayber na Alegria sa Santa Monica ang pupuntahan. Itanong sa lugar kung aling daan ang patungo sa dalampasigan."],
+  "tayangban-cave": ["Travel by road to Pilar and begin at the Tayangban visitor entrance. Ask about guide availability and water level before joining.", "Bumiyahe sa Pilar at magsimula sa pasukan ng Tayangban. Itanong kung may gabay at gaano kataas ang tubig bago sumali."],
+  "somyot-cave": ["Go to Burgos and ask how to meet a guide for Somyot and which approach is open that day.", "Pumunta sa Burgos at itanong kung saan makikipagkita sa gabay sa Somyot at aling pasukan ang bukas."],
+  "poneas-lake": ["From San Benito town, arrange a boat and ask where the uphill walk starts. Allow time for the descent before your return pickup.", "Mula sa bayan ng San Benito, mag-ayos ng bangka at itanong kung saan nagsisimula ang paakyat na lakad. Maglaan ng oras sa pagbaba bago ang sundo."],
   'taktak-falls': ["Travel by road to Santa Monica and ask locally for the signed waterfall approach and its current access.", "Bumiyahe sa kalsada patungong Santa Monica at itanong ang daang may karatula sa talon at kung bukas ito."],
   'guyam-island': ['Travel from Cloud 9 to the General Luna waterfront, then meet the boat at the spot your operator names.', 'Mula Cloud 9, pumunta sa tabing-dagat ng General Luna at makipagkita sa sakayang ibinigay ng operator.'],
   'sugba-lagoon': ['Travel by road to Del Carmen for the boat to the lagoon in barangay Caub. Use the operator’s meeting point as your first map stop.', 'Bumiyahe sa kalsada patungong Del Carmen para sumakay ng bangka papunta sa lagoon sa barangay Caub. Unahing hanapin ang tagpuan ng operator sa mapa.'],

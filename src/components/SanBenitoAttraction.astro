@@ -1,0 +1,91 @@
+---
+import AttractionPageSections from './AttractionPageSections.astro';
+import AttractionVisitDetails from './AttractionVisitDetails.astro';
+import { attractionMap } from '../data/attraction-guide';
+import SiteHeader from './SiteHeader.astro';
+import SiteFooter from './SiteFooter.astro';
+import places from '../data/san-benito.json';
+import '../styles/global.css';
+
+const { slug, lang } = Astro.props as { slug: string; lang: 'en' | 'fil' };
+const place = places.find((entry) => entry.slug === slug);
+if (!place) throw new Error('Unknown San Benito attraction: ' + slug);
+const en = lang === 'en';
+const prefix = en ? '' : '/fil';
+const path = '/' + slug + '/';
+const origin = 'https://siargaocloud9.org';
+const canonical = origin + prefix + path;
+const title = en ? place.name + ', San Benito, Siargao | Visitor Guide' : place.filName + ', San Benito, Siargao | Gabay sa Pagbisita';
+const description = en ? place.enIntro + ' ' + place.enTravel : place.filIntro + ' ' + place.filTravel;
+const photo = '/images/relay-san-benito/' + place.photo + '.jpg';
+const sizes: Record<string, [number, number]> = {
+  poneas: [678, 326], puyo: [672, 303], kangkangon: [676, 329], litalit: [675, 330],
+};
+const [width, height] = sizes[place.photo];
+const source = 'https://lgusanbenito.wordpress.com/tourist-spots-destination/';
+const reviews = attractionMap(place.slug);
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: place.name,
+  description,
+  url: canonical,
+  image: origin + photo,
+  address: { '@type': 'PostalAddress', addressLocality: 'San Benito', addressRegion: 'Surigao del Norte', addressCountry: 'PH' },
+};
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={origin + path} />
+    <link rel="alternate" hreflang="fil" href={origin + '/fil' + path} />
+    <link rel="alternate" hreflang="x-default" href={origin + path} />
+    
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  </head>
+  <body>
+    <SiteHeader lang={lang} alternatePath={(en ? '/fil' : '') + path} mapUrl={reviews} />
+    <main id="top">
+      <section class="bg-[#083b48] pt-32 pb-16 text-white">
+        <div class="shell">
+          <p class="font-bold text-[#7ee5d7]">SAN BENITO · SIARGAO</p>
+          <h1 class="mt-4 text-5xl font-black">{place.name}</h1>
+          <p class="mt-5 max-w-2xl text-xl">{en ? place.enIntro : place.filIntro}</p>
+          <AttractionPageSections slug={place.slug} lang={lang} part="hero" />
+        </div>
+      </section>
+      <AttractionVisitDetails slug={place.slug} lang={lang} about />
+      <section class="shell py-14">
+        <figure class="max-w-3xl">
+          <img src={photo} width={width} height={height} alt={en ? place.name + ', San Benito, Siargao' : place.filName + ' sa San Benito, Siargao'} class="w-full rounded-2xl" />
+          <figcaption class="mt-2 text-sm">{en ? 'Photo published by' : 'Larawang inilathala ng'} <a class="underline" href={source}>{en ? 'Municipality of San Benito' : 'Pamahalaan ng San Benito'}</a></figcaption>
+        </figure>
+        <div class="mt-12 max-w-3xl space-y-5 text-lg leading-8">
+          <h2 class="text-3xl font-black">{en ? 'Visitor information' : 'Impormasyon para sa bisita'}</h2>
+          <p>{en ? 'For access questions and current local arrangements, start with San Benito’s municipal tourism office. Confirm fees and your return plan before boarding.' : 'Para sa pagpasok at kasalukuyang patakaran, magtanong sa tanggapan ng turismo ng San Benito. Kumpirmahin ang bayarin at plano sa pagbabalik bago sumakay.'}</p>
+          <p>
+            {place.map && <><a class="font-bold underline" href={place.map}>{en ? 'View location on OpenStreetMap' : 'Tingnan ang lokasyon sa OpenStreetMap'}</a> · </>}
+            <a class="font-bold underline" href={reviews}>{en ? 'Find the place and visitor reviews on Google Maps' : 'Hanapin ang lugar at mga review sa Google Maps'}</a>
+          </p>
+          <AttractionVisitDetails slug={place.slug} lang={lang} />
+          <h2 class="pt-8 text-3xl font-black">{en ? 'Questions for your visit' : 'Mga tanong para sa pagbisita'}</h2>
+          {place.faq.map(([question, answer, tanong, sagot]) => (
+            <section>
+              <h3 class="mt-6 font-bold">{en ? question : tanong}</h3>
+              <p>{en ? answer : sagot}</p>
+            </section>
+          ))}
+          <AttractionPageSections slug={place.slug} lang={lang} part="faq" />
+          <p><a class="font-bold underline" href={prefix + '/#nearby'}>{en ? 'More places near Cloud 9' : 'Iba pang lugar malapit sa Cloud 9'}</a></p>
+        </div>
+      </section>
+    <AttractionPageSections slug={place.slug} lang={lang} part="end" />
+</main>
+    <SiteFooter lang={lang} />
+  </body>
+</html>

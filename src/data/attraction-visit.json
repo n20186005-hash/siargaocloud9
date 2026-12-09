@@ -118,5 +118,155 @@
         "Itanong kung bukas ang daan at ang paliguan. Gamitin ang tuyong tanawan kung iyon ang itinuro."
       ]
     ]
+  },
+  "magpupungko": {
+    "kind": "reef",
+    "town": "Pilar",
+    "stay": {
+      "en": "Pilar",
+      "fil": "Pilar"
+    },
+    "plan": {
+      "en": "Build your day around the local tide window and set a road stop for the time outside it.",
+      "fil": "Iayon ang araw sa oras ng kati at magplano ng ibang hinto sa kalsada sa labas nito."
+    },
+    "fees": {
+      "en": "Ask at the visitor entrance which charges cover the rock pools and which cover parking.",
+      "fil": "Sa pasukan, itanong kung alin ang singil sa mga pool at alin ang para sa paradahan."
+    },
+    "faq": [
+      [
+        "Does low tide mean the rocks are dry?",
+        "Some rock surfaces stay wet. Use the route staff point out and avoid the edge facing the sea.",
+        "Tuyo ba lahat ng bato kapag kati?",
+        "May mga batong nananatiling basa. Sundin ang itinurong ruta at umiwas sa gilid na nakaharap sa dagat."
+      ],
+      [
+        "Where should the group regroup?",
+        "Choose a point near the landward approach, away from the path other visitors are using.",
+        "Saan dapat muling magkita ang grupo?",
+        "Pumili ng lugar malapit sa pasukan sa lupa at malayo sa daanan ng ibang bisita."
+      ]
+    ]
+  },
+  "tayangban-cave": {
+    "kind": "cave",
+    "town": "Pilar",
+    "stay": {
+      "en": "Pilar or General Luna",
+      "fil": "Pilar o General Luna"
+    },
+    "plan": {
+      "en": "Ask the guide to describe water depth and exits before entering. Keep both hands free when wading.",
+      "fil": "Ipalinaw sa gabay ang lalim at mga labasan bago pumasok. Panatilihing libre ang dalawang kamay sa paglusong."
+    },
+    "fees": {
+      "en": "Ask whether the quote separates admission, guide service and equipment.",
+      "fil": "Itanong kung hiwa-hiwalay ang bayad sa pasok, gabay at kagamitan."
+    },
+    "faq": [
+      [
+        "Is the route suitable for a nervous swimmer?",
+        "Tell the guide before paying and ask which sections require deep wading or swimming.",
+        "Angkop ba sa taong takot lumangoy?",
+        "Sabihin sa gabay bago magbayad at itanong kung aling bahagi ang kailangang lumusong nang malalim o lumangoy."
+      ],
+      [
+        "What shoes make the most sense?",
+        "Use secure footwear with grip that can get wet. Avoid loose sandals on uneven rock.",
+        "Anong sapatos ang pinakamainam?",
+        "Magsuot ng mahigpit at makapit na sapatos na puwedeng mabasa. Iwasan ang maluwag na tsinelas."
+      ]
+    ]
+  },
+  "alegria-beach": {
+    "kind": "beach",
+    "town": "Santa Monica",
+    "stay": {
+      "en": "Santa Monica",
+      "fil": "Santa Monica"
+    },
+    "plan": {
+      "en": "Plan a beach walk on dry sand before pairing the coast with another stop in northern Siargao.",
+      "fil": "Magplano ng lakad sa tuyong buhangin bago isabay sa ibang hinto sa hilaga ng Siargao."
+    },
+    "fees": {
+      "en": "Ask at the chosen access about any parking or facility fee.",
+      "fil": "Itanong sa napiling pasukan kung may singil sa paradahan o pasilidad."
+    },
+    "faq": [
+      [
+        "Where do I leave a vehicle?",
+        "Use a legal pull-off or parking area pointed out at the chosen beach access.",
+        "Saan iiwan ang sasakyan?",
+        "Gamitin ang pinapayagang hintuan o paradahang itinuro sa pasukan."
+      ],
+      [
+        "Can I walk to Taktak Falls from the beach?",
+        "Treat the waterfall as a separate road stop and arrange the ride before leaving the beach.",
+        "Malalakad ba ang Taktak Falls mula sa pampang?",
+        "Ituring na hiwalay na hintong dinaraanan sa kalsada ang talon at mag-ayos ng sakay."
+      ]
+    ]
+  },
+  "somyot-cave": {
+    "kind": "cave",
+    "town": "Burgos",
+    "stay": {
+      "en": "Burgos",
+      "fil": "Burgos"
+    },
+    "plan": {
+      "en": "Talk through the narrow passages and the return route with your guide before entering.",
+      "fil": "Talakayin sa gabay ang masisikip na daanan at daan pabalik bago pumasok."
+    },
+    "fees": {
+      "en": "Ask about cave entry, guiding and what equipment is part of the charge.",
+      "fil": "Itanong ang bayad sa pagpasok, gabay at mga kagamitang kasama."
+    },
+    "faq": [
+      [
+        "What if someone is uncomfortable in tight spaces?",
+        "Tell the guide at the entrance and make a waiting plan outside before the group starts.",
+        "Paano kung may hindi komportable sa masikip?",
+        "Sabihin sa gabay sa pasukan at magtakda ng hintayan sa labas bago magsimula."
+      ],
+      [
+        "Which items should stay hands-free?",
+        "Secure your light and phone before entering so your hands remain free when the guide needs you to climb.",
+        "Anong gamit ang dapat hindi kailangang hawakan?",
+        "Ikabit nang maayos ang ilaw at telepono bago pumasok para malaya ang kamay sa pag-akyat."
+      ]
+    ]
+  },
+  "poneas-lake": {
+    "kind": "lake",
+    "town": "San Benito",
+    "stay": {
+      "en": "San Benito town proper",
+      "fil": "sentro ng San Benito"
+    },
+    "plan": {
+      "en": "Give the lake its own time window. The uphill walk and the return down are part of the stop.",
+      "fil": "Maglaan ng sariling oras para sa lawa. Bahagi ng hinto ang paakyat na lakad at ang pagbaba."
+    },
+    "fees": {
+      "en": "Ask how the boat charge, trail guide and any site charge are billed.",
+      "fil": "Itanong kung paano sisingilin ang bangka, gabay sa daan at pagpasok."
+    },
+    "faq": [
+      [
+        "What is the best way to pace the climb?",
+        "Go at the slowest walker’s pace and leave a buffer for a careful descent.",
+        "Paano magandang itakda ang bilis sa pag-akyat?",
+        "Sumabay sa pinakamabagal na lakad at maglaan ng dagdag na oras sa maingat na pagbaba."
+      ],
+      [
+        "Which water should I bring?",
+        "Bring drinking water from town for the trail and the return boat.",
+        "Anong tubig ang dapat dalhin?",
+        "Magdala ng inuming tubig mula sa bayan para sa lakad at pagbabalik sa bangka."
+      ]
+    ]
   }
 }

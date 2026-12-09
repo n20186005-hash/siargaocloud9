@@ -136,5 +136,175 @@
       "en": "Use the dry viewing area with the cascade behind you and keep the approach clear for other visitors.",
       "fil": "Gamitin ang tuyong tanawan na may talon sa likod at huwag harangan ang daan."
     }
+  },
+  "magpupungko": {
+    "name": "Magpupungko Rock Pools",
+    "locality": "Pilar",
+    "overview": {
+      "en": "The tide exposes rocky basins beside the open coast. The low-tide pools and the offshore wave line belong to the same coast but behave differently.",
+      "fil": "Inilalantad ng pagbaba ng tubig ang mga batuhang palanggana sa baybayin. Magkaiba ang kondisyon sa mga pool at sa bahagi kung saan bumabagsak ang alon sa labas."
+    },
+    "walk": {
+      "en": [
+        "Start at the visitor entrance",
+        "follow the permitted approach to the rock shelf",
+        "return the way you came before staff close access."
+      ],
+      "fil": [
+        "Magsimula sa pasukan",
+        "sundan ang pinapayagang daan papunta sa batuhan",
+        "bumalik sa dinaanan bago isara ang pasukan."
+      ]
+    },
+    "photoTip": {
+      "en": "From dry rock, frame one basin against the sea. Stay away from the outer edge even when the pool is calm.",
+      "fil": "Mula sa tuyong bato, isama sa kuha ang isang pool at ang dagat. Lumayo sa panlabas na gilid kahit kalmado ang pool."
+    },
+    "question": {
+      "en": "Is a low tide prediction enough to guarantee access?",
+      "fil": "Sapat ba ang oras ng kati para siguradong makapasok?"
+    },
+    "answer": {
+      "en": "Check with the site before travelling. Waves and official restrictions can affect entry even at a predicted low tide.",
+      "fil": "Magtanong sa lugar bago bumiyahe. Maaaring makaapekto ang alon o paghihigpit kahit oras na ng kati."
+    },
+    "stewardship": {
+      "en": "The Municipality of Pilar publishes local visitor access advisories. Check its guidance before setting out.",
+      "fil": "Ang Pamahalaang Bayan ng Pilar ang naglalabas ng lokal na abiso sa pagbisita. Tingnan ang patnubay nito bago bumiyahe.",
+      "url": "https://www.pna.gov.ph/articles/1134812"
+    }
+  },
+  "tayangban-cave": {
+    "name": "Tayangban Cave Pool",
+    "locality": "Pilar",
+    "overview": {
+      "en": "The guided route passes through a wet cave before reaching the pool. Light near the entrances and the dark interior are markedly different environments.",
+      "fil": "Dumaraan ang rutang may gabay sa basang kuweba bago marating ang paliguan. Ibang-iba ang liwanag sa bukana at ang madilim na loob."
+    },
+    "walk": {
+      "en": [
+        "Check in at the entrance",
+        "follow the guide through the permitted wet section",
+        "use the exit the guide has confirmed for your group."
+      ],
+      "fil": [
+        "Magpatala sa pasukan",
+        "sundan ang gabay sa pinapayagang basang bahagi",
+        "gamitin ang labasang kinumpirma para sa grupo."
+      ]
+    },
+    "photoTip": {
+      "en": "Take a picture from firm footing near the opening where daylight reaches the rock. Keep both hands available when the guide calls for support.",
+      "fil": "Kumuha ng litrato mula sa matatag na tuntungan malapit sa bukana. Panatilihing libre ang dalawang kamay kapag kailangan sa pag-alalay."
+    },
+    "question": {
+      "en": "Can I bring a camera without a dry bag?",
+      "fil": "Puwede bang magdala ng kamera nang walang tuyong lalagyan?"
+    },
+    "answer": {
+      "en": "Leave non-waterproof gear outside the wet route or use a secure dry bag that does not occupy your hands.",
+      "fil": "Iwan ang kagamitang madaling mabasa o gumamit ng saradong lalagyang hindi kailangang hawakan."
+    }
+  },
+  "alegria-beach": {
+    "name": "Alegria Beach",
+    "locality": "Santa Monica",
+    "overview": {
+      "en": "Northern Siargao’s long white shoreline is distinct from the falls inland and the reef breaks farther along the coast.",
+      "fil": "Naiiba ang mahabang puting baybayin ng hilagang Siargao sa talon sa loob ng isla at sa mga bahaging binabasagan ng alon sa malayo."
+    },
+    "walk": {
+      "en": [
+        "Find the Alegria beach access",
+        "walk where the upper sand is open",
+        "turn back once the tide narrows the beach."
+      ],
+      "fil": [
+        "Hanapin ang pasukan sa Alegria",
+        "lakarin ang bukas na mataas na bahagi ng buhangin",
+        "bumalik kapag kumipot ang pampang dahil sa tubig."
+      ]
+    },
+    "photoTip": {
+      "en": "Use the line of palms and the curve of the beach from dry sand. Bring a cloth to clear salt spray from your lens.",
+      "fil": "Isama ang hanay ng niyog at kurba ng baybayin mula sa tuyong buhangin. Magdala ng pamunas para sa alat sa lente."
+    },
+    "question": {
+      "en": "Can I plan a beach walk at any tide?",
+      "fil": "Puwede bang maglakad anuman ang taas ng tubig?"
+    },
+    "answer": {
+      "en": "Check the width of dry sand on arrival. Use a shorter out-and-back if the water reaches the upper beach.",
+      "fil": "Tingnan ang lawak ng tuyong buhangin pagdating. Paikliin ang lakad kung umaabot na roon ang tubig."
+    }
+  },
+  "somyot-cave": {
+    "name": "Somyot Sumyot Cave",
+    "locality": "Burgos",
+    "overview": {
+      "en": "Somyot is known for its mineral formations and a route that can involve narrow passages. It offers a different experience from the wading route at Tayangban.",
+      "fil": "Kilala ang Somyot sa mga pormasyon ng mineral at rutang may masisikip na bahagi. Naiiba ito sa paglusong sa Tayangban."
+    },
+    "walk": {
+      "en": [
+        "Meet the guide at the agreed Burgos approach",
+        "follow the sections assigned to your group",
+        "use the guide’s return route."
+      ],
+      "fil": [
+        "Makipagkita sa gabay sa napagkasunduang pasukan sa Burgos",
+        "sundan ang bahaging inilaan sa grupo",
+        "bumalik sa rutang itinuro."
+      ]
+    },
+    "photoTip": {
+      "en": "Take photos only after the guide says it is safe to stop. Use your light without touching formations or dazzling people climbing.",
+      "fil": "Kumuha lamang kapag sinabi ng gabay na ligtas huminto. Gamitin ang ilaw nang hindi humahawak sa pormasyon o nasisilaw ang umaakyat."
+    },
+    "question": {
+      "en": "Can I decide whether to enter after hearing about the route?",
+      "fil": "Puwede bang magpasya kung papasok matapos marinig ang tungkol sa ruta?"
+    },
+    "answer": {
+      "en": "Yes. Ask about the tightest passage, places to stop and the alternative if you choose to stay outside.",
+      "fil": "Oo. Itanong ang pinakamakitid na daan, mga lugar na puwedeng pahingahan at pagpipilian kung mananatili sa labas."
+    }
+  },
+  "poneas-lake": {
+    "name": "Poneas Lake",
+    "locality": "San Benito",
+    "overview": {
+      "en": "San Benito’s visitor material describes a lake above the landing. The contrast between the coastal crossing and an inland freshwater basin defines the visit.",
+      "fil": "Inilalarawan ng San Benito ang lawang nasa mataas na bahagi mula sa babaan. Tampok ang kaibhan ng tawid sa dagat at lawa sa loob ng isla."
+    },
+    "walk": {
+      "en": [
+        "Start at the agreed landing",
+        "take the uphill trail with your guide",
+        "use the same trail down to the arranged pickup."
+      ],
+      "fil": [
+        "Magsimula sa napagkasunduang babaan",
+        "sundan ang paakyat na daan kasama ang gabay",
+        "bumaba sa parehong daan patungo sa sunduan."
+      ]
+    },
+    "photoTip": {
+      "en": "Use the trees to frame the lake from a stable point along the visitor trail. Leave slippery bank edges out of the route.",
+      "fil": "Isama ang mga puno sa kuha mula sa matatag na bahagi ng daan. Iwasan ang madulas na gilid ng lawa."
+    },
+    "question": {
+      "en": "What if the climb looks too steep after landing?",
+      "fil": "Paano kung masyadong matarik ang daan pagkababa?"
+    },
+    "answer": {
+      "en": "Tell the guide before setting off. Ask to stay near the landing if there is a permitted place to wait.",
+      "fil": "Sabihin sa gabay bago magsimula. Itanong kung may pinapayagang hintayan malapit sa babaan."
+    },
+    "stewardship": {
+      "en": "The Municipality of San Benito lists this site in its visitor material. Its tourism office is the local starting point for landing and access questions.",
+      "fil": "Nakasaad ang lugar sa gabay ng Pamahalaang Bayan ng San Benito. Sa tanggapan ng turismo nito maaaring magtanong tungkol sa pagdaong at pagpasok.",
+      "url": "https://lgusanbenito.wordpress.com/tourist-spots-destination/"
+    }
   }
 }

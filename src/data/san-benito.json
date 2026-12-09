@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "poneas-lake",
+    "name": "Poneas Lake",
+    "photo": "poneas",
+    "filName": "Lawa ng Poneas",
+    "enIntro": "A hilltop lake reached by boat and a walk uphill.",
+    "filIntro": "Lawa sa mataas na bahagi ng isla na mararating sa bangka at paakyat na lakad.",
+    "enTravel": "From San Benito town, arrange a boat and ask where the uphill walk starts. Allow time for the descent before your return pickup.",
+    "filTravel": "Mula sa bayan ng San Benito, mag-ayos ng bangka at itanong kung saan nagsisimula ang paakyat na lakad. Maglaan ng oras sa pagbaba bago ang sundo.",
+    "map": "https://www.openstreetmap.org/node/6409004088",
+    "faq": [
+      [
+        "Is the lake beside the landing?",
+        "No. Plan for an uphill walk after landing and ask your guide about the footing.",
+        "Katabi ba ng babaan ang lawa?",
+        "Hindi. May paakyat na lakad mula sa babaan. Itanong sa gabay ang lagay ng daan."
+      ],
+      [
+        "What shoes should I bring?",
+        "Wear shoes with grip for the trail, especially after rain.",
+        "Anong sapatos ang dapat dalhin?",
+        "Magsuot ng sapatos na makapit sa daan, lalo na pagkatapos umulan."
+      ],
+      [
+        "Can I visit if I avoid steep trails?",
+        "Ask about the climb before booking. If the route is unsuitable, ask about a beach stop with less walking.",
+        "Puwede ba kung umiiwas ako sa matarik na daan?",
+        "Itanong muna ang hirap ng pag-akyat. Kung hindi angkop, magtanong tungkol sa hintong tabing-dagat na kaunti ang lakad."
+      ],
+      [
+        "Can I swim in the lake?",
+        "Ask locally whether swimming is allowed that day and follow instructions at the site.",
+        "Puwede bang lumangoy sa lawa?",
+        "Itanong kung pinapayagan ang paglangoy sa araw na iyon at sundin ang tagubilin sa lugar."
+      ],
+      [
+        "What should stay dry?",
+        "Pack your phone and return contact details in a dry bag for the crossing.",
+        "Ano ang dapat manatiling tuyo?",
+        "Ilagay sa waterproof na lalagyan ang telepono at detalye ng kokontakin sa pagbabalik."
+      ],
+      [
+        "How should I plan the return?",
+        "Agree on the pickup location and time before starting the walk. Leave time to walk back down.",
+        "Paano planuhin ang pagbalik?",
+        "Pagkasunduan ang lugar at oras ng sundo bago maglakad. Maglaan ng oras para sa pagbaba."
+      ]
+    ]
+  }
+]

@@ -28,5 +28,95 @@
     "width": 400,
     "height": 225,
     "map": "https://www.openstreetmap.org/node/1952247754"
+  },
+  {
+    "slug": "alegria-beach",
+    "name": "Alegria Beach",
+    "town": "Santa Monica",
+    "mode": "road",
+    "enIntro": "A white sand beach on Siargao’s northern coast.",
+    "filIntro": "Dalampasigang may puting buhangin sa hilagang baybayin ng Siargao.",
+    "enTravel": "Ask your driver for Alegria in Santa Monica. Ask locally which access leads to the beach.",
+    "filTravel": "Sabihin sa drayber na Alegria sa Santa Monica ang pupuntahan. Itanong sa lugar kung aling daan ang patungo sa dalampasigan.",
+    "faq": [
+      [
+        "Can I pair Alegria with a waterfall?",
+        "Taktak Falls is a separate stop in Santa Monica. Plan the road transfer between the two.",
+        "Puwede bang isabay ang pagpunta sa talon?",
+        "Hiwalay na hinto ang Taktak Falls sa Santa Monica. Magplano ng sasakyan sa pagitan ng dalawang lugar."
+      ],
+      [
+        "Where should I take shoreline photos?",
+        "Start from dry sand and leave room between you and the wash of the waves.",
+        "Saan magandang kumuha ng litrato ng baybayin?",
+        "Magsimula sa tuyong buhangin at lumayo sa abot ng alon."
+      ]
+    ],
+    "source": "https://www.siargaoislands.com/santa-monica/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2020/02/alegria-beach-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": "https://www.openstreetmap.org/way/184714591"
+  },
+  {
+    "slug": "tayangban-cave",
+    "name": "Tayangban Cave Pool",
+    "town": "Pilar",
+    "mode": "cave",
+    "enIntro": "A wet cave and pool with a guided route in Pilar.",
+    "filIntro": "Kuweba na may tubig at paliguan sa Pilar na nililibot kasama ang gabay.",
+    "enTravel": "Travel by road to Pilar and begin at the Tayangban visitor entrance. Ask about guide availability and water level before joining.",
+    "filTravel": "Bumiyahe sa Pilar at magsimula sa pasukan ng Tayangban. Itanong kung may gabay at gaano kataas ang tubig bago sumali.",
+    "faq": [
+      [
+        "Will I need to get wet inside?",
+        "The cave route involves wading. Tell the guide if you are uncomfortable in deeper water.",
+        "Mababasa ba ako sa loob?",
+        "May bahaging kailangang lumusong. Sabihin sa gabay kung hindi ka komportable sa mas malalim na tubig."
+      ],
+      [
+        "Can I skip a jump into the pool?",
+        "Tell the guide that you prefer to skip jumps and ask about your exit options before entering.",
+        "Puwede bang hindi tumalon sa tubig?",
+        "Sabihin sa gabay na ayaw mong tumalon at itanong ang mga daan palabas bago pumasok."
+      ]
+    ],
+    "source": "https://siargao-chabad.ph/en/things-to-do/tayangban-cave/",
+    "photoSource": "https://www.siargaoislandtour.com/tourist-spots/",
+    "photoUrl": "https://www.siargaoislandtour.com/wp-content/uploads/2020/02/tayangban-cave-400x225_c.jpg",
+    "width": 400,
+    "height": 225,
+    "map": "https://www.openstreetmap.org/node/4780412521"
+  },
+  {
+    "slug": "somyot-cave",
+    "name": "Somyot Cave",
+    "town": "Burgos",
+    "mode": "cave",
+    "enIntro": "A cave in Burgos with rock formations and tight sections on a guided route.",
+    "filIntro": "Kuweba sa Burgos na may mga pormasyon ng bato at masisikip na bahagi sa rutang may gabay.",
+    "enTravel": "Go to Burgos and ask how to meet a guide for Somyot and which approach is open that day.",
+    "filTravel": "Pumunta sa Burgos at itanong kung saan makikipagkita sa gabay sa Somyot at aling pasukan ang bukas.",
+    "faq": [
+      [
+        "Do I have to crawl?",
+        "The route can include crawling and tight spaces. Ask the guide what you can skip before starting.",
+        "Kailangan bang gumapang?",
+        "Maaaring gumapang at dumaan sa masikip na bahagi. Itanong sa gabay kung ano ang puwedeng laktawan."
+      ],
+      [
+        "May I touch the formations?",
+        "Keep hands off the formations. Ask the guide where to place your hands and feet on slippery sections.",
+        "Puwede bang hawakan ang mga pormasyon?",
+        "Huwag hawakan ang mga pormasyon. Ipaturo sa gabay kung saan ilalagay ang kamay at paa sa madulas na bahagi."
+      ]
+    ],
+    "source": "https://siargao-chabad.ph/en/things-to-do/the-marvelous-somyot-cave/",
+    "photoSource": "https://siargao-chabad.ph/en/things-to-do/the-marvelous-somyot-cave/",
+    "photoUrl": "https://bedzgvqkmafxuygqkqvc.supabase.co/storage/v1/object/public/gallery/a67ff052-853f-4c4a-8ef1-168bd1417457/f9ba5dbd-a9c5-5f68-b8b8-af595a1fd0d0.jpg",
+    "width": 1600,
+    "height": 1067,
+    "map": "https://www.openstreetmap.org/node/11699766369"
   }
 ]
