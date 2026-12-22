@@ -154,72 +154,7 @@ type Strings = {
     attractionName: string;
     attractionDesc: string;
   };
-  weather: {
-    eyebrow: string;
-    title: string;
-    sub: string;
-    loading: string;
-    error: string;
-    feelsLike: string;
-    humidity: string;
-    wind: string;
-    uv: string;
-    chanceOfRain: string;
-    today: string;
-    updated: string;
-    forecast: string;
-    travelAdvice: string;
-    activityTips: string;
-    essentials: string;
-    riskAlert: string;
-    noWarning: string;
-    beachRef: string;
-    waveHeight: string;
-    seaTemp: string;
-    tides: string;
-    highTide: string;
-    lowTide: string;
-    tideNote: string;
-    adv: {
-      rainHigh: string;
-      rainLight: string;
-      hotTemp: string;
-      uvHigh: string;
-      tempDiff: string;
-      cold: string;
-      wind56: string;
-      sunny: string;
-      cloudy: string;
-      actRainIndoor: string;
-      actRainOutdoor: string;
-      actHotShort: string;
-      actSunView: string;
-      actSunOutdoor: string;
-      actCloudyPhoto: string;
-      actBeachWind: string;
-      actRainHeavyOutdoor: string;
-      actThunderWater: string;
-      actFog: string;
-      essUmbrella: string;
-      essFoldUmbrella: string;
-      essRaincoat: string;
-      essWater: string;
-      essSun: string;
-      essSunlight: string;
-      essThick: string;
-      essHat: string;
-      essMask: string;
-      riskRainHeavy: string;
-      riskThunder: string;
-      riskWind7: string;
-      riskFog: string;
-      surfSmall: string;
-      surfOk: string;
-      surfBig: string;
-      surfCaution: string;
-      surfCold: string;
-    };
-  };
+  weather: { eyebrow: string; title: string; sub: string; notice: string; forecast: string; marine: string; gale: string; cyclone: string; };
   heritage: {
     eyebrow: string;
     title: string;
@@ -483,70 +418,14 @@ export const strings: Record<LangCode, Strings> = {
         'Visitor guide to Cloud 9 Surfing Area in General Luna, Siargao: an iconic Pacific reef break and boardwalk known for world-class surfing, sunrise views and surf culture.',
     },
     weather: {
-      eyebrow: 'Local conditions',
-      title: 'Cloud 9 weather & forecast',
-      sub: 'Live conditions and a multi-day outlook for the Cloud 9 break, drawn from a meteorological model. Use it to plan your session, shade and rain gear.',
-      loading: 'Loading current conditions…',
-      error: 'Live weather is temporarily unavailable. Please check again shortly.',
-      feelsLike: 'Feels like',
-      humidity: 'Humidity',
-      wind: 'Wind',
-      uv: 'UV',
-      chanceOfRain: 'Chance of rain',
-      today: 'Today',
-      updated: 'Updated',
-      forecast: '7-day outlook',
-      travelAdvice: 'Out & about',
-      activityTips: 'What to do',
-      essentials: 'Bring with you',
-      riskAlert: 'Safety alert',
-      noWarning: 'No active weather warnings',
-      beachRef: 'Beach conditions',
-      waveHeight: 'Wave height',
-      seaTemp: 'Sea temperature',
-      tides: 'Tides',
-      highTide: 'High tide',
-      lowTide: 'Low tide',
-      tideNote: 'Cloud 9 breaks best around mid to high tide.',
-      adv: {
-        rainHigh: 'High chance of rain — bring rain gear.',
-        rainLight: 'Light rain: pavements can be slippery, watch your step.',
-        hotTemp: 'It’s hot — try to avoid the midday sun.',
-        uvHigh: 'Strong UV — protect your skin.',
-        tempDiff: 'Big day–night temperature swing — bring a light layer.',
-        cold: 'Cold temperatures — dress warmly.',
-        wind56: 'Breezy — the wind is picking up.',
-        sunny: 'Clear skies — great for being outdoors.',
-        cloudy: 'Soft, even light — comfortable for a long walk.',
-        actRainIndoor: 'Prefer indoor spots; delay outdoor hikes and beach time.',
-        actRainOutdoor: 'Open-air activities will be less enjoyable.',
-        actHotShort: 'Keep outdoor time short; rest in the shade.',
-        actSunView: 'Good for sunrise and sunset views.',
-        actSunOutdoor: 'Ideal for outdoor sightseeing.',
-        actCloudyPhoto: 'Great light for photos; no harsh sun.',
-        actBeachWind: 'Harbour boat trips and some open-air rides may pause in the wind.',
-        actRainHeavyOutdoor: 'Not a good day for the outdoors; boat and cable-car rides may stop.',
-        actThunderWater: 'Water activities are very likely closed — stay safe on land.',
-        actFog: 'Poor visibility — not ideal for sea or hill views.',
-        essUmbrella: 'Umbrella / raincoat',
-        essFoldUmbrella: 'Foldable umbrella',
-        essRaincoat: 'Raincoat (skip the long umbrella — it’s windy)',
-        essWater: 'Plenty of drinking water',
-        essSun: 'Sunscreen, sunglasses, sun hat',
-        essSunlight: 'Don’t forget sun protection',
-        essThick: 'Warm jacket and scarf',
-        essHat: 'A hat may blow away — avoid loose long skirts',
-        essMask: 'Face mask (haze / low visibility)',
-        riskRainHeavy: 'Heavy rain — avoid valleys and low-lying areas.',
-        riskThunder: 'Thunderstorm risk — no climbing, no swimming, no sheltering under trees.',
-        riskWind7: 'Strong wind — stay clear of billboards and coastal rocks.',
-        riskFog: 'Dense fog — ferries and flights may be delayed.',
-        surfSmall: 'Small, calm waves — good for a swim and beginners.',
-        surfOk: 'Moderate waves — good conditions for surfing.',
-        surfBig: 'Larger waves — for experienced swimmers/surfers only.',
-        surfCaution: 'Very large waves — be cautious entering the water.',
-        surfCold: 'The sea is cool — a wetsuit helps.',
-      },
+      eyebrow: 'Regional conditions',
+      title: 'Weather & marine advisories',
+      sub: 'Consult PAGASA’s official forecasts and warnings before you travel.',
+      notice: 'These are regional forecasts and warnings, not live measurements at Cloud 9 or a guarantee of safe surf. Check local conditions and follow your instructor’s advice.',
+      forecast: 'Daily weather forecast',
+      marine: 'High seas & offshore forecast',
+      gale: 'Gale warnings',
+      cyclone: 'Tropical cyclone bulletins',
     },
     heritage: {
       eyebrow: 'Place & story',
@@ -845,70 +724,14 @@ export const strings: Record<LangCode, Strings> = {
         'Gabay sa pagbisita sa Cloud 9 Surfing Area sa General Luna, Siargao: isang tanyag na bahura sa Pasipiko at boardwalk na kilala sa world-class na pag-surf, tanawin ng pagsikat ng araw at kultura ng surf.',
     },
     weather: {
-      eyebrow: 'Mga lokal na kondisyon',
-      title: 'Panahon at forecast sa Cloud 9',
-      sub: 'Live na kondisyon at multi-day na taya para sa Cloud 9 break, mula sa isang meteorological model. Gamitin ito para planuhin ang session, anino at rain gear.',
-      loading: 'Kinukuha ang kasalukuyang kondisyon…',
-      error: 'Hindi sandaling available ang live na panahon. Subukang muli mamaya.',
-      feelsLike: 'Ramaing parang',
-      humidity: 'Halumigmig',
-      wind: 'Hangin',
-      uv: 'UV',
-      chanceOfRain: 'Tsansa ng ulan',
-      today: 'Ngayon',
-      updated: 'Na-update',
-      forecast: '7-araw na taya',
-      travelAdvice: 'Paglabas',
-      activityTips: 'Anong gawin',
-      essentials: 'Dalhin mo',
-      riskAlert: 'Babala sa kaligtasan',
-      noWarning: 'Walang kasalukuyang weather warning',
-      beachRef: 'Kondisyon sa beach',
-      waveHeight: 'Taas ng alon',
-      seaTemp: 'Temperatura ng dagat',
-      tides: 'Tides',
-      highTide: 'High tide',
-      lowTide: 'Low tide',
-      tideNote: 'Ang Cloud 9 ay pinakamaganda sa gitnang hanggang mataas na tide.',
-      adv: {
-        rainHigh: 'Mataas ang tsansa ng ulan — magdala ng pang-ulan.',
-        rainLight: 'Mahinang ulan: madulas ang daan, mag-ingat sa paglakad.',
-        hotTemp: 'Mainit — iwasan ang tirik na araw nang tanghali.',
-        uvHigh: 'Matindi ang UV — protektahan ang balat.',
-        tempDiff: 'Malaki ang pagkakaiba ng init sa gabi — magdala ng pananggal lamig.',
-        cold: 'Malamig — magdamit nang maigid.',
-        wind56: 'Ma hangin — lumalakas ang hangin.',
-        sunny: 'Malinaw ang langit — mainam sa labas.',
-        cloudy: 'Halong liwanag — komportable para sa mahabang lakad.',
-        actRainIndoor: 'Piliin ang mga indoor na lugar; ipagpaliban ang hike at beach.',
-        actRainOutdoor: 'Hindi gaanong masaya ang mga open-air na activities.',
-        actHotShort: 'Iksi ang oras sa labas; magpahinga sa lilim.',
-        actSunView: 'Mainam para sa pagsikat at paglubog ng araw.',
-        actSunOutdoor: 'Perpekto para sa outdoor sightseeing.',
-        actCloudyPhoto: 'Magandang liwanag para sa litrato; walang masakit na araw.',
-        actBeachWind: 'Ang mga boat trip at open-air ride ay maaaring huminto dahil sa hangin.',
-        actRainHeavyOutdoor: 'Hindi magandang araw para sa labas; maaaring tumigil ang boat at cable car.',
-        actThunderWater: 'Malaki ang tsansang sarado ang water activities — manatili sa lupa.',
-        actFog: 'Mababa ang visibility — hindi mainam para sa tanawin ng dagat o bundok.',
-        essUmbrella: 'Payong / raincoat',
-        essFoldUmbrella: 'Nalalaming payong',
-        essRaincoat: 'Raincoat (iwasan ang mahabang payong — maambon)',
-        essWater: 'Sapat na tubig inumin',
-        essSun: 'Sunscreen, salamin, sumbrero',
-        essSunlight: 'Huwag kalimutan ang sun protection',
-        essThick: 'Pamigkis at scarf',
-        essHat: 'Ang sumbrero ay pwedeng lumipad — iwasan ang maluluwang skirt',
-        essMask: 'Face mask (haze / mababang visibility)',
-        riskRainHeavy: 'Malakas na ulan — iwasan ang lambak at mababang lugar.',
-        riskThunder: 'Panganib ng kulog — huwag umakyat, lumangoy, o humilong sa ilalim ng puno.',
-        riskWind7: 'Malakas na hangin — lumayo sa billboard at coastal rocks.',
-        riskFog: 'Makapal na hamog — maaaring maantala ang ferry at flight.',
-        surfSmall: 'Maliit at kalmadong alon — mainam para sa langoy at baguhan.',
-        surfOk: 'Katamtamang alon — magandang kondisyon para sa surfing.',
-        surfBig: 'Mas malalaking alon — para lang sa may karanasan.',
-        surfCaution: 'Sobrang laking alon — mag-ingat sa pagpasok sa tubig.',
-        surfCold: 'Medyo malamig ang dagat — nakakatulong ang wetsuit.',
-      },
+      eyebrow: 'Kondisyon sa rehiyon',
+      title: 'Panahon at mga babala sa dagat',
+      sub: 'Suriin ang opisyal na taya at mga babala ng PAGASA bago bumiyahe.',
+      notice: 'Mga taya at babala ito para sa rehiyon, hindi live na sukat sa Cloud 9 o garantiya ng ligtas na pag-surf. Suriin ang lokal na kondisyon at sundin ang payo ng tagapagturo.',
+      forecast: 'Araw-araw na taya ng panahon',
+      marine: 'Taya sa malayong dagat at baybayin',
+      gale: 'Mga babala sa malakas na hangin',
+      cyclone: 'Mga bulletin sa bagyo',
     },
     heritage: {
       eyebrow: 'Lugar at kuwento',

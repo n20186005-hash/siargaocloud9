@@ -71,6 +71,10 @@ pnpm deploy
 
 The trip-list feature uses only browser `localStorage` under the key `cloud9-siargao-itinerary-v1`. It has no API calls and sends no itinerary data to a server.
 
+## Weather and external information
+
+Weather and marine links lead to PAGASA's regional forecasts and warnings. The site does not automatically fetch weather data. Following an external link connects the visitor to the destination provider; the trip list remains on this device.
+
 ## Media
 
 Attraction photos are stored locally in `public/images`. Attribution is included in the site footer; all four supplied photos are CC BY-SA 4.0 files from Wikimedia Commons. The logo and all favicon sizes are local assets and share the same wave / sun / boardwalk visual mark.
