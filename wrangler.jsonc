@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "cloud-9-siargao-guide",
+  "name": "siargaocloud9",
   "main": "./worker/index.js",
   "compatibility_date": "2026-08-10",
   "assets": {
